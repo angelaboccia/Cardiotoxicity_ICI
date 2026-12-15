@@ -1,0 +1,60 @@
+protocol_analysis,expected_output,kind,produced
+3.8.1 Descriptive,table0_cohort_flow,table,True
+3.8.1 Descriptive,table1_characteristics_by_regimen,table,True
+3.8.1 Descriptive,table1_long_numeric,table,True
+3.8.1 Descriptive,table2_cv_categories_by_regimen,table,True
+3.8.1 Descriptive,table_indication_by_regimen,table,True
+3.8.1 Descriptive,table_serious_outcomes_by_regimen,table,True
+3.8.1 Descriptive,fig1_population_overview,figure,True
+3.8.1 Descriptive,fig2_cv_categories_by_regimen,figure,True
+3.8.1 Descriptive,fig3_indication_by_regimen,figure,True
+3.8.2 Disproportionality,table3_disproportionality_all_comparators,table,True
+3.8.2 Disproportionality,table3a_ror_primary_comparator,table,True
+3.8.2 Disproportionality,fig4_ror_heatmap,figure,True
+3.8.2 Disproportionality,fig5_ror_forest_primary,figure,True
+3.8.2 Disproportionality,fig6_ror_alternative_comparators,figure,True
+3.8.3 Logistic regression,table4_logistic_coefficients,table,True
+3.8.3 Logistic regression,table4b_regimen_likelihood_ratio_tests,table,True
+3.8.3 Logistic regression,table5_pairwise_regimen_contrasts,table,True
+3.8.3 Logistic regression,table4c_model_diagnostics,table,True
+3.8.3 Logistic regression,table4d_regimen_effects_vs_monotherapy,table,True
+3.8.3 Logistic regression,fig7_logistic_any_cv_by_model,figure,True
+3.8.3 Logistic regression,fig8_logistic_categories_M2,figure,True
+3.8.3 Logistic regression,fig9_pairwise_contrasts_any_cv,figure,True
+3.8.4 Indication/interaction,table_cv_by_indication_regimen,table,True
+3.8.4 Indication/interaction,table6_regimen_by_indication_interaction,table,True
+3.8.4 Indication/interaction,table6b_indication_stratified_regimen_effects,table,True
+3.8.4 Indication/interaction,fig11_cv_by_indication_regimen,figure,True
+3.8.4 Indication/interaction,fig12_indication_stratified_forest,figure,True
+3.8.5 Proxies,table7a_proxy_prevalence_by_regimen,table,True
+3.8.5 Proxies,table7b_proxy_crude_association,table,True
+3.8.5 Proxies,table7c_proxy_adjusted_or_M3,table,True
+3.8.5 Proxies,fig13_proxy_crude_or_heatmap,figure,True
+3.8.5 Proxies,fig14_proxy_adjusted_forest,figure,True
+3.8.6 Time to onset,table8a_tto_data_quality_all,table,True
+3.8.6 Time to onset,table8b_negative_tto_for_review,table,True
+3.8.6 Time to onset,table9_tto_descriptives,table,True
+3.8.6 Time to onset,table9b_tto_kruskal_wallis,table,True
+3.8.6 Time to onset,table9c_tto_dunn_posthoc,table,True
+3.8.6 Time to onset,fig15_tto_by_regimen,figure,True
+3.8.6 Time to onset,fig16_tto_by_category_regimen,figure,True
+3.8.7 Fatal outcomes,table10_death_frequency,table,True
+3.8.7 Fatal outcomes,table11_death_logistic_coefficients,table,True
+3.8.7 Fatal outcomes,table11b_death_regimen_lr_tests,table,True
+3.8.7 Fatal outcomes,table11c_death_pairwise_regimen_contrasts,table,True
+3.8.7 Fatal outcomes,fig17_death_forest_D3,figure,True
+3.8.7 Fatal outcomes,fig18_death_by_regimen,figure,True
+3.8.8 Clustering,table12_cluster_validity_by_k,table,True
+3.8.8 Clustering,table12b_cluster_profiles,table,True
+3.8.8 Clustering,exploratory_cluster_assignments,table,True
+3.8.8 Clustering,fig19_cluster_validity_profiles,figure,True
+3.8.9 Network,table13_network_edges_all,table,True
+3.8.9 Network,table13b_network_node_metrics,table,True
+3.8.9 Network,fig21_cooccurrence_network,figure,True
+3.8.9 Network,fig22_network_lift_heatmap,figure,True
+3.9 Sensitivity,table14_sensitivity_regimen_effects,table,True
+3.9 Sensitivity,table14c_sensitivity_ror_vs_other_regimens,table,True
+3.9 Sensitivity,table_sensitivity_summary,table,True
+3.9 Sensitivity,fig_sensitivity_forest,figure,True
+3.9 Sensitivity,table9_tto_descriptives_sens6,table,True
+3.9 Sensitivity,table7d_proxy_anyrole_sensitivity_any_cv,table,True

@@ -1,0 +1,386 @@
+source,target,layer_source,layer_target,weight,jaccard,lift
+Regimen: ICI monotherapy,Indication: Lung and pleural neoplasms,Regimen,Indication,29881,0.2615130139503947,1.0986192528422702
+Regimen: ICI monotherapy,Indication: Melanoma and skin neoplasms,Regimen,Indication,16945,0.16254352559736784,1.1749890261671774
+Regimen: ICI monotherapy,Indication: Renal neoplasms,Regimen,Indication,4971,0.045661219653338476,0.4814143638569867
+Regimen: ICI monotherapy,Indication: Gastric and colorectal neoplasms,Regimen,Indication,5579,0.05572257568342306,0.9627524095766101
+Regimen: ICI monotherapy,Indication: Uterine and cervical neoplasms,Regimen,Indication,2300,0.022264600253622837,0.40063841177502496
+Regimen: ICI monotherapy,Indication: Breast and nipple neoplasms,Regimen,Indication,2075,0.020638551820171075,0.508925958558828
+Regimen: ICI monotherapy,Indication: Hepatic neoplasms,Regimen,Indication,2819,0.028639933352975242,0.8500919882972833
+Regimen: ICI monotherapy,Indication: Bladder and urinary tract neoplasms,Regimen,Indication,4858,0.05042034250129735,1.4748738704765314
+Regimen: ICI monotherapy,Indication: Lymphomas,Regimen,Indication,762,0.007977052887232527,1.3768737598744463
+Regimen: ICI monotherapy,Indication: Pancreatic neoplasms,Regimen,Indication,357,0.003723870321692327,0.6872458227228597
+Regimen: ICI monotherapy,Indication: Head and neck neoplasms,Regimen,Indication,277,0.0029003413398111114,1.0132668005631826
+Regimen: ICI monotherapy,Indication: Other indication,Regimen,Indication,24468,0.23008133903803657,1.237196903952211
+Regimen: ICI monotherapy,Proxy: Antihypertensive,Regimen,Proxy,9827,0.09108773230754971,0.7872467640942346
+Regimen: ICI monotherapy,Proxy: Lipid lowering,Regimen,Proxy,5087,0.050177549812586306,0.8175978527696948
+Regimen: ICI monotherapy,Proxy: Antidiabetic,Regimen,Proxy,3291,0.033147668785189814,0.811713453459168
+Regimen: ICI monotherapy,Proxy: Thyroid,Regimen,Proxy,3354,0.033518548129197315,0.7413303435256875
+Regimen: ICI monotherapy,Proxy: Respiratory,Regimen,Proxy,2477,0.0253114110830668,0.8816664131953871
+Regimen: ICI monotherapy,Proxy: Antithrombotic,Regimen,Proxy,4153,0.04149970521519291,0.8349135692086124
+Regimen: ICI monotherapy,CV category: arrhythmias,Regimen,CV category,1122,0.011646615526744657,0.9299497499643629
+Regimen: ICI monotherapy,CV category: cardiac failure,Regimen,CV category,1628,0.016831396551011124,0.9555612072586523
+Regimen: ICI monotherapy,CV category: ischemic events,Regimen,CV category,2922,0.02990665684107099,0.9839040237084078
+Regimen: ICI monotherapy,CV category: DVT / PE,Regimen,CV category,1326,0.013713363807475128,0.8730210079394183
+Regimen: ICI monotherapy,CV category: myocarditis,Regimen,CV category,3526,0.03583406166792008,0.9549119468585847
+Regimen: ICI monotherapy,CV category: vasculitis,Regimen,CV category,486,0.005084320207557434,1.1162335008410815
+Regimen: ICI monotherapy,CV category: haemorrhage (central),Regimen,CV category,588,0.006141056303460088,1.0106169362686175
+Regimen: ICI monotherapy,CV category: haemorrhage (peripheral),Regimen,CV category,38,0.0003986404263354454,0.9750145417693585
+Regimen: ICI monotherapy,CV category: Other cardiovascular events,Regimen,CV category,4884,0.047829833907865875,0.7494917876481911
+Regimen: ICI + ICI,Indication: Lung and pleural neoplasms,Regimen,Indication,3934,0.059452025811911564,0.6484883813818726
+Regimen: ICI + ICI,Indication: Melanoma and skin neoplasms,Regimen,Indication,7424,0.18685190778214034,2.3080540047158373
+Regimen: ICI + ICI,Indication: Renal neoplasms,Regimen,Indication,3654,0.1010900237923975,1.586571284870822
+Regimen: ICI + ICI,Indication: Gastric and colorectal neoplasms,Regimen,Indication,927,0.030161054172767203,0.7172222480597222
+Regimen: ICI + ICI,Indication: Uterine and cervical neoplasms,Regimen,Indication,172,0.0054789284235339086,0.1343287465479009
+Regimen: ICI + ICI,Indication: Breast and nipple neoplasms,Regimen,Indication,67,0.0023500526131182043,0.07367617500048605
+Regimen: ICI + ICI,Indication: Hepatic neoplasms,Regimen,Indication,1174,0.045091411891227534,1.5872842613657585
+Regimen: ICI + ICI,Indication: Bladder and urinary tract neoplasms,Regimen,Indication,257,0.009549288447961952,0.34982130874239287
+Regimen: ICI + ICI,Indication: Lymphomas,Regimen,Indication,7,0.00031473404972797987,0.05670912650079455
+Regimen: ICI + ICI,Indication: Pancreatic neoplasms,Regimen,Indication,96,0.004345661128966547,0.8285732180694869
+Regimen: ICI + ICI,Indication: Head and neck neoplasms,Regimen,Indication,33,0.0015198968312453943,0.5412198916145077
+Regimen: ICI + ICI,Indication: Other indication,Regimen,Indication,3509,0.0658769196110089,0.7954987228558572
+Regimen: ICI + ICI,Proxy: Antihypertensive,Regimen,Proxy,3081,0.07589978567733353,1.1066171392663076
+Regimen: ICI + ICI,Proxy: Lipid lowering,Regimen,Proxy,1656,0.05381340785753745,1.1933122608424913
+Regimen: ICI + ICI,Proxy: Antidiabetic,Regimen,Proxy,1057,0.038465737472251536,1.1688683923386785
+Regimen: ICI + ICI,Proxy: Thyroid,Regimen,Proxy,1177,0.041733148955784845,1.1663823712261625
+Regimen: ICI + ICI,Proxy: Respiratory,Regimen,Proxy,655,0.025541041138623512,1.0452865350453628
+Regimen: ICI + ICI,Proxy: Antithrombotic,Regimen,Proxy,1257,0.04344820434827693,1.133001883325814
+Regimen: ICI + ICI,CV category: arrhythmias,Regimen,CV category,342,0.014818666320031197,1.2708915640907184
+Regimen: ICI + ICI,CV category: cardiac failure,Regimen,CV category,336,0.014012845108015681,0.8842175959496437
+Regimen: ICI + ICI,CV category: ischemic events,Regimen,CV category,556,0.021358328211432083,0.8393886305756901
+Regimen: ICI + ICI,CV category: DVT / PE,Regimen,CV category,274,0.011557280242955964,0.8088118379372853
+Regimen: ICI + ICI,CV category: myocarditis,Regimen,CV category,1054,0.039281454979129396,1.2797861195900058
+Regimen: ICI + ICI,CV category: vasculitis,Regimen,CV category,121,0.005521332420716404,1.2460053855967417
+Regimen: ICI + ICI,CV category: haemorrhage (central),Regimen,CV category,115,0.005183916336098089,0.886181852399976
+Regimen: ICI + ICI,CV category: haemorrhage (peripheral),Regimen,CV category,5,0.00023453257657488625,0.5751925687937732
+Regimen: ICI + ICI,CV category: Other cardiovascular events,Regimen,CV category,1146,0.03602414183327046,0.7884816792316557
+Regimen: ICI + TKI,Indication: Lung and pleural neoplasms,Regimen,Indication,865,0.012155534632734222,0.13076902472319843
+Regimen: ICI + TKI,Indication: Melanoma and skin neoplasms,Regimen,Indication,1187,0.02478596784297348,0.33843841741217434
+Regimen: ICI + TKI,Indication: Renal neoplasms,Regimen,Indication,9897,0.3109917043740573,3.9410827202334646
+Regimen: ICI + TKI,Indication: Gastric and colorectal neoplasms,Regimen,Indication,559,0.016927083333333332,0.39664936191312467
+Regimen: ICI + TKI,Indication: Uterine and cervical neoplasms,Regimen,Indication,6666,0.24854586129753914,4.774487471983765
+Regimen: ICI + TKI,Indication: Breast and nipple neoplasms,Regimen,Indication,54,0.0017737485218762318,0.05445866129988108
+Regimen: ICI + TKI,Indication: Hepatic neoplasms,Regimen,Indication,850,0.030055514302888865,1.0539656872440326
+Regimen: ICI + TKI,Indication: Bladder and urinary tract neoplasms,Regimen,Indication,160,0.005530399917044002,0.19973494438135334
+Regimen: ICI + TKI,Indication: Lymphomas,Regimen,Indication,7,0.0002897111166294181,0.052008447665496754
+Regimen: ICI + TKI,Indication: Pancreatic neoplasms,Regimen,Indication,64,0.0026617867243387125,0.5065946113440885
+Regimen: ICI + TKI,Indication: Head and neck neoplasms,Regimen,Indication,20,0.000845809016324114,0.3008227930142786
+Regimen: ICI + TKI,Indication: Other indication,Regimen,Indication,2846,0.05095792300805729,0.5917141401411147
+Regimen: ICI + TKI,Proxy: Antihypertensive,Regimen,Proxy,5467,0.13623903508771928,1.8008423747097435
+Regimen: ICI + TKI,Proxy: Lipid lowering,Regimen,Proxy,2268,0.07069384701701889,1.4988485567211833
+Regimen: ICI + TKI,Proxy: Antidiabetic,Regimen,Proxy,1489,0.0514015465341066,1.5101019167120713
+Regimen: ICI + TKI,Proxy: Thyroid,Regimen,Proxy,2518,0.08748219435083208,2.2884485003057295
+Regimen: ICI + TKI,Proxy: Respiratory,Regimen,Proxy,638,0.02313018888445782,0.9337608649828268
+Regimen: ICI + TKI,Proxy: Antithrombotic,Regimen,Proxy,1532,0.05010301860875822,1.2664121042022416
+Regimen: ICI + TKI,CV category: arrhythmias,Regimen,CV category,249,0.009923086119634958,0.848599304363929
+Regimen: ICI + TKI,CV category: cardiac failure,Regimen,CV category,554,0.021572368677232195,1.337059006846176
+Regimen: ICI + TKI,CV category: ischemic events,Regimen,CV category,923,0.03345900094250707,1.2779413576539178
+Regimen: ICI + TKI,CV category: DVT / PE,Regimen,CV category,471,0.018519974834853726,1.2750839430952177
+Regimen: ICI + TKI,CV category: myocarditis,Regimen,CV category,866,0.029922946684634254,0.9643520546323081
+Regimen: ICI + TKI,CV category: vasculitis,Regimen,CV category,52,0.0021752771386739176,0.49108743933763177
+Regimen: ICI + TKI,CV category: haemorrhage (central),Regimen,CV category,229,0.009545246133966904,1.6183834461116013
+Regimen: ICI + TKI,CV category: haemorrhage (peripheral),Regimen,CV category,16,0.0006887941796891817,1.688045615657266
+Regimen: ICI + TKI,CV category: Other cardiovascular events,Regimen,CV category,4037,0.13089293820115427,2.547338572969641
+Regimen: ICI + CHEMO,Indication: Lung and pleural neoplasms,Regimen,Indication,14171,0.21435162075902647,1.5796134374440503
+Regimen: ICI + CHEMO,Indication: Melanoma and skin neoplasms,Regimen,Indication,346,0.006071560180392019,0.07273887495529223
+Regimen: ICI + CHEMO,Indication: Renal neoplasms,Regimen,Indication,24,0.0004804516245270554,0.007046683506252459
+Regimen: ICI + CHEMO,Indication: Gastric and colorectal neoplasms,Regimen,Indication,3343,0.08684019118869493,1.749012336993022
+Regimen: ICI + CHEMO,Indication: Uterine and cervical neoplasms,Regimen,Indication,1173,0.028913702580788285,0.6194710356902897
+Regimen: ICI + CHEMO,Indication: Breast and nipple neoplasms,Regimen,Indication,5127,0.15246676777589438,3.8123965084765703
+Regimen: ICI + CHEMO,Indication: Hepatic neoplasms,Regimen,Indication,1113,0.030683133925125436,1.0175699073598357
+Regimen: ICI + CHEMO,Indication: Bladder and urinary tract neoplasms,Regimen,Indication,641,0.01746308505421457,0.5900022176355092
+Regimen: ICI + CHEMO,Indication: Lymphomas,Regimen,Indication,218,0.006768714875648151,1.1942462576675412
+Regimen: ICI + CHEMO,Indication: Pancreatic neoplasms,Regimen,Indication,416,0.013021159383998998,2.427926116456528
+Regimen: ICI + CHEMO,Indication: Head and neck neoplasms,Regimen,Indication,161,0.005069109914675231,1.785534161695541
+Regimen: ICI + CHEMO,Indication: Other indication,Regimen,Indication,4698,0.07546503035949498,0.7201974984962993
+Regimen: ICI + CHEMO,Proxy: Antihypertensive,Regimen,Proxy,4045,0.08121511464482191,0.9824414954684164
+Regimen: ICI + CHEMO,Proxy: Lipid lowering,Regimen,Proxy,2164,0.05350872854952772,1.054468242178439
+Regimen: ICI + CHEMO,Proxy: Antidiabetic,Regimen,Proxy,1445,0.03877321026081357,1.0805402584200452
+Regimen: ICI + CHEMO,Proxy: Thyroid,Regimen,Proxy,1077,0.02798856548856549,0.7217099039840936
+Regimen: ICI + CHEMO,Proxy: Respiratory,Regimen,Proxy,1276,0.03624897019971023,1.376978654575229
+Regimen: ICI + CHEMO,Proxy: Antithrombotic,Regimen,Proxy,1992,0.051911500273629896,1.2141355228875668
+Regimen: ICI + CHEMO,CV category: arrhythmias,Regimen,CV category,454,0.013697803524016413,1.1408294436886437
+Regimen: ICI + CHEMO,CV category: cardiac failure,Regimen,CV category,542,0.01596512415682347,0.9644986850540753
+Regimen: ICI + CHEMO,CV category: ischemic events,Regimen,CV category,933,0.026038178164768923,0.9524724270590544
+Regimen: ICI + CHEMO,CV category: DVT / PE,Regimen,CV category,657,0.019610769506298132,1.3114290008808571
+Regimen: ICI + CHEMO,CV category: myocarditis,Regimen,CV category,1186,0.03216096754074355,0.9737869526289977
+Regimen: ICI + CHEMO,CV category: vasculitis,Regimen,CV category,123,0.003832969772514802,0.8564896874337088
+Regimen: ICI + CHEMO,CV category: haemorrhage (central),Regimen,CV category,113,0.003491641689583784,0.5888245825632482
+Regimen: ICI + CHEMO,CV category: haemorrhage (peripheral),Regimen,CV category,11,0.00034931724356938713,0.8556938782003208
+Regimen: ICI + CHEMO,CV category: Other cardiovascular events,Regimen,CV category,1637,0.03944768422574582,0.761619659968424
+Indication: Lung and pleural neoplasms,Proxy: Antihypertensive,Indication,Proxy,6547,0.1011525863667264,1.023093328762765
+Indication: Lung and pleural neoplasms,Proxy: Lipid lowering,Indication,Proxy,3573,0.0632915876924167,1.1201959663950056
+Indication: Lung and pleural neoplasms,Proxy: Antidiabetic,Indication,Proxy,2250,0.04175714047102055,1.0825310541489235
+Indication: Lung and pleural neoplasms,Proxy: Thyroid,Indication,Proxy,1655,0.029915765879758506,0.7135586912022929
+Indication: Lung and pleural neoplasms,Proxy: Respiratory,Indication,Proxy,2811,0.05502486003993266,1.9517407041154116
+Indication: Lung and pleural neoplasms,Proxy: Antithrombotic,Indication,Proxy,3122,0.05711358688692534,1.224321484842798
+Indication: Lung and pleural neoplasms,CV category: arrhythmias,Indication,CV category,743,0.01477871705619095,1.2012638905358475
+Indication: Lung and pleural neoplasms,CV category: cardiac failure,Indication,CV category,874,0.017124831004957188,1.0006876184658082
+Indication: Lung and pleural neoplasms,CV category: ischemic events,Indication,CV category,1752,0.03341407129098087,1.1507728592942075
+Indication: Lung and pleural neoplasms,CV category: DVT / PE,Indication,CV category,845,0.016655497299641265,1.0852276816852442
+Indication: Lung and pleural neoplasms,CV category: myocarditis,Indication,CV category,1937,0.03617450416464348,1.0232779675001498
+Indication: Lung and pleural neoplasms,CV category: vasculitis,Indication,CV category,253,0.005123531794248684,1.1335019934566937
+Indication: Lung and pleural neoplasms,CV category: haemorrhage (central),Indication,CV category,213,0.004287180725801582,0.7141210471173011
+Indication: Lung and pleural neoplasms,CV category: haemorrhage (peripheral),Indication,CV category,17,0.0003476198265990512,0.8508625353480116
+Indication: Lung and pleural neoplasms,CV category: Other cardiovascular events,Indication,CV category,2725,0.04712087151997233,0.8157192544410821
+Indication: Melanoma and skin neoplasms,Proxy: Antihypertensive,Indication,Proxy,3585,0.08013501128819546,1.0565796241112198
+Indication: Melanoma and skin neoplasms,Proxy: Lipid lowering,Indication,Proxy,1997,0.05692702394526796,1.1808077978309917
+Indication: Melanoma and skin neoplasms,Proxy: Antidiabetic,Indication,Proxy,1136,0.03544682975536695,1.0308045721359347
+Indication: Melanoma and skin neoplasms,Proxy: Thyroid,Indication,Proxy,1466,0.04502180455745962,1.1920811803698725
+Indication: Melanoma and skin neoplasms,Proxy: Respiratory,Indication,Proxy,449,0.014721794157185481,0.5879599905408884
+Indication: Melanoma and skin neoplasms,Proxy: Antithrombotic,Indication,Proxy,1246,0.03709437332539446,0.9215539683707685
+Indication: Melanoma and skin neoplasms,CV category: arrhythmias,Indication,CV category,365,0.013174992780825873,1.11296788430867
+Indication: Melanoma and skin neoplasms,CV category: cardiac failure,Indication,CV category,367,0.012834411610421403,0.792489135772189
+Indication: Melanoma and skin neoplasms,CV category: ischemic events,Indication,CV category,661,0.021618969746524937,0.818836376052947
+Indication: Melanoma and skin neoplasms,CV category: DVT / PE,Indication,CV category,346,0.012233064630179607,0.8380702268034421
+Indication: Melanoma and skin neoplasms,CV category: myocarditis,Indication,CV category,1059,0.03364575059571088,1.0551157890383713
+Indication: Melanoma and skin neoplasms,CV category: vasculitis,Indication,CV category,193,0.007285493186365181,1.6307944897953945
+Indication: Melanoma and skin neoplasms,CV category: haemorrhage (central),Indication,CV category,195,0.007289174641148325,1.2330111398909176
+Indication: Melanoma and skin neoplasms,CV category: haemorrhage (peripheral),Indication,CV category,2,7.701193685021179e-05,0.18879071665729066
+Indication: Melanoma and skin neoplasms,CV category: Other cardiovascular events,Indication,CV category,1441,0.03984515415456934,0.8135389434902986
+Indication: Renal neoplasms,Proxy: Antihypertensive,Indication,Proxy,3855,0.10387755651963029,1.5867938081581847
+Indication: Renal neoplasms,Proxy: Lipid lowering,Indication,Proxy,1790,0.06408649887222083,1.478213697316136
+Indication: Renal neoplasms,Proxy: Antidiabetic,Indication,Proxy,1170,0.047449103739151594,1.482746508877338
+Indication: Renal neoplasms,Proxy: Thyroid,Indication,Proxy,1604,0.0639859581937131,1.8216262208403773
+Indication: Renal neoplasms,Proxy: Respiratory,Indication,Proxy,419,0.018081387822034264,0.7662994252082822
+Indication: Renal neoplasms,Proxy: Antithrombotic,Indication,Proxy,1187,0.04514509565283536,1.2261299302352435
+Indication: Renal neoplasms,CV category: arrhythmias,Indication,CV category,258,0.012613053043265706,1.098733883162887
+Indication: Renal neoplasms,CV category: cardiac failure,Indication,CV category,423,0.019968842940093472,1.275706193185783
+Indication: Renal neoplasms,CV category: ischemic events,Indication,CV category,723,0.03122166083689597,1.2508839177373938
+Indication: Renal neoplasms,CV category: DVT / PE,Indication,CV category,350,0.016727203211623017,1.1840100844598815
+Indication: Renal neoplasms,CV category: myocarditis,Indication,CV category,881,0.03625962052928345,1.2259227764381253
+Indication: Renal neoplasms,CV category: vasculitis,Indication,CV category,75,0.0038954968056926194,0.8850875530891186
+Indication: Renal neoplasms,CV category: haemorrhage (central),Indication,CV category,189,0.009741263787238429,1.6690803211670244
+Indication: Renal neoplasms,CV category: haemorrhage (peripheral),Indication,CV category,8,0.0004299226139294927,1.0546871870715286
+Indication: Renal neoplasms,CV category: Other cardiovascular events,Indication,CV category,2337,0.08372442947730448,1.8427063069573584
+Indication: Gastric and colorectal neoplasms,Proxy: Antihypertensive,Indication,Proxy,1214,0.03840070854684633,0.8904258783986243
+Indication: Gastric and colorectal neoplasms,Proxy: Lipid lowering,Indication,Proxy,490,0.023230455601384346,0.7210464502439183
+Indication: Gastric and colorectal neoplasms,Proxy: Antidiabetic,Indication,Proxy,396,0.022898114953162945,0.8942505300361563
+Indication: Gastric and colorectal neoplasms,Proxy: Thyroid,Indication,Proxy,373,0.020538516601508728,0.7548257526585033
+Indication: Gastric and colorectal neoplasms,Proxy: Respiratory,Indication,Proxy,178,0.011652264990835296,0.5800794108498508
+Indication: Gastric and colorectal neoplasms,Proxy: Antithrombotic,Indication,Proxy,548,0.029158241992125147,1.00867046701862
+Indication: Gastric and colorectal neoplasms,CV category: arrhythmias,Indication,CV category,88,0.0070473292223912866,0.6677877618544111
+Indication: Gastric and colorectal neoplasms,CV category: cardiac failure,Indication,CV category,242,0.018297293210343263,1.3004948430819931
+Indication: Gastric and colorectal neoplasms,CV category: ischemic events,Indication,CV category,292,0.01889967637540453,0.9002114551207617
+Indication: Gastric and colorectal neoplasms,CV category: DVT / PE,Indication,CV category,154,0.011862578955476814,0.9283057697552751
+Indication: Gastric and colorectal neoplasms,CV category: myocarditis,Indication,CV category,358,0.021460256563961156,0.8876733958938517
+Indication: Gastric and colorectal neoplasms,CV category: vasculitis,Indication,CV category,31,0.002778026704901873,0.6518829702117789
+Indication: Gastric and colorectal neoplasms,CV category: haemorrhage (central),Indication,CV category,56,0.004913573747477406,0.8812242331074
+Indication: Gastric and colorectal neoplasms,CV category: haemorrhage (peripheral),Indication,CV category,7,0.000668513036004202,1.6444273635664872
+Indication: Gastric and colorectal neoplasms,CV category: Other cardiovascular events,Indication,CV category,486,0.022472949227781373,0.6828363796080936
+Indication: Uterine and cervical neoplasms,Proxy: Antihypertensive,Indication,Proxy,1363,0.04345192552920173,1.009116806306906
+Indication: Uterine and cervical neoplasms,Proxy: Lipid lowering,Indication,Proxy,487,0.02319158055145483,0.7233735436428201
+Indication: Uterine and cervical neoplasms,Proxy: Antidiabetic,Indication,Proxy,305,0.017642295233688106,0.6952329650319449
+Indication: Uterine and cervical neoplasms,Proxy: Thyroid,Indication,Proxy,792,0.04488523661093794,1.6178175980274596
+Indication: Uterine and cervical neoplasms,Proxy: Respiratory,Indication,Proxy,158,0.01039542075136522,0.5197458524624564
+Indication: Uterine and cervical neoplasms,Proxy: Antithrombotic,Indication,Proxy,418,0.022202156477399478,0.7766252836537435
+Indication: Uterine and cervical neoplasms,CV category: arrhythmias,Indication,CV category,81,0.006533838831975478,0.6204507289829899
+Indication: Uterine and cervical neoplasms,CV category: cardiac failure,Indication,CV category,227,0.01727023737066342,1.2313616462652044
+Indication: Uterine and cervical neoplasms,CV category: ischemic events,Indication,CV category,339,0.022148177185417485,1.0549402884139045
+Indication: Uterine and cervical neoplasms,CV category: DVT / PE,Indication,CV category,178,0.013840292356737423,1.0830707518178775
+Indication: Uterine and cervical neoplasms,CV category: myocarditis,Indication,CV category,420,0.025419112751921564,1.0512014819218798
+Indication: Uterine and cervical neoplasms,CV category: vasculitis,Indication,CV category,29,0.002621113521330441,0.6155628992055513
+Indication: Uterine and cervical neoplasms,CV category: haemorrhage (central),Indication,CV category,69,0.006113227606981483,1.0960086756420768
+Indication: Uterine and cervical neoplasms,CV category: haemorrhage (peripheral),Indication,CV category,8,0.0007712330087727754,1.8970253681920834
+Indication: Uterine and cervical neoplasms,CV category: Other cardiovascular events,Indication,CV category,1815,0.08985148514851485,2.5740886986159026
+Indication: Breast and nipple neoplasms,Proxy: Antihypertensive,Indication,Proxy,457,0.015604725807553097,0.47640195622336867
+Indication: Breast and nipple neoplasms,Proxy: Lipid lowering,Indication,Proxy,190,0.010377976840725367,0.39737360240069824
+Indication: Breast and nipple neoplasms,Proxy: Antidiabetic,Indication,Proxy,151,0.01044693510446935,0.4846399565120905
+Indication: Breast and nipple neoplasms,Proxy: Thyroid,Indication,Proxy,286,0.018861702829255426,0.8225876018192103
+Indication: Breast and nipple neoplasms,Proxy: Respiratory,Indication,Proxy,105,0.008561643835616438,0.4863344084078262
+Indication: Breast and nipple neoplasms,Proxy: Antithrombotic,Indication,Proxy,191,0.011888460102078925,0.49966664976147324
+Indication: Breast and nipple neoplasms,CV category: arrhythmias,Indication,CV category,70,0.0074309978768577496,0.7549741346949365
+Indication: Breast and nipple neoplasms,CV category: cardiac failure,Indication,CV category,84,0.00815613166326828,0.6415799803466382
+Indication: Breast and nipple neoplasms,CV category: ischemic events,Indication,CV category,138,0.011023244668104481,0.6046708315495795
+Indication: Breast and nipple neoplasms,CV category: DVT / PE,Indication,CV category,111,0.011167002012072434,0.9509803803786968
+Indication: Breast and nipple neoplasms,CV category: myocarditis,Indication,CV category,400,0.02950940612320177,1.4096406599034357
+Indication: Breast and nipple neoplasms,CV category: vasculitis,Indication,CV category,31,0.0038394847659152837,0.926505251121698
+Indication: Breast and nipple neoplasms,CV category: haemorrhage (central),Indication,CV category,20,0.0023957834211787254,0.4473079835636165
+Indication: Breast and nipple neoplasms,CV category: haemorrhage (peripheral),Indication,CV category,1,0.00013528138528138528,0.3338834591599852
+Indication: Breast and nipple neoplasms,CV category: Other cardiovascular events,Indication,CV category,302,0.016128170894526034,0.6030670135545186
+Indication: Hepatic neoplasms,Proxy: Antihypertensive,Indication,Proxy,959,0.034978298136192874,1.2291652912317446
+Indication: Hepatic neoplasms,Proxy: Lipid lowering,Indication,Proxy,315,0.018732159847764034,0.8100098710453842
+Indication: Hepatic neoplasms,Proxy: Antidiabetic,Indication,Proxy,390,0.03035491905354919,1.5390092205976669
+Indication: Hepatic neoplasms,Proxy: Thyroid,Indication,Proxy,248,0.01792684689894463,0.8770051672722783
+Indication: Hepatic neoplasms,Proxy: Respiratory,Indication,Proxy,82,0.007509157509157509,0.4669752847343726
+Indication: Hepatic neoplasms,Proxy: Antithrombotic,Indication,Proxy,209,0.01423608745998229,0.6722450721754323
+Indication: Hepatic neoplasms,CV category: arrhythmias,Indication,CV category,34,0.004203238966497713,0.45086580160370016
+Indication: Hepatic neoplasms,CV category: cardiac failure,Indication,CV category,184,0.020833333333333332,1.7279202166651304
+Indication: Hepatic neoplasms,CV category: ischemic events,Indication,CV category,225,0.02033438770899232,1.212151201046142
+Indication: Hepatic neoplasms,CV category: DVT / PE,Indication,CV category,109,0.012711370262390671,1.1481785291551534
+Indication: Hepatic neoplasms,CV category: myocarditis,Indication,CV category,175,0.014098122935631998,0.7582646686881928
+Indication: Hepatic neoplasms,CV category: vasculitis,Indication,CV category,13,0.001933085501858736,0.4777095116961726
+Indication: Hepatic neoplasms,CV category: haemorrhage (central),Indication,CV category,58,0.008353737577416103,1.5949203248061543
+Indication: Hepatic neoplasms,CV category: haemorrhage (peripheral),Indication,CV category,2,0.00033200531208499334,0.8210304135085867
+Indication: Hepatic neoplasms,CV category: Other cardiovascular events,Indication,CV category,259,0.014884202057353026,0.6359057329507296
+Indication: Bladder and urinary tract neoplasms,Proxy: Antihypertensive,Indication,Proxy,985,0.03601330847135388,1.271026002452413
+Indication: Bladder and urinary tract neoplasms,Proxy: Lipid lowering,Indication,Proxy,553,0.03343814245978958,1.4316320507991827
+Indication: Bladder and urinary tract neoplasms,Proxy: Antidiabetic,Indication,Proxy,323,0.0250873786407767,1.2832334176224165
+Indication: Bladder and urinary tract neoplasms,Proxy: Thyroid,Indication,Proxy,214,0.01547584610934336,0.7618873599496238
+Indication: Bladder and urinary tract neoplasms,Proxy: Respiratory,Indication,Proxy,110,0.010136380390711389,0.6306657587249368
+Indication: Bladder and urinary tract neoplasms,Proxy: Antithrombotic,Indication,Proxy,397,0.027468345672178787,1.285577822368922
+Indication: Bladder and urinary tract neoplasms,CV category: arrhythmias,Indication,CV category,73,0.009113607990012484,0.9745805997080181
+Indication: Bladder and urinary tract neoplasms,CV category: cardiac failure,Indication,CV category,98,0.01103852218968236,0.9265278164454873
+Indication: Bladder and urinary tract neoplasms,CV category: ischemic events,Indication,CV category,219,0.019853141147674735,1.1878043642110658
+Indication: Bladder and urinary tract neoplasms,CV category: DVT / PE,Indication,CV category,119,0.013958944281524928,1.261991438298446
+Indication: Bladder and urinary tract neoplasms,CV category: myocarditis,Indication,CV category,220,0.017845554834523037,0.9596922251284774
+Indication: Bladder and urinary tract neoplasms,CV category: vasculitis,Indication,CV category,32,0.004800480048004801,1.1838509810838524
+Indication: Bladder and urinary tract neoplasms,CV category: haemorrhage (central),Indication,CV category,27,0.003893856359965388,0.7474829430204684
+Indication: Bladder and urinary tract neoplasms,CV category: haemorrhage (peripheral),Indication,CV category,1,0.0001670843776106934,0.4132908335748092
+Indication: Bladder and urinary tract neoplasms,CV category: Other cardiovascular events,Indication,CV category,246,0.014159088292851387,0.6080714417428413
+Indication: Lymphomas,Proxy: Antihypertensive,Indication,Proxy,47,0.0020113835751273163,0.36095897418408757
+Indication: Lymphomas,Proxy: Lipid lowering,Indication,Proxy,23,0.0018936275316976782,0.35438546266412796
+Indication: Lymphomas,Proxy: Antidiabetic,Indication,Proxy,16,0.001937046004842615,0.3783248792397339
+Indication: Lymphomas,Proxy: Thyroid,Indication,Proxy,37,0.004073543983265441,0.7840080106531386
+Indication: Lymphomas,Proxy: Respiratory,Indication,Proxy,18,0.0029890401859847225,0.614215614734782
+Indication: Lymphomas,Proxy: Antithrombotic,Indication,Proxy,27,0.002726997273002727,0.5203713888434705
+Indication: Lymphomas,CV category: arrhythmias,Indication,CV category,16,0.005087440381558029,1.2713252287142327
+Indication: Lymphomas,CV category: cardiac failure,Indication,CV category,22,0.005456349206349206,1.2379321681724333
+Indication: Lymphomas,CV category: ischemic events,Indication,CV category,23,0.003647898493259318,0.7424554828030802
+Indication: Lymphomas,CV category: DVT / PE,Indication,CV category,11,0.0029641606036108865,0.6942948010644512
+Indication: Lymphomas,CV category: myocarditis,Indication,CV category,31,0.004081632653061225,0.804845963598236
+Indication: Lymphomas,CV category: vasculitis,Indication,CV category,3,0.001692047377326565,0.6605566905267924
+Indication: Lymphomas,CV category: haemorrhage (central),Indication,CV category,3,0.0014734774066797642,0.49431132248033655
+Indication: Lymphomas,CV category: Other cardiovascular events,Indication,CV category,51,0.004032576895706492,0.7502939716219394
+Indication: Pancreatic neoplasms,Proxy: Antihypertensive,Indication,Proxy,219,0.009466585977349356,1.7918796664668375
+Indication: Pancreatic neoplasms,Proxy: Lipid lowering,Indication,Proxy,98,0.008159866777685262,1.608714138079036
+Indication: Pancreatic neoplasms,Proxy: Antidiabetic,Indication,Proxy,162,0.02011672668570719,4.080981957008031
+Indication: Pancreatic neoplasms,Proxy: Thyroid,Indication,Proxy,53,0.00588496557850322,1.1964633126858621
+Indication: Pancreatic neoplasms,Proxy: Respiratory,Indication,Proxy,29,0.004873949579831933,1.0542681499550333
+Indication: Pancreatic neoplasms,Proxy: Antithrombotic,Indication,Proxy,149,0.015332372916237909,3.0594309442281387
+Indication: Pancreatic neoplasms,CV category: arrhythmias,Indication,CV category,14,0.004536616979909268,1.1851394616015047
+Indication: Pancreatic neoplasms,CV category: cardiac failure,Indication,CV category,40,0.010118897040222615,2.3979432430349776
+Indication: Pancreatic neoplasms,CV category: ischemic events,Indication,CV category,33,0.0052935514918190565,1.1349095832474316
+Indication: Pancreatic neoplasms,CV category: DVT / PE,Indication,CV category,28,0.007707129094412331,1.8828425317378745
+Indication: Pancreatic neoplasms,CV category: myocarditis,Indication,CV category,32,0.004247975574140449,0.8851274214339
+Indication: Pancreatic neoplasms,CV category: haemorrhage (central),Indication,CV category,6,0.0030425963488843813,1.053259280912014
+Indication: Pancreatic neoplasms,CV category: Other cardiovascular events,Indication,CV category,53,0.0042116973935155755,0.8306955638145349
+Indication: Head and neck neoplasms,Proxy: Antihypertensive,Indication,Proxy,34,0.001486208856056301,0.5286202492319376
+Indication: Head and neck neoplasms,Proxy: Lipid lowering,Indication,Proxy,20,0.001717327837884252,0.6238539801437053
+Indication: Head and neck neoplasms,Proxy: Antidiabetic,Indication,Proxy,8,0.00103026400515132,0.3829479938536614
+Indication: Head and neck neoplasms,Proxy: Thyroid,Indication,Proxy,29,0.0033768048439683277,1.244003683331721
+Indication: Head and neck neoplasms,Proxy: Respiratory,Indication,Proxy,9,0.0016280752532561505,0.6217213045278751
+Indication: Head and neck neoplasms,Proxy: Antithrombotic,Indication,Proxy,17,0.0018069727891156463,0.6632900149865705
+Indication: Head and neck neoplasms,CV category: arrhythmias,Indication,CV category,1,0.0003763643206624012,0.16085759640299738
+Indication: Head and neck neoplasms,CV category: cardiac failure,Indication,CV category,3,0.0008455467869222097,0.34174354059342676
+Indication: Head and neck neoplasms,CV category: ischemic events,Indication,CV category,16,0.002754346703391289,1.0456045336491797
+Indication: Head and neck neoplasms,CV category: DVT / PE,Indication,CV category,8,0.002491435689816257,1.022224080367435
+Indication: Head and neck neoplasms,CV category: myocarditis,Indication,CV category,24,0.0033807578532187633,1.2614417783062557
+Indication: Head and neck neoplasms,CV category: vasculitis,Indication,CV category,5,0.003943217665615142,2.228762221261479
+Indication: Head and neck neoplasms,CV category: haemorrhage (central),Indication,CV category,2,0.001303780964797914,0.6671357156082207
+Indication: Head and neck neoplasms,CV category: Other cardiovascular events,Indication,CV category,28,0.0023013068135119587,0.8339196445102759
+Indication: Other indication,Proxy: Antihypertensive,Indication,Proxy,3155,0.0575877048881101,0.6780481729833725
+Indication: Other indication,Proxy: Lipid lowering,Indication,Proxy,1639,0.0363761457709124,0.7066888131903193
+Indication: Other indication,Proxy: Antidiabetic,Indication,Proxy,975,0.023309744668643013,0.645135195931963
+Indication: Other indication,Proxy: Thyroid,Indication,Proxy,1369,0.03238090732768816,0.8117521076490283
+Indication: Other indication,Proxy: Respiratory,Indication,Proxy,678,0.0169971671388102,0.6474097602192148
+Indication: Other indication,Proxy: Antithrombotic,Indication,Proxy,1423,0.03306841420338353,0.7674599953979367
+Indication: Other indication,CV category: arrhythmias,Indication,CV category,424,0.011378273937312151,0.9427656273630136
+Indication: Other indication,CV category: cardiac failure,Indication,CV category,496,0.013023500065642641,0.7810108095864492
+Indication: Other indication,CV category: ischemic events,Indication,CV category,913,0.02285814430924841,0.824735257238421
+Indication: Other indication,CV category: DVT / PE,Indication,CV category,469,0.012413975648491265,0.828371734336493
+Indication: Other indication,CV category: myocarditis,Indication,CV category,1095,0.026669589361391202,0.7955480149037035
+Indication: Other indication,CV category: vasculitis,Indication,CV category,117,0.003233294644337589,0.7209014573058652
+Indication: Other indication,CV category: haemorrhage (central),Indication,CV category,207,0.005693225886300503,0.9544448738390351
+Indication: Other indication,CV category: haemorrhage (peripheral),Indication,CV category,24,0.0006747828042848708,1.651999823042305
+Indication: Other indication,CV category: Other cardiovascular events,Indication,CV category,1961,0.043323612583951926,0.8073095227736145
+Proxy: Antihypertensive,Proxy: Lipid lowering,Proxy,Proxy,8216,0.32373221955159776,5.612537671103022
+Proxy: Antihypertensive,Proxy: Antidiabetic,Proxy,Proxy,4932,0.19911182882519177,5.17033595724773
+Proxy: Antihypertensive,Proxy: Thyroid,Proxy,Proxy,4429,0.1695830302102079,4.1607845918312005
+Proxy: Antihypertensive,Proxy: Respiratory,Proxy,Proxy,2912,0.11859574814694143,4.405452212526115
+Proxy: Antihypertensive,Proxy: Antithrombotic,Proxy,Proxy,5420,0.20899205675946633,4.631265817501603
+Proxy: Antihypertensive,CV category: arrhythmias,Proxy,CV category,574,0.023903718818973057,2.0220847379412294
+Proxy: Antihypertensive,CV category: cardiac failure,Proxy,CV category,653,0.026302009908567285,1.629063919353052
+Proxy: Antihypertensive,CV category: ischemic events,Proxy,CV category,1035,0.03873647965866986,1.4812682313015957
+Proxy: Antihypertensive,CV category: DVT / PE,Proxy,CV category,546,0.022193317616453948,1.527899000944381
+Proxy: Antihypertensive,CV category: myocarditis,Proxy,CV category,1202,0.043159784560143626,1.383586514281041
+Proxy: Antihypertensive,CV category: vasculitis,Proxy,CV category,113,0.004894105418164494,1.1031080671030387
+Proxy: Antihypertensive,CV category: haemorrhage (central),Proxy,CV category,174,0.007470696835687605,1.2710988565404266
+Proxy: Antihypertensive,CV category: haemorrhage (peripheral),Proxy,CV category,6,0.0002668564312399929,0.6543341404358354
+Proxy: Antihypertensive,CV category: Other cardiovascular events,Proxy,CV category,2476,0.07823559150657229,1.6149634486833417
+Proxy: Lipid lowering,Proxy: Antidiabetic,Proxy,Proxy,3229,0.2120436038875755,6.791282823572205
+Proxy: Lipid lowering,Proxy: Thyroid,Proxy,Proxy,2293,0.13481890874882407,4.321770327630645
+Proxy: Lipid lowering,Proxy: Respiratory,Proxy,Proxy,1673,0.1149986252405829,5.077888277954674
+Proxy: Lipid lowering,Proxy: Antithrombotic,Proxy,Proxy,3054,0.17906772207563765,5.235492372852071
+Proxy: Lipid lowering,CV category: arrhythmias,Proxy,CV category,306,0.023473458115986497,2.1627033941087017
+Proxy: Lipid lowering,CV category: cardiac failure,Proxy,CV category,285,0.02043010752688172,1.4264543580295652
+Proxy: Lipid lowering,CV category: ischemic events,Proxy,CV category,579,0.036346516007532956,1.6624936648019668
+Proxy: Lipid lowering,CV category: DVT / PE,Proxy,CV category,277,0.020328783208571847,1.555141280744225
+Proxy: Lipid lowering,CV category: myocarditis,Proxy,CV category,595,0.034568905414826864,1.3740637894231211
+Proxy: Lipid lowering,CV category: vasculitis,Proxy,CV category,51,0.004283554510330925,0.9988444703822585
+Proxy: Lipid lowering,CV category: haemorrhage (central),Proxy,CV category,93,0.007668838129793023,1.3630164734594266
+Proxy: Lipid lowering,CV category: haemorrhage (peripheral),Proxy,CV category,4,0.00035584022773774577,0.8751780121444551
+Proxy: Lipid lowering,CV category: Other cardiovascular events,Proxy,CV category,1124,0.051666283612962535,1.4708434295011477
+Proxy: Antidiabetic,Proxy: Thyroid,Proxy,Proxy,1309,0.09284346407546634,3.7861178879773476
+Proxy: Antidiabetic,Proxy: Respiratory,Proxy,Proxy,945,0.08301853641395063,4.401653646654024
+Proxy: Antidiabetic,Proxy: Antithrombotic,Proxy,Proxy,1726,0.11911663216011042,4.540734897011236
+Proxy: Antidiabetic,CV category: arrhythmias,Proxy,CV category,171,0.018430696270748007,1.8546779252392287
+Proxy: Antidiabetic,CV category: cardiac failure,Proxy,CV category,199,0.019619441979690427,1.5284912390297143
+Proxy: Antidiabetic,CV category: ischemic events,Proxy,CV category,345,0.028115068046613966,1.5201883065907615
+Proxy: Antidiabetic,CV category: DVT / PE,Proxy,CV category,158,0.01603735282176208,1.361269220453599
+Proxy: Antidiabetic,CV category: myocarditis,Proxy,CV category,378,0.027925531914893616,1.3396106333544153
+Proxy: Antidiabetic,CV category: vasculitis,Proxy,CV category,31,0.0038590812896800697,0.9317217734089803
+Proxy: Antidiabetic,CV category: haemorrhage (central),Proxy,CV category,53,0.006405607928450568,1.192040148810267
+Proxy: Antidiabetic,CV category: haemorrhage (peripheral),Proxy,CV category,3,0.0004082188052796299,1.0072899909757915
+Proxy: Antidiabetic,CV category: Other cardiovascular events,Proxy,CV category,649,0.03539292141571686,1.303291874288853
+Proxy: Thyroid,Proxy: Respiratory,Proxy,Proxy,903,0.07360013040997636,3.76916946909013
+Proxy: Thyroid,Proxy: Antithrombotic,Proxy,Proxy,1559,0.10057415650603187,3.6754060639179618
+Proxy: Thyroid,CV category: arrhythmias,Proxy,CV category,135,0.013290017720023627,1.3121395246828305
+Proxy: Thyroid,CV category: cardiac failure,Proxy,CV category,199,0.018112314553563304,1.3697358112988407
+Proxy: Thyroid,CV category: ischemic events,Proxy,CV category,363,0.02771627090173322,1.4333715300108776
+Proxy: Thyroid,CV category: DVT / PE,Proxy,CV category,200,0.018772292096865026,1.5441546377689224
+Proxy: Thyroid,CV category: myocarditis,Proxy,CV category,374,0.02600111234705228,1.1877697079205172
+Proxy: Thyroid,CV category: vasculitis,Proxy,CV category,26,0.0029272686331907227,0.7002800520951031
+Proxy: Thyroid,CV category: haemorrhage (central),Proxy,CV category,66,0.007248764415156508,1.3302485847895644
+Proxy: Thyroid,CV category: haemorrhage (peripheral),Proxy,CV category,3,0.0003661662394727206,0.9026686825357758
+Proxy: Thyroid,CV category: Other cardiovascular events,Proxy,CV category,908,0.04798647077475954,1.634017471575926
+Proxy: Respiratory,Proxy: Antithrombotic,Proxy,Proxy,1319,0.10417818497748993,5.0076455330458325
+Proxy: Respiratory,CV category: arrhythmias,Proxy,CV category,144,0.02037063233837884,2.253919044010608
+Proxy: Respiratory,CV category: cardiac failure,Proxy,CV category,125,0.015662197719584013,1.3855535608350884
+Proxy: Respiratory,CV category: ischemic events,Proxy,CV category,200,0.019646365422396856,1.2717791964470553
+Proxy: Respiratory,CV category: DVT / PE,Proxy,CV category,150,0.019674711437565582,1.8650119777809548
+Proxy: Respiratory,CV category: myocarditis,Proxy,CV category,228,0.019912663755458516,1.166071180124758
+Proxy: Respiratory,CV category: vasculitis,Proxy,CV category,14,0.002407980736154111,0.6072339084007692
+Proxy: Respiratory,CV category: haemorrhage (central),Proxy,CV category,34,0.005613339937262671,1.1035635787122113
+Proxy: Respiratory,CV category: haemorrhage (peripheral),Proxy,CV category,2,0.00039108330074305825,0.9690957476926562
+Proxy: Respiratory,CV category: Other cardiovascular events,Proxy,CV category,500,0.03076923076923077,1.4490067997796892
+Proxy: Antithrombotic,CV category: arrhythmias,Proxy,CV category,288,0.026634606492185332,2.546065703173836
+Proxy: Antithrombotic,CV category: cardiac failure,Proxy,CV category,265,0.022593571489470544,1.6590538312183316
+Proxy: Antithrombotic,CV category: ischemic events,Proxy,CV category,542,0.03948710476468017,1.9466250399022487
+Proxy: Antithrombotic,CV category: DVT / PE,Proxy,CV category,355,0.0313964800566021,2.4929870204897826
+Proxy: Antithrombotic,CV category: myocarditis,Proxy,CV category,542,0.036075612353567627,1.5656360016342874
+Proxy: Antithrombotic,CV category: vasculitis,Proxy,CV category,55,0.005692992443846393,1.347385802219974
+Proxy: Antithrombotic,CV category: haemorrhage (central),Proxy,CV category,65,0.006556384910227961,1.1916071392229888
+Proxy: Antithrombotic,CV category: haemorrhage (peripheral),Proxy,CV category,1,0.00011107408641563923,0.27367680450286225
+Proxy: Antithrombotic,CV category: Other cardiovascular events,Proxy,CV category,887,0.04490911852564427,1.451861995179658
+CV category: arrhythmias,CV category: cardiac failure,CV category,CV category,149,0.02934226073257188,3.8458107500806813
+CV category: arrhythmias,CV category: ischemic events,CV category,CV category,184,0.025146918135848025,2.7245066909322073
+CV category: arrhythmias,CV category: DVT / PE,CV category,CV category,94,0.019579254322016248,2.7214888212551105
+CV category: arrhythmias,CV category: myocarditis,CV category,CV category,509,0.061399276236429434,6.061726422714219
+CV category: arrhythmias,CV category: vasculitis,CV category,CV category,9,0.003061224489795918,0.9089894098527435
+CV category: arrhythmias,CV category: haemorrhage (central),CV category,CV category,15,0.0046918986549890525,1.1336997105340436
+CV category: arrhythmias,CV category: Other cardiovascular events,CV category,CV category,341,0.025203252032520326,2.3011404838816008
+CV category: cardiac failure,CV category: ischemic events,CV category,CV category,155,0.01881296273819638,1.625321344635842
+CV category: cardiac failure,CV category: DVT / PE,CV category,CV category,145,0.025695552011341487,2.9729266095490003
+CV category: cardiac failure,CV category: myocarditis,CV category,CV category,411,0.044284021118413966,3.4662338276685825
+CV category: cardiac failure,CV category: vasculitis,CV category,CV category,10,0.0026096033402922755,0.7152433010714943
+CV category: cardiac failure,CV category: haemorrhage (central),CV category,CV category,33,0.008104125736738703,1.7662745098039216
+CV category: cardiac failure,CV category: Other cardiovascular events,CV category,CV category,760,0.054270208511853754,3.6319497495968083
+CV category: ischemic events,CV category: DVT / PE,CV category,CV category,275,0.03531526903814049,3.2345755167700814
+CV category: ischemic events,CV category: myocarditis,CV category,CV category,439,0.0380844972672855,2.123972893014429
+CV category: ischemic events,CV category: vasculitis,CV category,CV category,60,0.009907529722589167,2.461917324273085
+CV category: ischemic events,CV category: haemorrhage (central),CV category,CV category,104,0.016573705179282867,3.193346286259672
+CV category: ischemic events,CV category: Other cardiovascular events,CV category,CV category,502,0.030358006773101114,1.376253293013698
+CV category: DVT / PE,CV category: myocarditis,CV category,CV category,169,0.018387553041018388,1.5987472098312987
+CV category: DVT / PE,CV category: vasculitis,CV category,CV category,13,0.0037174721189591076,1.0429757520756613
+CV category: DVT / PE,CV category: haemorrhage (central),CV category,CV category,33,0.008823529411764706,1.9812316715542522
+CV category: DVT / PE,CV category: haemorrhage (peripheral),CV category,CV category,1,0.0003575259206292456,0.8962714704650189
+CV category: DVT / PE,CV category: Other cardiovascular events,CV category,CV category,336,0.02383654937570942,1.8011197014129565
+CV category: myocarditis,CV category: vasculitis,CV category,CV category,23,0.003111892842646462,0.7590293053288867
+CV category: myocarditis,CV category: haemorrhage (central),CV category,CV category,24,0.0031360250882007056,0.5926965676060971
+CV category: myocarditis,CV category: Other cardiovascular events,CV category,CV category,842,0.048130787698639536,1.8565867184685036
+CV category: vasculitis,CV category: haemorrhage (central),CV category,CV category,6,0.0032948929159802307,1.2566379911648453
+CV category: vasculitis,CV category: haemorrhage (peripheral),CV category,CV category,3,0.0035335689045936395,9.379905005480452
+CV category: vasculitis,CV category: Other cardiovascular events,CV category,CV category,47,0.003778438781252512,0.878898595011127
+CV category: haemorrhage (central),CV category: haemorrhage (peripheral),CV category,CV category,2,0.0017969451931716084,4.67948051948052
+CV category: haemorrhage (central),CV category: Other cardiovascular events,CV category,CV category,140,0.011103180268062495,1.959112657677251
+CV category: haemorrhage (peripheral),CV category: Other cardiovascular events,CV category,CV category,7,0.000594883997620464,1.4623376623376623

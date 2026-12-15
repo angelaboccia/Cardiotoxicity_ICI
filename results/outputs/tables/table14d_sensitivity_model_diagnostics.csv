@@ -1,0 +1,6 @@
+outcome,outcome_label,model,scenario,n_complete_case,n_total,pct_retained,events,n_parameters,events_per_parameter,method,flags,dropped_zero_variance_terms,status
+cv_any,Any cardiovascular event,M2_demog_indication,"S0 primary (cv_any, curated PTs)",128387,171152,75.01343834720015,22718,17,1336.3529411764705,ML,,,ok
+cv_any,Any cardiovascular event,M2_demog_indication,S1 ICI primary suspect only,105979,143069,74.0754461134138,18092,17,1064.235294117647,ML,,,ok
+cv_any,Any cardiovascular event,M2_demog_indication,S2 strict regimen definition (suspect partners),131367,174583,75.24615798789115,23197,17,1364.5294117647059,ML,,,ok
+cv_any_broad,Any CV event (broad SMQ list),M2_demog_indication,S3 broad SMQ PT list,128387,171152,75.01343834720015,22718,17,1336.3529411764705,ML,,,ok
+cv_any,Any cardiovascular event,M2_demog_indication,S7 top-5 indications only,89493,114018,78.49023838341314,16607,10,1660.7,ML,,,ok

@@ -1,0 +1,9 @@
+cluster,regimen_model,ind_model,cv_arrhythmias,cv_cardiac_failure,cv_ischemic_events,cv_dvt_pe,cv_myocarditis,cv_vasculitis,cv_haemorrhage_central,cv_haemorrhage_peripheral,cv_other_cardiovascular_events,prx_antihypertensive,prx_lipid_lowering,prx_antidiabetic,prx_thyroid,prx_respiratory,prx_antithrombotic
+1,ICI monotherapy,Lung and pleural neoplasms,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,ICI monotherapy,Other indication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3,ICI + TKI,Renal neoplasms,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,ICI + CHEMO,Lung and pleural neoplasms,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+5,ICI monotherapy,Melanoma and skin neoplasms,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+6,ICI + ICI,Melanoma and skin neoplasms,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+7,ICI monotherapy,Lung and pleural neoplasms,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+8,ICI + TKI,Uterine and cervical neoplasms,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

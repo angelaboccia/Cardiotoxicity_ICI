@@ -1,0 +1,13 @@
+outcome,n_reports
+total_reports,15488744
+cv_any,2307069
+cv_any_broad,2307069
+cv_arrhythmias,207815
+cv_cardiac_failure,301616
+cv_ischemic_events,597734
+cv_dvt_pe,185057
+cv_myocarditis,262161
+cv_vasculitis,33928
+cv_haemorrhage_central,141492
+cv_haemorrhage_peripheral,5884
+cv_other_cardiovascular_events,1042274

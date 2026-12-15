@@ -1,0 +1,13 @@
+population,comparison,groups_compared,n,H,df,p_value
+sens6_plausible_only,across regimens (any CV event),4,13551,11.67000826822848,3,0.008603454885946413
+sens6_plausible_only,across CV categories (overlapping reports),9,15899,260.7273193917859,8,9.143917481369504e-52
+sens6_plausible_only,across CV categories (single-category reports only),9,11591,264.80640907053714,8,1.2457760862246229e-52
+sens6_plausible_only,across regimens within category: arrhythmias,4,1201,6.660262041932689,3,0.08355197373002511
+sens6_plausible_only,across regimens within category: cardiac failure,4,1444,4.384357759416677,3,0.22284017635049258
+sens6_plausible_only,across regimens within category: ischemic events,4,2633,46.42902813680989,3,4.596935566092246e-10
+sens6_plausible_only,across regimens within category: DVT / PE,4,1501,11.156584835012136,3,0.010908605626501408
+sens6_plausible_only,across regimens within category: myocarditis,4,3145,19.09285851620722,3,0.00026157408677631924
+sens6_plausible_only,across regimens within category: vasculitis,4,274,10.11810832077111,3,0.017588395850674326
+sens6_plausible_only,across regimens within category: haemorrhage (central),4,469,1.6868558958099975,3,0.6398599740489026
+sens6_plausible_only,across regimens within category: haemorrhage (peripheral),3,32,0.7619807636868726,2,0.683184460563403
+sens6_plausible_only,across regimens within category: Other cardiovascular events,4,5196,81.83836084131252,3,1.237818549637728e-17

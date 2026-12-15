@@ -1,0 +1,80 @@
+section,kind,name,file,n_rows,description
+QC,table,tableQC_file_linkage,outputs/tables/tableQC_file_linkage.csv,7.0,"Linkage of every table to DEMO by primaryid (rows, duplicates removed, orphan ids, coverage)"
+QC,table,tableQC_regimen_detail,outputs/tables/tableQC_regimen_detail.csv,82.0,Regimen x detailed composition (review unclassified combinations)
+QC,table,tableQC_indication_unmapped_pt,outputs/tables/tableQC_indication_unmapped_pt.csv,3758.0,Indication PTs not assigned to a protocol group (review the HLT mapping)
+QC,table,tableQC_integrity_checks,outputs/tables/tableQC_integrity_checks.csv,6.0,Integrity checks of the dataset built from the pre-filtered tables
+QC,table,analysis_dataset_report_level,outputs/tables/analysis_dataset_report_level.csv,201420.0,Report-level analysis dataset built from the pre-filtered tables (audit)
+3.2/3.4,table,table0_cohort_flow,outputs/tables/table0_cohort_flow.csv,7.0,Cohort flow: FAERS -> eligible ICI reports -> four-regimen analysis population
+3.8.1,table,table1_characteristics_by_regimen,outputs/tables/table1_characteristics_by_regimen.csv,45.0,"Table 1: characteristics by regimen (display format, with p-values)"
+3.8.1,table,table1_long_numeric,outputs/tables/table1_long_numeric.csv,190.0,Table 1 in long numeric format (for plotting/meta-analysis)
+3.8.1,table,table1b_all_ici_reports_incl_unclassified,outputs/tables/table1b_all_ici_reports_incl_unclassified.csv,9.0,Descriptive table of all eligible ICI reports incl. Other/mixed/unclassified
+3.8.1,table,table2_cv_categories_by_regimen,outputs/tables/table2_cv_categories_by_regimen.csv,40.0,"CV macro-category frequency by regimen (report level, Wilson 95% CI)"
+3.8.1,table,table2b_top_pt_by_regimen,outputs/tables/table2b_top_pt_by_regimen.csv,60.0,Top 15 curated CV PTs per regimen
+3.6/3.8.1,table,table_indication_by_regimen,outputs/tables/table_indication_by_regimen.csv,14.0,Therapeutic indication distribution across regimens
+3.8.1,table,table_serious_outcomes_by_regimen,outputs/tables/table_serious_outcomes_by_regimen.csv,15.0,Death and serious outcomes by regimen
+3.8.1,table,table_reports_by_year_regimen,outputs/tables/table_reports_by_year_regimen.csv,18.0,Number of reports per year and regimen
+3.8.1,figure,fig1_population_overview,outputs/figures/fig1_population_overview.png,,"Reports per regimen, age distribution, reports per year"
+3.8.1,figure,fig2_cv_categories_by_regimen,outputs/figures/fig2_cv_categories_by_regimen.png,,CV category frequency by regimen with CI
+3.6/3.8.1,figure,fig3_indication_by_regimen,outputs/figures/fig3_indication_by_regimen.png,,Indication distribution by regimen
+3.8.2,table,table3_disproportionality_all_comparators,outputs/tables/table3_disproportionality_all_comparators.csv,176.0,ROR/PRR/IC by regimen x event x comparator (A primary; B-D sensitivity 5)
+3.8.2,table,table3a_ror_primary_comparator,outputs/tables/table3a_ror_primary_comparator.csv,44.0,ROR with 95% CI vs primary comparator
+3.8.2,figure,fig4_ror_heatmap,outputs/figures/fig4_ror_heatmap.png,,Heatmap of ROR by regimen and CV category (primary comparator)
+3.8.2,figure,fig5_ror_forest_primary,outputs/figures/fig5_ror_forest_primary.png,,Forest plot of ROR by regimen and CV category (primary comparator)
+3.9(5),figure,fig6_ror_alternative_comparators,outputs/figures/fig6_ror_alternative_comparators.png,,Any-CV ROR under four comparator definitions
+3.8.3,table,table4_logistic_coefficients,outputs/tables/table4_logistic_coefficients.csv,430.0,"All model coefficients (OR, 95% CI, p) by outcome and specification"
+3.8.3,table,table4b_regimen_likelihood_ratio_tests,outputs/tables/table4b_regimen_likelihood_ratio_tests.csv,30.0,Likelihood-ratio test for the overall contribution of regimen
+3.8.3,table,table5_pairwise_regimen_contrasts,outputs/tables/table5_pairwise_regimen_contrasts.csv,180.0,"Six pairwise regimen contrasts (OR, 95% CI, Holm-adjusted p)"
+3.8.3,table,table4c_model_diagnostics,outputs/tables/table4c_model_diagnostics.csv,30.0,"Model diagnostics: n, events, events per parameter, ML vs Firth, separation flags, dropped terms"
+3.8.3,table,table4d_regimen_effects_vs_monotherapy,outputs/tables/table4d_regimen_effects_vs_monotherapy.csv,90.0,Regimen ORs vs ICI monotherapy (all outcomes and specifications)
+3.8.3,figure,fig7_logistic_any_cv_by_model,outputs/figures/fig7_logistic_any_cv_by_model.png,,"Forest: regimen ORs for any CV event, M1/M2/M3"
+3.8.3,figure,fig8_logistic_categories_M2,outputs/figures/fig8_logistic_categories_M2.png,,Forest: regimen ORs by CV category (M2)
+3.8.3,figure,fig9_pairwise_contrasts_any_cv,outputs/figures/fig9_pairwise_contrasts_any_cv.png,,Forest: six pairwise regimen contrasts for any CV event
+3.8.3,figure,fig10_covariates_M3_any_cv,outputs/figures/fig10_covariates_M3_any_cv.png,,Forest: covariate ORs in the extended model
+3.8.4,table,table_cv_by_indication_regimen,outputs/tables/table_cv_by_indication_regimen.csv,48.0,Any-CV reporting by indication x regimen with cell sizes (cells entering the interaction model flagged)
+3.8.4,table,table_cv_categories_by_indication,outputs/tables/table_cv_categories_by_indication.csv,108.0,CV category frequency by indication
+3.8.4,figure,fig11_cv_by_indication_regimen,outputs/figures/fig11_cv_by_indication_regimen.png,,Heatmap of CV reporting by indication and regimen
+3.8.4,table,table6_regimen_by_indication_interaction,outputs/tables/table6_regimen_by_indication_interaction.csv,9.0,Likelihood-ratio test of regimen x indication interaction (top indications)
+3.8.4,table,table6b_indication_stratified_regimen_effects,outputs/tables/table6b_indication_stratified_regimen_effects.csv,15.0,Regimen effect vs monotherapy within each frequent indication
+3.8.4,figure,fig12_indication_stratified_forest,outputs/figures/fig12_indication_stratified_forest.png,,Forest: regimen effects stratified by indication
+3.8.5,table,table7a_proxy_prevalence_by_regimen,outputs/tables/table7a_proxy_prevalence_by_regimen.csv,12.0,Prevalence of each proxy by regimen
+3.8.5,table,table7b_proxy_crude_association,outputs/tables/table7b_proxy_crude_association.csv,60.0,"CV event frequency with/without each proxy: crude OR, p, Holm p"
+3.8.5,table,table7c_proxy_adjusted_or_M3,outputs/tables/table7c_proxy_adjusted_or_M3.csv,60.0,Adjusted ORs of proxies (extended model M3)
+3.8.5/3.9(4),table,table7d_proxy_anyrole_sensitivity_any_cv,outputs/tables/table7d_proxy_anyrole_sensitivity_any_cv.csv,23.0,M3 with proxies defined by any drug role (sensitivity)
+3.8.5,figure,fig13_proxy_crude_or_heatmap,outputs/figures/fig13_proxy_crude_or_heatmap.png,,Heatmap of crude ORs: proxies x CV outcomes
+3.8.5,figure,fig14_proxy_adjusted_forest,outputs/figures/fig14_proxy_adjusted_forest.png,,Forest: adjusted proxy ORs (primary vs any-role definition)
+3.8.6,table,table8a_tto_data_quality_all,outputs/tables/table8a_tto_data_quality_all.csv,8.0,TTO date availability / data-quality status (all reports)
+3.8.6,table,table8a_tto_data_quality_cv_positive,outputs/tables/table8a_tto_data_quality_cv_positive.csv,8.0,TTO date availability / data-quality status (cv_positive reports)
+3.8.6,table,table8b_negative_tto_for_review,outputs/tables/table8b_negative_tto_for_review.csv,1450.0,Reports with negative TTO listed for data-quality investigation
+3.8.6,table,table9_tto_descriptives,outputs/tables/table9_tto_descriptives.csv,50.0,"TTO descriptives (n, median, IQR, mean, SD, range) by regimen and category [primary]"
+3.8.6,table,table9b_tto_kruskal_wallis,outputs/tables/table9b_tto_kruskal_wallis.csv,12.0,Kruskal–Wallis tests of TTO [primary]
+3.8.6,table,table9c_tto_dunn_posthoc,outputs/tables/table9c_tto_dunn_posthoc.csv,129.0,"Dunn post-hoc pairwise comparisons, Holm-adjusted [primary]"
+3.9(6),table,table9_tto_descriptives_sens6,outputs/tables/table9_tto_descriptives_sens6.csv,50.0,"TTO descriptives (n, median, IQR, mean, SD, range) by regimen and category [sens6_plausible_only]"
+3.9(6),table,table9b_tto_kruskal_wallis_sens6,outputs/tables/table9b_tto_kruskal_wallis_sens6.csv,12.0,Kruskal–Wallis tests of TTO [sens6_plausible_only]
+3.9(6),table,table9c_tto_dunn_posthoc_sens6,outputs/tables/table9c_tto_dunn_posthoc_sens6.csv,129.0,"Dunn post-hoc pairwise comparisons, Holm-adjusted [sens6_plausible_only]"
+3.8.6,figure,fig15_tto_by_regimen,outputs/figures/fig15_tto_by_regimen.png,,TTO box/strip plot and ECDF by regimen
+3.8.6,figure,fig16_tto_by_category_regimen,outputs/figures/fig16_tto_by_category_regimen.png,,TTO box plot by CV category and regimen
+3.8.7,table,table10_death_frequency,outputs/tables/table10_death_frequency.csv,102.0,Reported death by regimen and CV category (all ICI and CV-positive reports); last column of test rows = p-value
+3.8.7,table,table10b_death_by_regimen_and_cv_status,outputs/tables/table10b_death_by_regimen_and_cv_status.csv,8.0,Death by regimen and CV-event status
+3.8.7,table,table11_death_logistic_coefficients,outputs/tables/table11_death_logistic_coefficients.csv,104.0,Death models: all coefficients (all ICI reports / CV-positive reports)
+3.8.7,table,table11b_death_regimen_lr_tests,outputs/tables/table11b_death_regimen_lr_tests.csv,6.0,Death models: LR test of regimen
+3.8.7,table,table11c_death_pairwise_regimen_contrasts,outputs/tables/table11c_death_pairwise_regimen_contrasts.csv,36.0,Death models: six pairwise regimen contrasts (Holm)
+3.8.7,table,table11d_death_model_diagnostics,outputs/tables/table11d_death_model_diagnostics.csv,6.0,Death models: diagnostics
+3.8.7,figure,fig17_death_forest_D3,outputs/figures/fig17_death_forest_D3.png,,Forest plot of associations with reported death (all ICI vs CV-positive reports)
+3.8.7,figure,fig18_death_by_regimen,outputs/figures/fig18_death_by_regimen.png,,Reported death frequency by regimen (all vs CV-positive)
+3.8.8,table,table12_cluster_validity_by_k,outputs/tables/table12_cluster_validity_by_k.csv,7.0,Silhouette coefficient and cluster sizes by number of clusters (PAM on Gower distance)
+3.8.8,table,table12b_cluster_profiles,outputs/tables/table12b_cluster_profiles.csv,8.0,"Cluster profiles: size, composition and prevalence of clustering variables"
+3.8.8,table,table12c_cluster_medoids,outputs/tables/table12c_cluster_medoids.csv,8.0,Medoid (representative report) of each cluster
+3.8.8,table,exploratory_cluster_assignments,outputs/tables/exploratory_cluster_assignments.csv,171152.0,Cluster assignment of every report in the four-regimen population
+3.8.8,figure,fig19_cluster_validity_profiles,outputs/figures/fig19_cluster_validity_profiles.png,,"Silhouette vs k, per-cluster silhouette, cluster profile heatmap"
+3.8.8,figure,fig20_cluster_mds,outputs/figures/fig20_cluster_mds.png,,2-D MDS projection coloured by cluster
+3.8.9,table,table13_network_edges_all,outputs/tables/table13_network_edges_all.csv,385.0,All co-occurrence edges (weight = reports; also Jaccard and lift)
+3.8.9,table,table13b_network_node_metrics,outputs/tables/table13b_network_node_metrics.csv,31.0,"Node degree, weighted degree and betweenness centrality"
+3.8.9,figure,fig21_cooccurrence_network,outputs/figures/fig21_cooccurrence_network.png,,Layered multilayer co-occurrence network (cross-layer edges)
+3.8.9,figure,fig22_network_lift_heatmap,outputs/figures/fig22_network_lift_heatmap.png,,Lift of co-occurrence between regimens/indications/proxies and CV categories
+3.9,table,table14_sensitivity_regimen_effects,outputs/tables/table14_sensitivity_regimen_effects.csv,15.0,"Regimen ORs vs monotherapy (M2) across sensitivity scenarios 1,2,3,7"
+3.9,table,table14b_sensitivity_lr_tests,outputs/tables/table14b_sensitivity_lr_tests.csv,5.0,LR test of regimen in each sensitivity scenario
+3.9,table,table14c_sensitivity_ror_vs_other_regimens,outputs/tables/table14c_sensitivity_ror_vs_other_regimens.csv,20.0,ROR (vs other ICI regimens) in each sensitivity scenario
+3.9,table,table14d_sensitivity_model_diagnostics,outputs/tables/table14d_sensitivity_model_diagnostics.csv,5.0,Model diagnostics across sensitivity scenarios
+3.9,table,table_sensitivity_summary,outputs/tables/table_sensitivity_summary.csv,24.0,"Summary of regimen ORs vs monotherapy across all model-based sensitivity scenarios (1-4, 7)"
+3.9,figure,fig_sensitivity_forest,outputs/figures/fig_sensitivity_forest.png,,Forest plot comparing regimen ORs across sensitivity scenarios
+13,table,coverage_check,outputs/tables/coverage_check.csv,59.0,Check that every protocol analysis produced its expected tables/figures

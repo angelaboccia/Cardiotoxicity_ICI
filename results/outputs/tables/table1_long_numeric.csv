@@ -1,0 +1,191 @@
+variable,group,n,median,q1,q3,mean,sd,level,N,pct,ci_low,ci_high
+age_years,Overall,132227,66.95414099931554,57.960301163586585,73.94934976043805,64.69912062484254,12.78553272043692,,,,,
+age_years,ICI monotherapy,70085,66.95414099931554,57.960301163586585,73.94934976043805,65.32930537022195,12.999172695206326,,,,,
+age_years,ICI + ICI,17541,64.9555099247091,55.96167008898015,72.95003422313484,63.49858778110196,13.213711625240773,,,,,
+age_years,ICI + TKI,17620,66.95414099931554,58.959616700889804,72.95003422313484,65.10530439167115,11.555105922538742,,,,,
+age_years,ICI + CHEMO,26981,65.95482546201232,56.96098562628337,71.95071868583162,63.57740870759028,12.5763583203672,,,,,
+report_year,Overall,170024,2021.0,2018.0,2023.0,2020.6743989083893,2.9826893762098754,,,,,
+report_year,ICI monotherapy,94207,2020.0,2018.0,2022.0,2019.91915675056,3.0803833915730157,,,,,
+report_year,ICI + ICI,21254,2021.0,2018.0,2023.0,2020.5158087889338,2.77298836342589,,,,,
+report_year,ICI + TKI,23169,2023.0,2021.0,2024.0,2022.1245629936552,2.200366768463674,,,,,
+report_year,ICI + CHEMO,31394,2022.0,2020.0,2024.0,2021.9778620118493,2.439165963833119,,,,,
+sex_std,Overall,92474,,,,,,M,156621.0,,,
+sex_std,ICI monotherapy,53855,,,,,,M,86318.0,,,
+sex_std,ICI + ICI,12590,,,,,,M,19234.0,,,
+sex_std,ICI + TKI,10470,,,,,,M,21907.0,,,
+sex_std,ICI + CHEMO,15559,,,,,,M,29162.0,,,
+sex_std,Overall,64147,,,,,,F,156621.0,,,
+sex_std,ICI monotherapy,32463,,,,,,F,86318.0,,,
+sex_std,ICI + ICI,6644,,,,,,F,19234.0,,,
+sex_std,ICI + TKI,11437,,,,,,F,21907.0,,,
+sex_std,ICI + CHEMO,13603,,,,,,F,29162.0,,,
+indication_group,Overall,48851,,,,,,Lung and pleural neoplasms,171152.0,,,
+indication_group,ICI monotherapy,29881,,,,,,Lung and pleural neoplasms,95292.0,,,
+indication_group,ICI + ICI,3934,,,,,,Lung and pleural neoplasms,21254.0,,,
+indication_group,ICI + TKI,865,,,,,,Lung and pleural neoplasms,23175.0,,,
+indication_group,ICI + CHEMO,14171,,,,,,Lung and pleural neoplasms,31431.0,,,
+indication_group,Overall,25902,,,,,,Melanoma and skin neoplasms,171152.0,,,
+indication_group,ICI monotherapy,16945,,,,,,Melanoma and skin neoplasms,95292.0,,,
+indication_group,ICI + ICI,7424,,,,,,Melanoma and skin neoplasms,21254.0,,,
+indication_group,ICI + TKI,1187,,,,,,Melanoma and skin neoplasms,23175.0,,,
+indication_group,ICI + CHEMO,346,,,,,,Melanoma and skin neoplasms,31431.0,,,
+indication_group,Overall,18546,,,,,,Renal neoplasms,171152.0,,,
+indication_group,ICI monotherapy,4971,,,,,,Renal neoplasms,95292.0,,,
+indication_group,ICI + ICI,3654,,,,,,Renal neoplasms,21254.0,,,
+indication_group,ICI + TKI,9897,,,,,,Renal neoplasms,23175.0,,,
+indication_group,ICI + CHEMO,24,,,,,,Renal neoplasms,31431.0,,,
+indication_group,Overall,18284,,,,,,Other indication,171152.0,,,
+indication_group,ICI monotherapy,11545,,,,,,Other indication,95292.0,,,
+indication_group,ICI + ICI,1849,,,,,,Other indication,21254.0,,,
+indication_group,ICI + TKI,1662,,,,,,Other indication,23175.0,,,
+indication_group,ICI + CHEMO,3228,,,,,,Other indication,31431.0,,,
+indication_group,Overall,16487,,,,,,Unknown/not reported,171152.0,,,
+indication_group,ICI monotherapy,12516,,,,,,Unknown/not reported,95292.0,,,
+indication_group,ICI + ICI,1533,,,,,,Unknown/not reported,21254.0,,,
+indication_group,ICI + TKI,1109,,,,,,Unknown/not reported,23175.0,,,
+indication_group,ICI + CHEMO,1329,,,,,,Unknown/not reported,31431.0,,,
+indication_group,Overall,10408,,,,,,Gastric and colorectal neoplasms,171152.0,,,
+indication_group,ICI monotherapy,5579,,,,,,Gastric and colorectal neoplasms,95292.0,,,
+indication_group,ICI + ICI,927,,,,,,Gastric and colorectal neoplasms,21254.0,,,
+indication_group,ICI + TKI,559,,,,,,Gastric and colorectal neoplasms,23175.0,,,
+indication_group,ICI + CHEMO,3343,,,,,,Gastric and colorectal neoplasms,31431.0,,,
+indication_group,Overall,10311,,,,,,Uterine and cervical neoplasms,171152.0,,,
+indication_group,ICI monotherapy,2300,,,,,,Uterine and cervical neoplasms,95292.0,,,
+indication_group,ICI + ICI,172,,,,,,Uterine and cervical neoplasms,21254.0,,,
+indication_group,ICI + TKI,6666,,,,,,Uterine and cervical neoplasms,23175.0,,,
+indication_group,ICI + CHEMO,1173,,,,,,Uterine and cervical neoplasms,31431.0,,,
+indication_group,Overall,7323,,,,,,Breast and nipple neoplasms,171152.0,,,
+indication_group,ICI monotherapy,2075,,,,,,Breast and nipple neoplasms,95292.0,,,
+indication_group,ICI + ICI,67,,,,,,Breast and nipple neoplasms,21254.0,,,
+indication_group,ICI + TKI,54,,,,,,Breast and nipple neoplasms,23175.0,,,
+indication_group,ICI + CHEMO,5127,,,,,,Breast and nipple neoplasms,31431.0,,,
+indication_group,Overall,5956,,,,,,Hepatic neoplasms,171152.0,,,
+indication_group,ICI monotherapy,2819,,,,,,Hepatic neoplasms,95292.0,,,
+indication_group,ICI + ICI,1174,,,,,,Hepatic neoplasms,21254.0,,,
+indication_group,ICI + TKI,850,,,,,,Hepatic neoplasms,23175.0,,,
+indication_group,ICI + CHEMO,1113,,,,,,Hepatic neoplasms,31431.0,,,
+indication_group,Overall,5916,,,,,,Bladder and urinary tract neoplasms,171152.0,,,
+indication_group,ICI monotherapy,4858,,,,,,Bladder and urinary tract neoplasms,95292.0,,,
+indication_group,ICI + ICI,257,,,,,,Bladder and urinary tract neoplasms,21254.0,,,
+indication_group,ICI + TKI,160,,,,,,Bladder and urinary tract neoplasms,23175.0,,,
+indication_group,ICI + CHEMO,641,,,,,,Bladder and urinary tract neoplasms,31431.0,,,
+indication_group,Overall,994,,,,,,Lymphomas,171152.0,,,
+indication_group,ICI monotherapy,762,,,,,,Lymphomas,95292.0,,,
+indication_group,ICI + ICI,7,,,,,,Lymphomas,21254.0,,,
+indication_group,ICI + TKI,7,,,,,,Lymphomas,23175.0,,,
+indication_group,ICI + CHEMO,218,,,,,,Lymphomas,31431.0,,,
+indication_group,Overall,933,,,,,,Pancreatic neoplasms,171152.0,,,
+indication_group,ICI monotherapy,357,,,,,,Pancreatic neoplasms,95292.0,,,
+indication_group,ICI + ICI,96,,,,,,Pancreatic neoplasms,21254.0,,,
+indication_group,ICI + TKI,64,,,,,,Pancreatic neoplasms,23175.0,,,
+indication_group,ICI + CHEMO,416,,,,,,Pancreatic neoplasms,31431.0,,,
+indication_group,Overall,750,,,,,,Multiple sites,171152.0,,,
+indication_group,ICI monotherapy,407,,,,,,Multiple sites,95292.0,,,
+indication_group,ICI + ICI,127,,,,,,Multiple sites,21254.0,,,
+indication_group,ICI + TKI,75,,,,,,Multiple sites,23175.0,,,
+indication_group,ICI + CHEMO,141,,,,,,Multiple sites,31431.0,,,
+indication_group,Overall,491,,,,,,Head and neck neoplasms,171152.0,,,
+indication_group,ICI monotherapy,277,,,,,,Head and neck neoplasms,95292.0,,,
+indication_group,ICI + ICI,33,,,,,,Head and neck neoplasms,21254.0,,,
+indication_group,ICI + TKI,20,,,,,,Head and neck neoplasms,23175.0,,,
+indication_group,ICI + CHEMO,161,,,,,,Head and neck neoplasms,31431.0,,,
+cv_any,Overall,28628,,,,,,yes,171152.0,16.72665233242965,16.550583134725542,16.90421517348482
+cv_any,ICI monotherapy,14135,,,,,,yes,95292.0,14.833354321454056,14.609097662339751,15.060446281327986
+cv_any,ICI + ICI,3384,,,,,,yes,21254.0,15.921708854803802,15.435978074896905,16.419756516709043
+cv_any,ICI + TKI,6402,,,,,,yes,23175.0,27.624595469255663,27.05264837431261,28.203959445122166
+cv_any,ICI + CHEMO,4707,,,,,,yes,31431.0,14.975660971652191,14.585447031367348,15.374435445024714
+cv_any_broad,Overall,28628,,,,,,yes,171152.0,16.72665233242965,16.550583134725542,16.90421517348482
+cv_any_broad,ICI monotherapy,14135,,,,,,yes,95292.0,14.833354321454056,14.609097662339751,15.060446281327986
+cv_any_broad,ICI + ICI,3384,,,,,,yes,21254.0,15.921708854803802,15.435978074896905,16.419756516709043
+cv_any_broad,ICI + TKI,6402,,,,,,yes,23175.0,27.624595469255663,27.05264837431261,28.203959445122166
+cv_any_broad,ICI + CHEMO,4707,,,,,,yes,31431.0,14.975660971652191,14.585447031367348,15.374435445024714
+cv_arrhythmias,Overall,2167,,,,,,yes,171152.0,1.2661260166401795,1.2142383394727634,1.320201361474026
+cv_arrhythmias,ICI monotherapy,1122,,,,,,yes,95292.0,1.1774335725979095,1.1108853122306341,1.2479181384332616
+cv_arrhythmias,ICI + ICI,342,,,,,,yes,21254.0,1.6091088736237884,1.4484799879847965,1.7872276296691045
+cv_arrhythmias,ICI + TKI,249,,,,,,yes,23175.0,1.0744336569579287,0.9495695073627313,1.2155153948957145
+cv_arrhythmias,ICI + CHEMO,454,,,,,,yes,31431.0,1.4444338392033342,1.3183358294095973,1.582399639860272
+cv_cardiac_failure,Overall,3060,,,,,,yes,171152.0,1.7878844535851173,1.7261785296395993,1.851754623417328
+cv_cardiac_failure,ICI monotherapy,1628,,,,,,yes,95292.0,1.7084330269067707,1.6280801709532222,1.7926793766491151
+cv_cardiac_failure,ICI + ICI,336,,,,,,yes,21254.0,1.5808788933847746,1.4217191397151476,1.7575387205936808
+cv_cardiac_failure,ICI + TKI,554,,,,,,yes,23175.0,2.390507011866235,2.2015861376428547,2.595209229387048
+cv_cardiac_failure,ICI + CHEMO,542,,,,,,yes,31431.0,1.7244122045114696,1.586280067850494,1.8743437006497425
+cv_ischemic_events,Overall,5334,,,,,,yes,171152.0,3.1165279985042535,3.03525069159916,3.199909908376528
+cv_ischemic_events,ICI monotherapy,2922,,,,,,yes,95292.0,3.0663644377282457,2.9587768701549666,3.177736016258327
+cv_ischemic_events,ICI + ICI,556,,,,,,yes,21254.0,2.615978168815282,2.4098060797040053,2.8392762165908363
+cv_ischemic_events,ICI + TKI,923,,,,,,yes,23175.0,3.982740021574973,3.738497614355202,4.242235987103121
+cv_ischemic_events,ICI + CHEMO,933,,,,,,yes,31431.0,2.9684069867328433,2.7864511108538528,3.1618581689994936
+cv_dvt_pe,Overall,2728,,,,,,yes,171152.0,1.5939048331307843,1.5356475308861135,1.6543350890234836
+cv_dvt_pe,ICI monotherapy,1326,,,,,,yes,95292.0,1.3915124039793476,1.3190723491531713,1.4678715042289896
+cv_dvt_pe,ICI + ICI,274,,,,,,yes,21254.0,1.2891690975816317,1.1460695716392542,1.4498741294371529
+cv_dvt_pe,ICI + TKI,471,,,,,,yes,23175.0,2.0323624595469254,1.8584816226353773,2.222143355620654
+cv_dvt_pe,ICI + CHEMO,657,,,,,,yes,31431.0,2.0902930228118737,1.937890483631556,2.2544054940901828
+cv_myocarditis,Overall,6632,,,,,,yes,171152.0,3.874918201364869,3.784513173662712,3.9673937878347685
+cv_myocarditis,ICI monotherapy,3526,,,,,,yes,95292.0,3.700205683583092,3.5822057642438754,3.8219385106097716
+cv_myocarditis,ICI + ICI,1054,,,,,,yes,21254.0,4.95906652865343,4.675247899936825,5.259164255999083
+cv_myocarditis,ICI + TKI,866,,,,,,yes,23175.0,3.7367853290183386,3.5001641081112074,3.9887416359963845
+cv_myocarditis,ICI + CHEMO,1186,,,,,,yes,31431.0,3.773344786993732,3.568268375102526,3.9897197650381258
+cv_vasculitis,Overall,782,,,,,,yes,171152.0,0.4569038048050855,0.4260459192690805,0.489985684060081
+cv_vasculitis,ICI monotherapy,486,,,,,,yes,95292.0,0.5100113335851908,0.4667353142834855,0.5572774690822894
+cv_vasculitis,ICI + ICI,121,,,,,,yes,21254.0,0.569304601486779,0.47670230868713154,0.6797725800899116
+cv_vasculitis,ICI + TKI,52,,,,,,yes,23175.0,0.2243797195253506,0.17115970618470466,0.29409909259840633
+cv_vasculitis,ICI + CHEMO,123,,,,,,yes,31431.0,0.39133339696478,0.32811063413974484,0.46668134597953786
+cv_haemorrhage_central,Overall,1045,,,,,,yes,171152.0,0.6105683836589698,0.5747542448590824,0.6485996181620906
+cv_haemorrhage_central,ICI monotherapy,588,,,,,,yes,95292.0,0.6170507492759099,0.5692811559493368,0.6688018287755706
+cv_haemorrhage_central,ICI + ICI,115,,,,,,yes,21254.0,0.5410746212477652,0.4509924517158496,0.6490326797161203
+cv_haemorrhage_central,ICI + TKI,229,,,,,,yes,23175.0,0.9881337648327939,0.8686589567351892,1.1238547675054562
+cv_haemorrhage_central,ICI + CHEMO,113,,,,,,yes,31431.0,0.3595176736343101,0.299141605021202,0.43202670473099364
+cv_haemorrhage_peripheral,Overall,70,,,,,,yes,171152.0,0.04089931756567262,0.032376040012064,0.05166526331438934
+cv_haemorrhage_peripheral,ICI monotherapy,38,,,,,,yes,95292.0,0.039877429374973766,0.029056041364828113,0.05472683799220776
+cv_haemorrhage_peripheral,ICI + ICI,5,,,,,,yes,21254.0,0.023524983532511527,0.01004872391913012,0.05506418951983351
+cv_haemorrhage_peripheral,ICI + TKI,16,,,,,,yes,23175.0,0.06903991370010787,0.04250238215034027,0.11212829620072971
+cv_haemorrhage_peripheral,ICI + CHEMO,11,,,,,,yes,31431.0,0.03499729566351691,0.019543486336531222,0.06266338567137483
+cv_other_cardiovascular_events,Overall,11704,,,,,,yes,171152.0,6.838365896980462,6.719751735555356,6.958917587759168
+cv_other_cardiovascular_events,ICI monotherapy,4884,,,,,,yes,95292.0,5.125299080720312,4.98708805728122,5.2671281140989175
+cv_other_cardiovascular_events,ICI + ICI,1146,,,,,,yes,21254.0,5.391926225651642,5.096259027267557,5.703716074626137
+cv_other_cardiovascular_events,ICI + TKI,4037,,,,,,yes,23175.0,17.41963322545847,16.936724076174237,17.913341942655624
+cv_other_cardiovascular_events,ICI + CHEMO,1637,,,,,,yes,31431.0,5.208233909197926,4.968017092048531,5.459398581647754
+prx_antihypertensive,Overall,22420,,,,,,yes,171152.0,13.099467140319716,12.940448527864753,13.260142220771428
+prx_antihypertensive,ICI monotherapy,9827,,,,,,yes,95292.0,10.312513117575453,10.121013051947074,10.50721297549377
+prx_antihypertensive,ICI + ICI,3081,,,,,,yes,21254.0,14.496094852733602,14.029190897801294,14.97583094787847
+prx_antihypertensive,ICI + TKI,5467,,,,,,yes,23175.0,23.59007551240561,23.047860103760513,24.141045143342087
+prx_antihypertensive,ICI + CHEMO,4045,,,,,,yes,31431.0,12.869460087175081,12.503787511086367,13.244207987004526
+prx_lipid_lowering,Overall,11175,,,,,,yes,171152.0,6.529283911377021,6.413216501387381,6.647302725436369
+prx_lipid_lowering,ICI monotherapy,5087,,,,,,yes,95292.0,5.338328506065567,5.1973896837907985,5.482868162843299
+prx_lipid_lowering,ICI + ICI,1656,,,,,,yes,21254.0,7.791474545967818,7.438698619563031,8.159505856661875
+prx_lipid_lowering,ICI + TKI,2268,,,,,,yes,23175.0,9.78640776699029,9.410491342082876,10.175653981072532
+prx_lipid_lowering,ICI + CHEMO,2164,,,,,,yes,31431.0,6.88492252871369,6.610237407050901,7.170145694990879
+prx_antidiabetic,Overall,7282,,,,,,yes,171152.0,4.2546975787604,4.160097818824425,4.351350849136202
+prx_antidiabetic,ICI monotherapy,3291,,,,,,yes,95292.0,3.4535952650799646,3.33951926049126,3.571424060250661
+prx_antidiabetic,ICI + ICI,1057,,,,,,yes,21254.0,4.973181518772937,4.68896722260325,5.273669812005193
+prx_antidiabetic,ICI + TKI,1489,,,,,,yes,23175.0,6.425026968716289,6.116500559633099,6.7479973797289805
+prx_antidiabetic,ICI + CHEMO,1445,,,,,,yes,31431.0,4.5973720212529035,4.371335767925025,4.834505434723186
+prx_thyroid,Overall,8126,,,,,,yes,171152.0,4.7478264934093675,4.648087056040623,4.849597304619843
+prx_thyroid,ICI monotherapy,3354,,,,,,yes,95292.0,3.5197078453595263,3.404564997561564,3.638598153431585
+prx_thyroid,ICI + ICI,1177,,,,,,yes,21254.0,5.537781123553214,5.238247700104101,5.853384481405803
+prx_thyroid,ICI + TKI,2518,,,,,,yes,23175.0,10.865156418554477,10.470952196717816,11.272332851660098
+prx_thyroid,ICI + CHEMO,1077,,,,,,yes,31431.0,3.42655340269161,3.2310663985544963,3.6334237345849054
+prx_respiratory,Overall,5046,,,,,,yes,171152.0,2.948256520519772,2.86916653102029,3.0294586667071126
+prx_respiratory,ICI monotherapy,2477,,,,,,yes,95292.0,2.5993787516265794,2.5002451446028364,2.702334020194634
+prx_respiratory,ICI + ICI,655,,,,,,yes,21254.0,3.08177284275901,2.857770062492465,3.3227332299960817
+prx_respiratory,ICI + TKI,638,,,,,,yes,23175.0,2.7529665587918015,2.550007772798814,2.9715865419058516
+prx_respiratory,ICI + CHEMO,1276,,,,,,yes,31431.0,4.0596862969679615,3.847057252753188,4.283543920691249
+prx_antithrombotic,Overall,8934,,,,,,yes,171152.0,5.219921473310274,5.115543583239908,5.326309544839363
+prx_antithrombotic,ICI monotherapy,4153,,,,,,yes,95292.0,4.358183268270159,4.230383056776149,4.4896633381968725
+prx_antithrombotic,ICI + ICI,1257,,,,,,yes,21254.0,5.914180860073398,5.604940709219,6.239354903558546
+prx_antithrombotic,ICI + TKI,1532,,,,,,yes,23175.0,6.610571736785329,6.297808429297456,6.937717542802892
+prx_antithrombotic,ICI + CHEMO,1992,,,,,,yes,31431.0,6.337692087429608,6.073636641376361,6.612419330351521
+death,Overall,37902,,,,,,yes,171152.0,22.14522763391605,21.94913438465153,22.342571286234552
+death,ICI monotherapy,24664,,,,,,yes,95292.0,25.88255047643034,25.605432613898664,26.161612801438732
+death,ICI + ICI,4691,,,,,,yes,21254.0,22.071139550202314,21.518646964351788,22.63372643558925
+death,ICI + TKI,3086,,,,,,yes,23175.0,13.316073354908307,12.884722271065419,13.75958423301803
+death,ICI + CHEMO,5461,,,,,,yes,31431.0,17.374566510769622,16.95967906234398,17.797428159726458
+serious_any,Overall,103220,,,,,,yes,171152.0,60.30896513041039,60.076942208967,60.54052528154956
+serious_any,ICI monotherapy,55624,,,,,,yes,95292.0,58.37216135667212,58.05884559830239,58.68480211192466
+serious_any,ICI + ICI,14611,,,,,,yes,21254.0,68.74470687870519,68.11818131033077,69.36445756679775
+serious_any,ICI + TKI,13275,,,,,,yes,23175.0,57.28155339805825,56.6435127708998,57.91718037435211
+serious_any,ICI + CHEMO,19710,,,,,,yes,31431.0,62.70879068435621,62.172648940341915,63.24182618779106
+ici_ps,Overall,143069,,,,,,yes,171152.0,83.59177806861737,83.41556465115586,83.76648354836057
+ici_ps,ICI monotherapy,91776,,,,,,yes,95292.0,96.31028837677874,96.18871865447582,96.42812434531358
+ici_ps,ICI + ICI,20616,,,,,,yes,21254.0,96.99821210125153,96.76017489824585,97.21926278840996
+ici_ps,ICI + TKI,11367,,,,,,yes,23175.0,49.04854368932039,48.405122802932176,49.69227995942157
+ici_ps,ICI + CHEMO,19310,,,,,,yes,31431.0,61.43616175113741,60.89667522113215,61.97285309231734

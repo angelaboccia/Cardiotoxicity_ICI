@@ -1,0 +1,109 @@
+indication,category,n_reports,indication_n,percent
+Lung and pleural neoplasms,arrhythmias,743,48851,1.520951464657837
+Lung and pleural neoplasms,cardiac failure,874,48851,1.789113835950134
+Lung and pleural neoplasms,ischemic events,1752,48851,3.586415835909193
+Lung and pleural neoplasms,DVT / PE,845,48851,1.729749646885427
+Lung and pleural neoplasms,myocarditis,1937,48851,3.965118421321979
+Lung and pleural neoplasms,vasculitis,253,48851,0.5179013735645125
+Lung and pleural neoplasms,haemorrhage (central),213,48851,0.4360197334752615
+Lung and pleural neoplasms,haemorrhage (peripheral),17,48851,0.03479969703793167
+Lung and pleural neoplasms,Other cardiovascular events,2725,48851,5.578186731080224
+Melanoma and skin neoplasms,arrhythmias,365,25902,1.4091575940081849
+Melanoma and skin neoplasms,cardiac failure,367,25902,1.416879005482202
+Melanoma and skin neoplasms,ischemic events,661,25902,2.5519264921627673
+Melanoma and skin neoplasms,DVT / PE,346,25902,1.3358041850050189
+Melanoma and skin neoplasms,myocarditis,1059,25902,4.08848737549224
+Melanoma and skin neoplasms,vasculitis,193,25902,0.745116207242684
+Melanoma and skin neoplasms,haemorrhage (central),195,25902,0.7528376187167014
+Melanoma and skin neoplasms,haemorrhage (peripheral),2,25902,0.0077214114740174495
+Melanoma and skin neoplasms,Other cardiovascular events,1441,25902,5.563276967029573
+Renal neoplasms,arrhythmias,258,18546,1.3911355548366224
+Renal neoplasms,cardiac failure,423,18546,2.2808152701391133
+Renal neoplasms,ischemic events,723,18546,3.8984147525072794
+Renal neoplasms,DVT / PE,350,18546,1.8871993960961932
+Renal neoplasms,myocarditis,881,18546,4.750350479887847
+Renal neoplasms,vasculitis,75,18546,0.4043998705920414
+Renal neoplasms,haemorrhage (central),189,18546,1.0190876738919443
+Renal neoplasms,haemorrhage (peripheral),8,18546,0.04313598619648441
+Renal neoplasms,Other cardiovascular events,2337,18546,12.601099967648011
+Gastric and colorectal neoplasms,arrhythmias,88,10408,0.8455034588777863
+Gastric and colorectal neoplasms,cardiac failure,242,10408,2.3251345119139124
+Gastric and colorectal neoplasms,ischemic events,292,10408,2.8055342044581093
+Gastric and colorectal neoplasms,DVT / PE,154,10408,1.479631053036126
+Gastric and colorectal neoplasms,myocarditis,358,10408,3.4396617986164486
+Gastric and colorectal neoplasms,vasculitis,31,10408,0.297847809377402
+Gastric and colorectal neoplasms,haemorrhage (central),56,10408,0.5380476556495004
+Gastric and colorectal neoplasms,haemorrhage (peripheral),7,10408,0.06725595695618755
+Gastric and colorectal neoplasms,Other cardiovascular events,486,10408,4.669485011529593
+Uterine and cervical neoplasms,arrhythmias,81,10311,0.7855688100087286
+Uterine and cervical neoplasms,cardiac failure,227,10311,2.2015323440985357
+Uterine and cervical neoplasms,ischemic events,339,10311,3.2877509455920864
+Uterine and cervical neoplasms,DVT / PE,178,10311,1.726311705945107
+Uterine and cervical neoplasms,myocarditis,420,10311,4.0733197556008145
+Uterine and cervical neoplasms,vasculitis,29,10311,0.28125303074386576
+Uterine and cervical neoplasms,haemorrhage (central),69,10311,0.6691882455629911
+Uterine and cervical neoplasms,haemorrhage (peripheral),8,10311,0.07758704296382504
+Uterine and cervical neoplasms,Other cardiovascular events,1815,10311,17.602560372417805
+Breast and nipple neoplasms,arrhythmias,70,7323,0.9558923938276663
+Breast and nipple neoplasms,cardiac failure,84,7323,1.1470708725931995
+Breast and nipple neoplasms,ischemic events,138,7323,1.8844735764031135
+Breast and nipple neoplasms,DVT / PE,111,7323,1.5157722244981564
+Breast and nipple neoplasms,myocarditis,400,7323,5.462242250443807
+Breast and nipple neoplasms,vasculitis,31,7323,0.42332377440939506
+Breast and nipple neoplasms,haemorrhage (central),20,7323,0.27311211252219036
+Breast and nipple neoplasms,haemorrhage (peripheral),1,7323,0.013655605626109518
+Breast and nipple neoplasms,Other cardiovascular events,302,7323,4.123992899085074
+Hepatic neoplasms,arrhythmias,34,5956,0.5708529214237743
+Hepatic neoplasms,cardiac failure,184,5956,3.089321692411014
+Hepatic neoplasms,ischemic events,225,5956,3.7777031564808596
+Hepatic neoplasms,DVT / PE,109,5956,1.8300873069173944
+Hepatic neoplasms,myocarditis,175,5956,2.9382135661517794
+Hepatic neoplasms,vasculitis,13,5956,0.2182672934855608
+Hepatic neoplasms,haemorrhage (central),58,5956,0.9738079247817327
+Hepatic neoplasms,haemorrhage (peripheral),2,5956,0.0335795836131632
+Hepatic neoplasms,Other cardiovascular events,259,5956,4.348556077904634
+Bladder and urinary tract neoplasms,arrhythmias,73,5916,1.2339418526031103
+Bladder and urinary tract neoplasms,cardiac failure,98,5916,1.656524678837052
+Bladder and urinary tract neoplasms,ischemic events,219,5916,3.701825557809331
+Bladder and urinary tract neoplasms,DVT / PE,119,5916,2.0114942528735633
+Bladder and urinary tract neoplasms,myocarditis,220,5916,3.7187288708586883
+Bladder and urinary tract neoplasms,vasculitis,32,5916,0.5409060175794456
+Bladder and urinary tract neoplasms,haemorrhage (central),27,5916,0.4563894523326572
+Bladder and urinary tract neoplasms,haemorrhage (peripheral),1,5916,0.016903313049357674
+Bladder and urinary tract neoplasms,Other cardiovascular events,246,5916,4.158215010141988
+Lymphomas,arrhythmias,16,994,1.6096579476861168
+Lymphomas,cardiac failure,22,994,2.2132796780684103
+Lymphomas,ischemic events,23,994,2.3138832997987926
+Lymphomas,DVT / PE,11,994,1.1066398390342052
+Lymphomas,myocarditis,31,994,3.118712273641851
+Lymphomas,vasculitis,3,994,0.30181086519114686
+Lymphomas,haemorrhage (central),3,994,0.30181086519114686
+Lymphomas,haemorrhage (peripheral),0,994,0.0
+Lymphomas,Other cardiovascular events,51,994,5.1307847082494975
+Pancreatic neoplasms,arrhythmias,14,933,1.5005359056806002
+Pancreatic neoplasms,cardiac failure,40,933,4.287245444801715
+Pancreatic neoplasms,ischemic events,33,933,3.536977491961415
+Pancreatic neoplasms,DVT / PE,28,933,3.0010718113612005
+Pancreatic neoplasms,myocarditis,32,933,3.429796355841372
+Pancreatic neoplasms,vasculitis,0,933,0.0
+Pancreatic neoplasms,haemorrhage (central),6,933,0.6430868167202572
+Pancreatic neoplasms,haemorrhage (peripheral),0,933,0.0
+Pancreatic neoplasms,Other cardiovascular events,53,933,5.680600214362272
+Head and neck neoplasms,arrhythmias,1,491,0.20366598778004072
+Head and neck neoplasms,cardiac failure,3,491,0.6109979633401221
+Head and neck neoplasms,ischemic events,16,491,3.2586558044806515
+Head and neck neoplasms,DVT / PE,8,491,1.6293279022403258
+Head and neck neoplasms,myocarditis,24,491,4.887983706720977
+Head and neck neoplasms,vasculitis,5,491,1.0183299389002036
+Head and neck neoplasms,haemorrhage (central),2,491,0.40733197556008144
+Head and neck neoplasms,haemorrhage (peripheral),0,491,0.0
+Head and neck neoplasms,Other cardiovascular events,28,491,5.7026476578411405
+Other indication,arrhythmias,424,35521,1.1936600883984123
+Other indication,cardiac failure,496,35521,1.396357084541539
+Other indication,ischemic events,913,35521,2.570310520537147
+Other indication,DVT / PE,469,35521,1.3203457109878665
+Other indication,myocarditis,1095,35521,3.0826834830100505
+Other indication,vasculitis,117,35521,0.32938261873258073
+Other indication,haemorrhage (central),207,35521,0.582753863911489
+Other indication,haemorrhage (peripheral),24,35521,0.0675656653810422
+Other indication,Other cardiovascular events,1961,35521,5.520677908842656

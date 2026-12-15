@@ -1,0 +1,130 @@
+population,comparison,group_a,group_b,p_dunn_holm,median_a,median_b
+sens6_plausible_only,across regimens (any CV event),ICI + CHEMO,ICI + ICI,0.7978295072476749,38.0,33.0
+sens6_plausible_only,across regimens (any CV event),ICI + CHEMO,ICI + TKI,0.16670030521828608,38.0,28.0
+sens6_plausible_only,across regimens (any CV event),ICI + CHEMO,ICI monotherapy,0.7978295072476749,38.0,35.0
+sens6_plausible_only,across regimens (any CV event),ICI + ICI,ICI + TKI,0.3752946267407251,33.0,28.0
+sens6_plausible_only,across regimens (any CV event),ICI + ICI,ICI monotherapy,0.7350167587126369,33.0,35.0
+sens6_plausible_only,across regimens (any CV event),ICI + TKI,ICI monotherapy,0.00406474551736432,28.0,35.0
+sens6_plausible_only,across CV categories (overlapping reports),DVT / PE,Other cardiovascular events,1.302819801171128e-20,42.0,25.0
+sens6_plausible_only,across CV categories (overlapping reports),DVT / PE,arrhythmias,0.0004217718980293478,42.0,32.0
+sens6_plausible_only,across CV categories (overlapping reports),DVT / PE,cardiac failure,3.9797028303689543e-05,42.0,29.0
+sens6_plausible_only,across CV categories (overlapping reports),DVT / PE,haemorrhage (central),1.0,42.0,40.0
+sens6_plausible_only,across CV categories (overlapping reports),DVT / PE,haemorrhage (peripheral),1.0,42.0,41.5
+sens6_plausible_only,across CV categories (overlapping reports),DVT / PE,ischemic events,1.0,42.0,43.0
+sens6_plausible_only,across CV categories (overlapping reports),DVT / PE,myocarditis,0.015115357862814767,42.0,32.0
+sens6_plausible_only,across CV categories (overlapping reports),DVT / PE,vasculitis,0.002020943660011408,42.0,64.5
+sens6_plausible_only,across CV categories (overlapping reports),Other cardiovascular events,arrhythmias,0.005014159674316986,25.0,32.0
+sens6_plausible_only,across CV categories (overlapping reports),Other cardiovascular events,cardiac failure,0.006361233601598677,25.0,29.0
+sens6_plausible_only,across CV categories (overlapping reports),Other cardiovascular events,haemorrhage (central),3.104259985881382e-05,25.0,40.0
+sens6_plausible_only,across CV categories (overlapping reports),Other cardiovascular events,haemorrhage (peripheral),1.0,25.0,41.5
+sens6_plausible_only,across CV categories (overlapping reports),Other cardiovascular events,ischemic events,3.197424186688803e-36,25.0,43.0
+sens6_plausible_only,across CV categories (overlapping reports),Other cardiovascular events,myocarditis,8.07440882994823e-14,25.0,32.0
+sens6_plausible_only,across CV categories (overlapping reports),Other cardiovascular events,vasculitis,9.394693012260056e-17,25.0,64.5
+sens6_plausible_only,across CV categories (overlapping reports),arrhythmias,cardiac failure,1.0,32.0,29.0
+sens6_plausible_only,across CV categories (overlapping reports),arrhythmias,haemorrhage (central),0.4456744829889317,32.0,40.0
+sens6_plausible_only,across CV categories (overlapping reports),arrhythmias,haemorrhage (peripheral),1.0,32.0,41.5
+sens6_plausible_only,across CV categories (overlapping reports),arrhythmias,ischemic events,1.3686089361405468e-06,32.0,43.0
+sens6_plausible_only,across CV categories (overlapping reports),arrhythmias,myocarditis,0.9095312184224701,32.0,32.0
+sens6_plausible_only,across CV categories (overlapping reports),arrhythmias,vasculitis,8.068775402183915e-09,32.0,64.5
+sens6_plausible_only,across CV categories (overlapping reports),cardiac failure,haemorrhage (central),0.2623134532405266,29.0,40.0
+sens6_plausible_only,across CV categories (overlapping reports),cardiac failure,haemorrhage (peripheral),1.0,29.0,41.5
+sens6_plausible_only,across CV categories (overlapping reports),cardiac failure,ischemic events,2.6876465708604706e-08,29.0,43.0
+sens6_plausible_only,across CV categories (overlapping reports),cardiac failure,myocarditis,0.34843584437090347,29.0,32.0
+sens6_plausible_only,across CV categories (overlapping reports),cardiac failure,vasculitis,1.4655517757693608e-09,29.0,64.5
+sens6_plausible_only,across CV categories (overlapping reports),haemorrhage (central),haemorrhage (peripheral),1.0,40.0,41.5
+sens6_plausible_only,across CV categories (overlapping reports),haemorrhage (central),ischemic events,1.0,40.0,43.0
+sens6_plausible_only,across CV categories (overlapping reports),haemorrhage (central),myocarditis,1.0,40.0,32.0
+sens6_plausible_only,across CV categories (overlapping reports),haemorrhage (central),vasculitis,0.001292821020827142,40.0,64.5
+sens6_plausible_only,across CV categories (overlapping reports),haemorrhage (peripheral),ischemic events,1.0,41.5,43.0
+sens6_plausible_only,across CV categories (overlapping reports),haemorrhage (peripheral),myocarditis,1.0,41.5,32.0
+sens6_plausible_only,across CV categories (overlapping reports),haemorrhage (peripheral),vasculitis,0.15737398783472362,41.5,64.5
+sens6_plausible_only,across CV categories (overlapping reports),ischemic events,myocarditis,3.104259985881382e-05,43.0,32.0
+sens6_plausible_only,across CV categories (overlapping reports),ischemic events,vasculitis,0.005014159674316986,43.0,64.5
+sens6_plausible_only,across CV categories (overlapping reports),myocarditis,vasculitis,2.7077120798158823e-07,32.0,64.5
+sens6_plausible_only,across CV categories (single-category reports only),DVT / PE,Other cardiovascular events,2.5284615039112507e-21,47.0,25.0
+sens6_plausible_only,across CV categories (single-category reports only),DVT / PE,arrhythmias,0.00013201055784109843,47.0,32.0
+sens6_plausible_only,across CV categories (single-category reports only),DVT / PE,cardiac failure,0.0011160760616198413,47.0,35.0
+sens6_plausible_only,across CV categories (single-category reports only),DVT / PE,haemorrhage (central),1.0,47.0,42.0
+sens6_plausible_only,across CV categories (single-category reports only),DVT / PE,haemorrhage (peripheral),1.0,47.0,42.0
+sens6_plausible_only,across CV categories (single-category reports only),DVT / PE,ischemic events,1.0,47.0,50.0
+sens6_plausible_only,across CV categories (single-category reports only),DVT / PE,myocarditis,0.027557479560179454,47.0,34.0
+sens6_plausible_only,across CV categories (single-category reports only),DVT / PE,vasculitis,0.0964389316820908,47.0,66.0
+sens6_plausible_only,across CV categories (single-category reports only),Other cardiovascular events,arrhythmias,0.06505575752265465,25.0,32.0
+sens6_plausible_only,across CV categories (single-category reports only),Other cardiovascular events,cardiac failure,0.001080437672458066,25.0,35.0
+sens6_plausible_only,across CV categories (single-category reports only),Other cardiovascular events,haemorrhage (central),0.0002730854469011622,25.0,42.0
+sens6_plausible_only,across CV categories (single-category reports only),Other cardiovascular events,haemorrhage (peripheral),1.0,25.0,42.0
+sens6_plausible_only,across CV categories (single-category reports only),Other cardiovascular events,ischemic events,1.369310232614657e-38,25.0,50.0
+sens6_plausible_only,across CV categories (single-category reports only),Other cardiovascular events,myocarditis,1.5603596596626573e-15,25.0,34.0
+sens6_plausible_only,across CV categories (single-category reports only),Other cardiovascular events,vasculitis,4.885008898931575e-14,25.0,66.0
+sens6_plausible_only,across CV categories (single-category reports only),arrhythmias,cardiac failure,1.0,32.0,35.0
+sens6_plausible_only,across CV categories (single-category reports only),arrhythmias,haemorrhage (central),0.7279448937408034,32.0,42.0
+sens6_plausible_only,across CV categories (single-category reports only),arrhythmias,haemorrhage (peripheral),1.0,32.0,42.0
+sens6_plausible_only,across CV categories (single-category reports only),arrhythmias,ischemic events,5.702743856531402e-07,32.0,50.0
+sens6_plausible_only,across CV categories (single-category reports only),arrhythmias,myocarditis,0.315317488596581,32.0,34.0
+sens6_plausible_only,across CV categories (single-category reports only),arrhythmias,vasculitis,7.198498447882087e-07,32.0,66.0
+sens6_plausible_only,across CV categories (single-category reports only),cardiac failure,haemorrhage (central),1.0,35.0,42.0
+sens6_plausible_only,across CV categories (single-category reports only),cardiac failure,haemorrhage (peripheral),1.0,35.0,42.0
+sens6_plausible_only,across CV categories (single-category reports only),cardiac failure,ischemic events,6.6449993009759475e-06,35.0,50.0
+sens6_plausible_only,across CV categories (single-category reports only),cardiac failure,myocarditis,1.0,35.0,34.0
+sens6_plausible_only,across CV categories (single-category reports only),cardiac failure,vasculitis,4.699614055128466e-06,35.0,66.0
+sens6_plausible_only,across CV categories (single-category reports only),haemorrhage (central),haemorrhage (peripheral),1.0,42.0,42.0
+sens6_plausible_only,across CV categories (single-category reports only),haemorrhage (central),ischemic events,0.7279448937408034,42.0,50.0
+sens6_plausible_only,across CV categories (single-category reports only),haemorrhage (central),myocarditis,1.0,42.0,34.0
+sens6_plausible_only,across CV categories (single-category reports only),haemorrhage (central),vasculitis,0.01285140691488499,42.0,66.0
+sens6_plausible_only,across CV categories (single-category reports only),haemorrhage (peripheral),ischemic events,1.0,42.0,50.0
+sens6_plausible_only,across CV categories (single-category reports only),haemorrhage (peripheral),myocarditis,1.0,42.0,34.0
+sens6_plausible_only,across CV categories (single-category reports only),haemorrhage (peripheral),vasculitis,0.41879664153639273,42.0,66.0
+sens6_plausible_only,across CV categories (single-category reports only),ischemic events,myocarditis,7.643645801203554e-05,50.0,34.0
+sens6_plausible_only,across CV categories (single-category reports only),ischemic events,vasculitis,0.1867034410693518,50.0,66.0
+sens6_plausible_only,across CV categories (single-category reports only),myocarditis,vasculitis,8.48687238395157e-05,34.0,66.0
+sens6_plausible_only,across regimens within category: arrhythmias,ICI + CHEMO,ICI + ICI,0.298920972538711,31.0,31.0
+sens6_plausible_only,across regimens within category: arrhythmias,ICI + CHEMO,ICI + TKI,0.1001055967711425,31.0,39.0
+sens6_plausible_only,across regimens within category: arrhythmias,ICI + CHEMO,ICI monotherapy,0.37240250084550003,31.0,34.0
+sens6_plausible_only,across regimens within category: arrhythmias,ICI + ICI,ICI + TKI,0.8294051211792581,31.0,39.0
+sens6_plausible_only,across regimens within category: arrhythmias,ICI + ICI,ICI monotherapy,0.8294051211792581,31.0,34.0
+sens6_plausible_only,across regimens within category: arrhythmias,ICI + TKI,ICI monotherapy,0.5115823327661947,39.0,34.0
+sens6_plausible_only,across regimens within category: cardiac failure,ICI + CHEMO,ICI + ICI,0.8337828310624138,32.5,26.0
+sens6_plausible_only,across regimens within category: cardiac failure,ICI + CHEMO,ICI + TKI,1.0,32.5,35.0
+sens6_plausible_only,across regimens within category: cardiac failure,ICI + CHEMO,ICI monotherapy,1.0,32.5,28.0
+sens6_plausible_only,across regimens within category: cardiac failure,ICI + ICI,ICI + TKI,0.3275676752902302,26.0,35.0
+sens6_plausible_only,across regimens within category: cardiac failure,ICI + ICI,ICI monotherapy,1.0,26.0,28.0
+sens6_plausible_only,across regimens within category: cardiac failure,ICI + TKI,ICI monotherapy,0.5253049217280831,35.0,28.0
+sens6_plausible_only,across regimens within category: ischemic events,ICI + CHEMO,ICI + ICI,0.08961219517015957,35.5,42.5
+sens6_plausible_only,across regimens within category: ischemic events,ICI + CHEMO,ICI + TKI,1.498557531333512e-10,35.5,68.0
+sens6_plausible_only,across regimens within category: ischemic events,ICI + CHEMO,ICI monotherapy,0.005732380109704947,35.5,41.0
+sens6_plausible_only,across regimens within category: ischemic events,ICI + ICI,ICI + TKI,0.00035116164546556984,42.5,68.0
+sens6_plausible_only,across regimens within category: ischemic events,ICI + ICI,ICI monotherapy,0.7666229932575933,42.5,41.0
+sens6_plausible_only,across regimens within category: ischemic events,ICI + TKI,ICI monotherapy,2.4709757044787986e-06,68.0,41.0
+sens6_plausible_only,across regimens within category: DVT / PE,ICI + CHEMO,ICI + ICI,0.5854076375198343,44.0,41.0
+sens6_plausible_only,across regimens within category: DVT / PE,ICI + CHEMO,ICI + TKI,0.4554382972826541,44.0,51.0
+sens6_plausible_only,across regimens within category: DVT / PE,ICI + CHEMO,ICI monotherapy,0.3631838662172177,44.0,40.0
+sens6_plausible_only,across regimens within category: DVT / PE,ICI + ICI,ICI + TKI,0.12864097508293804,41.0,51.0
+sens6_plausible_only,across regimens within category: DVT / PE,ICI + ICI,ICI monotherapy,0.8355650085092572,41.0,40.0
+sens6_plausible_only,across regimens within category: DVT / PE,ICI + TKI,ICI monotherapy,0.009403404006783302,51.0,40.0
+sens6_plausible_only,across regimens within category: myocarditis,ICI + CHEMO,ICI + ICI,0.00010339082984824493,43.0,27.0
+sens6_plausible_only,across regimens within category: myocarditis,ICI + CHEMO,ICI + TKI,0.03862018067289129,43.0,30.0
+sens6_plausible_only,across regimens within category: myocarditis,ICI + CHEMO,ICI monotherapy,0.03648185155140849,43.0,32.0
+sens6_plausible_only,across regimens within category: myocarditis,ICI + ICI,ICI + TKI,0.36780284012135356,27.0,30.0
+sens6_plausible_only,across regimens within category: myocarditis,ICI + ICI,ICI monotherapy,0.03862018067289129,27.0,32.0
+sens6_plausible_only,across regimens within category: myocarditis,ICI + TKI,ICI monotherapy,0.4990310935633384,30.0,32.0
+sens6_plausible_only,across regimens within category: vasculitis,ICI + CHEMO,ICI + ICI,1.0,44.5,55.0
+sens6_plausible_only,across regimens within category: vasculitis,ICI + CHEMO,ICI + TKI,1.0,44.5,33.0
+sens6_plausible_only,across regimens within category: vasculitis,ICI + CHEMO,ICI monotherapy,0.03243144232395469,44.5,92.5
+sens6_plausible_only,across regimens within category: vasculitis,ICI + ICI,ICI + TKI,1.0,55.0,33.0
+sens6_plausible_only,across regimens within category: vasculitis,ICI + ICI,ICI monotherapy,0.24647725754436395,55.0,92.5
+sens6_plausible_only,across regimens within category: vasculitis,ICI + TKI,ICI monotherapy,0.8061205237998568,33.0,92.5
+sens6_plausible_only,across regimens within category: haemorrhage (central),ICI + CHEMO,ICI + ICI,1.0,32.0,34.5
+sens6_plausible_only,across regimens within category: haemorrhage (central),ICI + CHEMO,ICI + TKI,1.0,32.0,50.5
+sens6_plausible_only,across regimens within category: haemorrhage (central),ICI + CHEMO,ICI monotherapy,1.0,32.0,42.0
+sens6_plausible_only,across regimens within category: haemorrhage (central),ICI + ICI,ICI + TKI,1.0,34.5,50.5
+sens6_plausible_only,across regimens within category: haemorrhage (central),ICI + ICI,ICI monotherapy,1.0,34.5,42.0
+sens6_plausible_only,across regimens within category: haemorrhage (central),ICI + TKI,ICI monotherapy,1.0,50.5,42.0
+sens6_plausible_only,across regimens within category: haemorrhage (peripheral),ICI + ICI,ICI + TKI,1.0,41.0,48.0
+sens6_plausible_only,across regimens within category: haemorrhage (peripheral),ICI + ICI,ICI monotherapy,1.0,41.0,31.5
+sens6_plausible_only,across regimens within category: haemorrhage (peripheral),ICI + TKI,ICI monotherapy,1.0,48.0,31.5
+sens6_plausible_only,across regimens within category: Other cardiovascular events,ICI + CHEMO,ICI + ICI,0.22874865507746067,28.0,35.0
+sens6_plausible_only,across regimens within category: Other cardiovascular events,ICI + CHEMO,ICI + TKI,1.520160032644063e-08,28.0,15.0
+sens6_plausible_only,across regimens within category: Other cardiovascular events,ICI + CHEMO,ICI monotherapy,0.5343286185184286,28.0,28.0
+sens6_plausible_only,across regimens within category: Other cardiovascular events,ICI + ICI,ICI + TKI,4.961517754561209e-13,35.0,15.0
+sens6_plausible_only,across regimens within category: Other cardiovascular events,ICI + ICI,ICI monotherapy,0.2700154345744656,35.0,28.0
+sens6_plausible_only,across regimens within category: Other cardiovascular events,ICI + TKI,ICI monotherapy,9.002629114148988e-15,15.0,28.0

@@ -1,0 +1,130 @@
+population,comparison,group_a,group_b,p_dunn_holm,median_a,median_b
+primary,across regimens (any CV event),ICI + CHEMO,ICI + ICI,0.7688702793539226,38.0,33.0
+primary,across regimens (any CV event),ICI + CHEMO,ICI + TKI,0.12598794954720788,38.0,28.0
+primary,across regimens (any CV event),ICI + CHEMO,ICI monotherapy,0.7688702793539226,38.0,36.0
+primary,across regimens (any CV event),ICI + ICI,ICI + TKI,0.3658688506125047,33.0,28.0
+primary,across regimens (any CV event),ICI + ICI,ICI monotherapy,0.5886397005309738,33.0,36.0
+primary,across regimens (any CV event),ICI + TKI,ICI monotherapy,0.0022225006869644754,28.0,36.0
+primary,across CV categories (overlapping reports),DVT / PE,Other cardiovascular events,7.626737364596003e-21,42.0,25.0
+primary,across CV categories (overlapping reports),DVT / PE,arrhythmias,0.0004912490570270125,42.0,33.0
+primary,across CV categories (overlapping reports),DVT / PE,cardiac failure,1.703768715385144e-05,42.0,29.0
+primary,across CV categories (overlapping reports),DVT / PE,haemorrhage (central),1.0,42.0,40.0
+primary,across CV categories (overlapping reports),DVT / PE,haemorrhage (peripheral),1.0,42.0,41.5
+primary,across CV categories (overlapping reports),DVT / PE,ischemic events,1.0,42.0,43.0
+primary,across CV categories (overlapping reports),DVT / PE,myocarditis,0.010058049608402269,42.0,33.0
+primary,across CV categories (overlapping reports),DVT / PE,vasculitis,0.0018918839464999585,42.0,66.0
+primary,across CV categories (overlapping reports),Other cardiovascular events,arrhythmias,0.0033975955773603776,25.0,33.0
+primary,across CV categories (overlapping reports),Other cardiovascular events,cardiac failure,0.011483162891562862,25.0,29.0
+primary,across CV categories (overlapping reports),Other cardiovascular events,haemorrhage (central),4.596234740146654e-05,25.0,40.0
+primary,across CV categories (overlapping reports),Other cardiovascular events,haemorrhage (peripheral),1.0,25.0,41.5
+primary,across CV categories (overlapping reports),Other cardiovascular events,ischemic events,9.70298861315886e-36,25.0,43.0
+primary,across CV categories (overlapping reports),Other cardiovascular events,myocarditis,2.2237325669131866e-13,25.0,33.0
+primary,across CV categories (overlapping reports),Other cardiovascular events,vasculitis,6.695558795923907e-17,25.0,66.0
+primary,across CV categories (overlapping reports),arrhythmias,cardiac failure,1.0,33.0,29.0
+primary,across CV categories (overlapping reports),arrhythmias,haemorrhage (central),0.6335000296441003,33.0,40.0
+primary,across CV categories (overlapping reports),arrhythmias,haemorrhage (peripheral),1.0,33.0,41.5
+primary,across CV categories (overlapping reports),arrhythmias,ischemic events,2.746530230583947e-06,33.0,43.0
+primary,across CV categories (overlapping reports),arrhythmias,myocarditis,1.0,33.0,33.0
+primary,across CV categories (overlapping reports),arrhythmias,vasculitis,8.40945454881356e-09,33.0,66.0
+primary,across CV categories (overlapping reports),cardiac failure,haemorrhage (central),0.25693324440742277,29.0,40.0
+primary,across CV categories (overlapping reports),cardiac failure,haemorrhage (peripheral),1.0,29.0,41.5
+primary,across CV categories (overlapping reports),cardiac failure,ischemic events,1.357426185899574e-08,29.0,43.0
+primary,across CV categories (overlapping reports),cardiac failure,myocarditis,0.2815313748510744,29.0,33.0
+primary,across CV categories (overlapping reports),cardiac failure,vasculitis,6.694384966827561e-10,29.0,66.0
+primary,across CV categories (overlapping reports),haemorrhage (central),haemorrhage (peripheral),1.0,40.0,41.5
+primary,across CV categories (overlapping reports),haemorrhage (central),ischemic events,1.0,40.0,43.0
+primary,across CV categories (overlapping reports),haemorrhage (central),myocarditis,1.0,40.0,33.0
+primary,across CV categories (overlapping reports),haemorrhage (central),vasculitis,0.0008130457173512119,40.0,66.0
+primary,across CV categories (overlapping reports),haemorrhage (peripheral),ischemic events,1.0,41.5,43.0
+primary,across CV categories (overlapping reports),haemorrhage (peripheral),myocarditis,1.0,41.5,33.0
+primary,across CV categories (overlapping reports),haemorrhage (peripheral),vasculitis,0.14689377123737993,41.5,66.0
+primary,across CV categories (overlapping reports),ischemic events,myocarditis,2.6124124854004718e-05,43.0,33.0
+primary,across CV categories (overlapping reports),ischemic events,vasculitis,0.0037493296489701754,43.0,66.0
+primary,across CV categories (overlapping reports),myocarditis,vasculitis,1.7049110618538256e-07,33.0,66.0
+primary,across CV categories (single-category reports only),DVT / PE,Other cardiovascular events,2.438385332966726e-21,47.0,25.0
+primary,across CV categories (single-category reports only),DVT / PE,arrhythmias,0.0001413969119835007,47.0,32.0
+primary,across CV categories (single-category reports only),DVT / PE,cardiac failure,0.000704211664704672,47.0,35.0
+primary,across CV categories (single-category reports only),DVT / PE,haemorrhage (central),1.0,47.0,42.0
+primary,across CV categories (single-category reports only),DVT / PE,haemorrhage (peripheral),1.0,47.0,42.0
+primary,across CV categories (single-category reports only),DVT / PE,ischemic events,1.0,47.0,50.0
+primary,across CV categories (single-category reports only),DVT / PE,myocarditis,0.019833333776568703,47.0,35.0
+primary,across CV categories (single-category reports only),DVT / PE,vasculitis,0.10667789504134641,47.0,66.0
+primary,across CV categories (single-category reports only),Other cardiovascular events,arrhythmias,0.05712630572513651,25.0,32.0
+primary,across CV categories (single-category reports only),Other cardiovascular events,cardiac failure,0.001987929536970008,25.0,35.0
+primary,across CV categories (single-category reports only),Other cardiovascular events,haemorrhage (central),0.00015798982433731817,25.0,42.0
+primary,across CV categories (single-category reports only),Other cardiovascular events,haemorrhage (peripheral),1.0,25.0,42.0
+primary,across CV categories (single-category reports only),Other cardiovascular events,ischemic events,6.56130799892652e-38,25.0,50.0
+primary,across CV categories (single-category reports only),Other cardiovascular events,myocarditis,5.8244374946287274e-15,25.0,35.0
+primary,across CV categories (single-category reports only),Other cardiovascular events,vasculitis,7.837718353052091e-14,25.0,66.0
+primary,across CV categories (single-category reports only),arrhythmias,cardiac failure,1.0,32.0,35.0
+primary,across CV categories (single-category reports only),arrhythmias,haemorrhage (central),0.5947095329448033,32.0,42.0
+primary,across CV categories (single-category reports only),arrhythmias,haemorrhage (peripheral),1.0,32.0,42.0
+primary,across CV categories (single-category reports only),arrhythmias,ischemic events,8.656622723452664e-07,32.0,50.0
+primary,across CV categories (single-category reports only),arrhythmias,myocarditis,0.4190013823474903,32.0,35.0
+primary,across CV categories (single-category reports only),arrhythmias,vasculitis,9.711716172026242e-07,32.0,66.0
+primary,across CV categories (single-category reports only),cardiac failure,haemorrhage (central),1.0,35.0,42.0
+primary,across CV categories (single-category reports only),cardiac failure,haemorrhage (peripheral),1.0,35.0,42.0
+primary,across CV categories (single-category reports only),cardiac failure,ischemic events,4.7234164002240315e-06,35.0,50.0
+primary,across CV categories (single-category reports only),cardiac failure,myocarditis,1.0,35.0,35.0
+primary,across CV categories (single-category reports only),cardiac failure,vasculitis,3.991402091879863e-06,35.0,66.0
+primary,across CV categories (single-category reports only),haemorrhage (central),haemorrhage (peripheral),1.0,42.0,42.0
+primary,across CV categories (single-category reports only),haemorrhage (central),ischemic events,0.9972515612406609,42.0,50.0
+primary,across CV categories (single-category reports only),haemorrhage (central),myocarditis,1.0,42.0,35.0
+primary,across CV categories (single-category reports only),haemorrhage (central),vasculitis,0.01892859708204506,42.0,66.0
+primary,across CV categories (single-category reports only),haemorrhage (peripheral),ischemic events,1.0,42.0,50.0
+primary,across CV categories (single-category reports only),haemorrhage (peripheral),myocarditis,1.0,42.0,35.0
+primary,across CV categories (single-category reports only),haemorrhage (peripheral),vasculitis,0.4190013823474903,42.0,66.0
+primary,across CV categories (single-category reports only),ischemic events,myocarditis,6.832879495674079e-05,50.0,35.0
+primary,across CV categories (single-category reports only),ischemic events,vasculitis,0.18738266486705238,50.0,66.0
+primary,across CV categories (single-category reports only),myocarditis,vasculitis,8.222617790863672e-05,35.0,66.0
+primary,across regimens within category: arrhythmias,ICI + CHEMO,ICI + ICI,0.34388288676275447,31.0,31.0
+primary,across regimens within category: arrhythmias,ICI + CHEMO,ICI + TKI,0.11200002856809643,31.0,39.0
+primary,across regimens within category: arrhythmias,ICI + CHEMO,ICI monotherapy,0.34388288676275447,31.0,36.0
+primary,across regimens within category: arrhythmias,ICI + ICI,ICI + TKI,0.817027620165625,31.0,39.0
+primary,across regimens within category: arrhythmias,ICI + ICI,ICI monotherapy,0.817027620165625,31.0,36.0
+primary,across regimens within category: arrhythmias,ICI + TKI,ICI monotherapy,0.6105628565795503,39.0,36.0
+primary,across regimens within category: cardiac failure,ICI + CHEMO,ICI + ICI,0.7812937742363744,35.0,26.0
+primary,across regimens within category: cardiac failure,ICI + CHEMO,ICI + TKI,1.0,35.0,35.0
+primary,across regimens within category: cardiac failure,ICI + CHEMO,ICI monotherapy,1.0,35.0,28.0
+primary,across regimens within category: cardiac failure,ICI + ICI,ICI + TKI,0.3563590258617378,26.0,35.0
+primary,across regimens within category: cardiac failure,ICI + ICI,ICI monotherapy,1.0,26.0,28.0
+primary,across regimens within category: cardiac failure,ICI + TKI,ICI monotherapy,0.5094755391386951,35.0,28.0
+primary,across regimens within category: ischemic events,ICI + CHEMO,ICI + ICI,0.09068267373597527,36.0,42.5
+primary,across regimens within category: ischemic events,ICI + CHEMO,ICI + TKI,1.2316748304899238e-10,36.0,68.0
+primary,across regimens within category: ischemic events,ICI + CHEMO,ICI monotherapy,0.0057493784509835,36.0,41.5
+primary,across regimens within category: ischemic events,ICI + ICI,ICI + TKI,0.0003141964666097417,42.5,68.0
+primary,across regimens within category: ischemic events,ICI + ICI,ICI monotherapy,0.7642791454908857,42.5,41.5
+primary,across regimens within category: ischemic events,ICI + TKI,ICI monotherapy,2.0392527258264285e-06,68.0,41.5
+primary,across regimens within category: DVT / PE,ICI + CHEMO,ICI + ICI,0.5355548784681814,44.0,41.0
+primary,across regimens within category: DVT / PE,ICI + CHEMO,ICI + TKI,0.5068940678717981,44.0,51.0
+primary,across regimens within category: DVT / PE,ICI + CHEMO,ICI monotherapy,0.38110066970754025,44.0,42.0
+primary,across regimens within category: DVT / PE,ICI + ICI,ICI + TKI,0.1277311693729939,41.0,51.0
+primary,across regimens within category: DVT / PE,ICI + ICI,ICI monotherapy,0.9021593577784224,41.0,42.0
+primary,across regimens within category: DVT / PE,ICI + TKI,ICI monotherapy,0.012538420833493748,51.0,42.0
+primary,across regimens within category: myocarditis,ICI + CHEMO,ICI + ICI,0.00010230396116247128,43.0,27.0
+primary,across regimens within category: myocarditis,ICI + CHEMO,ICI + TKI,0.03904715351849678,43.0,30.0
+primary,across regimens within category: myocarditis,ICI + CHEMO,ICI monotherapy,0.03904715351849678,43.0,32.0
+primary,across regimens within category: myocarditis,ICI + ICI,ICI + TKI,0.3920456890575166,27.0,30.0
+primary,across regimens within category: myocarditis,ICI + ICI,ICI monotherapy,0.03904715351849678,27.0,32.0
+primary,across regimens within category: myocarditis,ICI + TKI,ICI monotherapy,0.4571710611879356,30.0,32.0
+primary,across regimens within category: vasculitis,ICI + CHEMO,ICI + ICI,1.0,47.0,55.0
+primary,across regimens within category: vasculitis,ICI + CHEMO,ICI + TKI,1.0,47.0,33.0
+primary,across regimens within category: vasculitis,ICI + CHEMO,ICI monotherapy,0.04245558087259239,47.0,92.0
+primary,across regimens within category: vasculitis,ICI + ICI,ICI + TKI,1.0,55.0,33.0
+primary,across regimens within category: vasculitis,ICI + ICI,ICI monotherapy,0.2484884990205796,55.0,92.0
+primary,across regimens within category: vasculitis,ICI + TKI,ICI monotherapy,0.7962993368926057,33.0,92.0
+primary,across regimens within category: haemorrhage (central),ICI + CHEMO,ICI + ICI,1.0,32.0,34.5
+primary,across regimens within category: haemorrhage (central),ICI + CHEMO,ICI + TKI,1.0,32.0,49.0
+primary,across regimens within category: haemorrhage (central),ICI + CHEMO,ICI monotherapy,1.0,32.0,42.0
+primary,across regimens within category: haemorrhage (central),ICI + ICI,ICI + TKI,1.0,34.5,49.0
+primary,across regimens within category: haemorrhage (central),ICI + ICI,ICI monotherapy,1.0,34.5,42.0
+primary,across regimens within category: haemorrhage (central),ICI + TKI,ICI monotherapy,1.0,49.0,42.0
+primary,across regimens within category: haemorrhage (peripheral),ICI + ICI,ICI + TKI,1.0,41.0,48.0
+primary,across regimens within category: haemorrhage (peripheral),ICI + ICI,ICI monotherapy,1.0,41.0,31.5
+primary,across regimens within category: haemorrhage (peripheral),ICI + TKI,ICI monotherapy,1.0,48.0,31.5
+primary,across regimens within category: Other cardiovascular events,ICI + CHEMO,ICI + ICI,0.2772252303755357,28.0,35.0
+primary,across regimens within category: Other cardiovascular events,ICI + CHEMO,ICI + TKI,7.153561470203089e-09,28.0,15.0
+primary,across regimens within category: Other cardiovascular events,ICI + CHEMO,ICI monotherapy,0.5247385131536513,28.0,28.0
+primary,across regimens within category: Other cardiovascular events,ICI + ICI,ICI + TKI,4.485876192229424e-13,35.0,15.0
+primary,across regimens within category: Other cardiovascular events,ICI + ICI,ICI monotherapy,0.33569355488225483,35.0,28.0
+primary,across regimens within category: Other cardiovascular events,ICI + TKI,ICI monotherapy,2.001365651736262e-15,15.0,28.0

@@ -1,0 +1,7 @@
+outcome,outcome_label,model,scenario,method,LR_statistic,df,p_value
+death,Death (reported outcome),D1_unadjusted,all_ici_reports,ML,2359.4650090961077,3,0.0
+death,Death (reported outcome),D2_demog_indication,all_ici_reports,ML,1139.8340982459777,3,8.296822949881282e-247
+death,Death (reported outcome),D3_full,all_ici_reports,ML,1020.8640867558424,3,5.358324291137626e-221
+death,Death (reported outcome),D1_unadjusted,cv_positive_reports,ML,437.1180418885051,3,2.0148968352511362e-94
+death,Death (reported outcome),D2_demog_indication,cv_positive_reports,ML,100.68953362126922,3,1.104659727997932e-21
+death,Death (reported outcome),D3_full,cv_positive_reports,ML,61.717215752822085,3,2.525186111807393e-13

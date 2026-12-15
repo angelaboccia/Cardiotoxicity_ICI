@@ -1,0 +1,2250 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="jaccard" attr.type="double"/>
+<key id="d4" for="edge" attr.name="lift" attr.type="double"/>
+<key id="d3" for="edge" attr.name="distance" attr.type="double"/>
+<key id="d2" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d1" for="node" attr.name="n_reports" attr.type="long"/>
+<key id="d0" for="node" attr.name="layer" attr.type="string"/>
+<graph edgedefault="undirected"><node id="Regimen: ICI monotherapy">
+  <data key="d0">Regimen</data>
+  <data key="d1">95292</data>
+</node>
+<node id="Regimen: ICI + ICI">
+  <data key="d0">Regimen</data>
+  <data key="d1">21254</data>
+</node>
+<node id="Regimen: ICI + TKI">
+  <data key="d0">Regimen</data>
+  <data key="d1">23175</data>
+</node>
+<node id="Regimen: ICI + CHEMO">
+  <data key="d0">Regimen</data>
+  <data key="d1">31431</data>
+</node>
+<node id="Indication: Lung and pleural neoplasms">
+  <data key="d0">Indication</data>
+  <data key="d1">48851</data>
+</node>
+<node id="Indication: Melanoma and skin neoplasms">
+  <data key="d0">Indication</data>
+  <data key="d1">25902</data>
+</node>
+<node id="Indication: Renal neoplasms">
+  <data key="d0">Indication</data>
+  <data key="d1">18546</data>
+</node>
+<node id="Indication: Gastric and colorectal neoplasms">
+  <data key="d0">Indication</data>
+  <data key="d1">10408</data>
+</node>
+<node id="Indication: Uterine and cervical neoplasms">
+  <data key="d0">Indication</data>
+  <data key="d1">10311</data>
+</node>
+<node id="Indication: Breast and nipple neoplasms">
+  <data key="d0">Indication</data>
+  <data key="d1">7323</data>
+</node>
+<node id="Indication: Hepatic neoplasms">
+  <data key="d0">Indication</data>
+  <data key="d1">5956</data>
+</node>
+<node id="Indication: Bladder and urinary tract neoplasms">
+  <data key="d0">Indication</data>
+  <data key="d1">5916</data>
+</node>
+<node id="Indication: Lymphomas">
+  <data key="d0">Indication</data>
+  <data key="d1">994</data>
+</node>
+<node id="Indication: Pancreatic neoplasms">
+  <data key="d0">Indication</data>
+  <data key="d1">933</data>
+</node>
+<node id="Indication: Head and neck neoplasms">
+  <data key="d0">Indication</data>
+  <data key="d1">491</data>
+</node>
+<node id="Indication: Other indication">
+  <data key="d0">Indication</data>
+  <data key="d1">35521</data>
+</node>
+<node id="Proxy: Antihypertensive">
+  <data key="d0">Proxy</data>
+  <data key="d1">22420</data>
+</node>
+<node id="Proxy: Lipid lowering">
+  <data key="d0">Proxy</data>
+  <data key="d1">11175</data>
+</node>
+<node id="Proxy: Antidiabetic">
+  <data key="d0">Proxy</data>
+  <data key="d1">7282</data>
+</node>
+<node id="Proxy: Thyroid">
+  <data key="d0">Proxy</data>
+  <data key="d1">8126</data>
+</node>
+<node id="Proxy: Respiratory">
+  <data key="d0">Proxy</data>
+  <data key="d1">5046</data>
+</node>
+<node id="Proxy: Antithrombotic">
+  <data key="d0">Proxy</data>
+  <data key="d1">8934</data>
+</node>
+<node id="CV category: arrhythmias">
+  <data key="d0">CV category</data>
+  <data key="d1">2167</data>
+</node>
+<node id="CV category: cardiac failure">
+  <data key="d0">CV category</data>
+  <data key="d1">3060</data>
+</node>
+<node id="CV category: ischemic events">
+  <data key="d0">CV category</data>
+  <data key="d1">5334</data>
+</node>
+<node id="CV category: DVT / PE">
+  <data key="d0">CV category</data>
+  <data key="d1">2728</data>
+</node>
+<node id="CV category: myocarditis">
+  <data key="d0">CV category</data>
+  <data key="d1">6632</data>
+</node>
+<node id="CV category: vasculitis">
+  <data key="d0">CV category</data>
+  <data key="d1">782</data>
+</node>
+<node id="CV category: haemorrhage (central)">
+  <data key="d0">CV category</data>
+  <data key="d1">1045</data>
+</node>
+<node id="CV category: haemorrhage (peripheral)">
+  <data key="d0">CV category</data>
+  <data key="d1">70</data>
+</node>
+<node id="CV category: Other cardiovascular events">
+  <data key="d0">CV category</data>
+  <data key="d1">11704</data>
+</node>
+<edge source="Regimen: ICI monotherapy" target="Indication: Lung and pleural neoplasms">
+  <data key="d2">29881</data>
+  <data key="d3">3.346608212576554e-05</data>
+  <data key="d4">1.0986192528422702</data>
+  <data key="d5">0.2615130139503947</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Indication: Melanoma and skin neoplasms">
+  <data key="d2">16945</data>
+  <data key="d3">5.901445854234287e-05</data>
+  <data key="d4">1.1749890261671774</data>
+  <data key="d5">0.16254352559736784</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Indication: Renal neoplasms">
+  <data key="d2">4971</data>
+  <data key="d3">0.0002011667672500503</data>
+  <data key="d4">0.4814143638569867</data>
+  <data key="d5">0.045661219653338476</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Indication: Gastric and colorectal neoplasms">
+  <data key="d2">5579</data>
+  <data key="d3">0.0001792435920415845</data>
+  <data key="d4">0.9627524095766101</data>
+  <data key="d5">0.05572257568342306</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Indication: Uterine and cervical neoplasms">
+  <data key="d2">2300</data>
+  <data key="d3">0.0004347826086956522</data>
+  <data key="d4">0.40063841177502496</data>
+  <data key="d5">0.022264600253622837</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Indication: Breast and nipple neoplasms">
+  <data key="d2">2075</data>
+  <data key="d3">0.00048192771084337347</data>
+  <data key="d4">0.508925958558828</data>
+  <data key="d5">0.020638551820171075</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Indication: Hepatic neoplasms">
+  <data key="d2">2819</data>
+  <data key="d3">0.000354735721887194</data>
+  <data key="d4">0.8500919882972833</data>
+  <data key="d5">0.028639933352975242</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Indication: Bladder and urinary tract neoplasms">
+  <data key="d2">4858</data>
+  <data key="d3">0.0002058460271716756</data>
+  <data key="d4">1.4748738704765314</data>
+  <data key="d5">0.05042034250129735</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Indication: Lymphomas">
+  <data key="d2">762</data>
+  <data key="d3">0.0013123359580052493</data>
+  <data key="d4">1.3768737598744463</data>
+  <data key="d5">0.007977052887232527</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Indication: Pancreatic neoplasms">
+  <data key="d2">357</data>
+  <data key="d3">0.0028011204481792717</data>
+  <data key="d4">0.6872458227228597</data>
+  <data key="d5">0.003723870321692327</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Indication: Head and neck neoplasms">
+  <data key="d2">277</data>
+  <data key="d3">0.0036101083032490976</data>
+  <data key="d4">1.0132668005631826</data>
+  <data key="d5">0.0029003413398111114</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Indication: Other indication">
+  <data key="d2">24468</data>
+  <data key="d3">4.086970737289521e-05</data>
+  <data key="d4">1.237196903952211</data>
+  <data key="d5">0.23008133903803657</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Proxy: Antihypertensive">
+  <data key="d2">9827</data>
+  <data key="d3">0.00010176045588684237</data>
+  <data key="d4">0.7872467640942346</data>
+  <data key="d5">0.09108773230754971</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Proxy: Lipid lowering">
+  <data key="d2">5087</data>
+  <data key="d3">0.00019657951641438963</data>
+  <data key="d4">0.8175978527696948</data>
+  <data key="d5">0.050177549812586306</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Proxy: Antidiabetic">
+  <data key="d2">3291</data>
+  <data key="d3">0.00030385900941962927</data>
+  <data key="d4">0.811713453459168</data>
+  <data key="d5">0.033147668785189814</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Proxy: Thyroid">
+  <data key="d2">3354</data>
+  <data key="d3">0.0002981514609421586</data>
+  <data key="d4">0.7413303435256875</data>
+  <data key="d5">0.033518548129197315</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Proxy: Respiratory">
+  <data key="d2">2477</data>
+  <data key="d3">0.0004037141703673799</data>
+  <data key="d4">0.8816664131953871</data>
+  <data key="d5">0.0253114110830668</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="Proxy: Antithrombotic">
+  <data key="d2">4153</data>
+  <data key="d3">0.00024078979051288225</data>
+  <data key="d4">0.8349135692086124</data>
+  <data key="d5">0.04149970521519291</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="CV category: arrhythmias">
+  <data key="d2">1122</data>
+  <data key="d3">0.00089126559714795</data>
+  <data key="d4">0.9299497499643629</data>
+  <data key="d5">0.011646615526744657</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="CV category: cardiac failure">
+  <data key="d2">1628</data>
+  <data key="d3">0.0006142506142506142</data>
+  <data key="d4">0.9555612072586523</data>
+  <data key="d5">0.016831396551011124</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="CV category: ischemic events">
+  <data key="d2">2922</data>
+  <data key="d3">0.00034223134839151266</data>
+  <data key="d4">0.9839040237084078</data>
+  <data key="d5">0.02990665684107099</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="CV category: DVT / PE">
+  <data key="d2">1326</data>
+  <data key="d3">0.0007541478129713424</data>
+  <data key="d4">0.8730210079394183</data>
+  <data key="d5">0.013713363807475128</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="CV category: myocarditis">
+  <data key="d2">3526</data>
+  <data key="d3">0.0002836074872376631</data>
+  <data key="d4">0.9549119468585847</data>
+  <data key="d5">0.03583406166792008</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="CV category: vasculitis">
+  <data key="d2">486</data>
+  <data key="d3">0.00205761316872428</data>
+  <data key="d4">1.1162335008410815</data>
+  <data key="d5">0.005084320207557434</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="CV category: haemorrhage (central)">
+  <data key="d2">588</data>
+  <data key="d3">0.0017006802721088435</data>
+  <data key="d4">1.0106169362686175</data>
+  <data key="d5">0.006141056303460088</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="CV category: haemorrhage (peripheral)">
+  <data key="d2">38</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">0.9750145417693585</data>
+  <data key="d5">0.0003986404263354454</data>
+</edge>
+<edge source="Regimen: ICI monotherapy" target="CV category: Other cardiovascular events">
+  <data key="d2">4884</data>
+  <data key="d3">0.00020475020475020476</data>
+  <data key="d4">0.7494917876481911</data>
+  <data key="d5">0.047829833907865875</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Indication: Lung and pleural neoplasms">
+  <data key="d2">3934</data>
+  <data key="d3">0.0002541942043721403</data>
+  <data key="d4">0.6484883813818726</data>
+  <data key="d5">0.059452025811911564</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Indication: Melanoma and skin neoplasms">
+  <data key="d2">7424</data>
+  <data key="d3">0.00013469827586206896</data>
+  <data key="d4">2.3080540047158373</data>
+  <data key="d5">0.18685190778214034</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Indication: Renal neoplasms">
+  <data key="d2">3654</data>
+  <data key="d3">0.0002736726874657909</data>
+  <data key="d4">1.586571284870822</data>
+  <data key="d5">0.1010900237923975</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Indication: Gastric and colorectal neoplasms">
+  <data key="d2">927</data>
+  <data key="d3">0.0010787486515641855</data>
+  <data key="d4">0.7172222480597222</data>
+  <data key="d5">0.030161054172767203</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Indication: Uterine and cervical neoplasms">
+  <data key="d2">172</data>
+  <data key="d3">0.005813953488372093</data>
+  <data key="d4">0.1343287465479009</data>
+  <data key="d5">0.0054789284235339086</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Indication: Breast and nipple neoplasms">
+  <data key="d2">67</data>
+  <data key="d3">0.014925373134328358</data>
+  <data key="d4">0.07367617500048605</data>
+  <data key="d5">0.0023500526131182043</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Indication: Hepatic neoplasms">
+  <data key="d2">1174</data>
+  <data key="d3">0.0008517887563884157</data>
+  <data key="d4">1.5872842613657585</data>
+  <data key="d5">0.045091411891227534</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Indication: Bladder and urinary tract neoplasms">
+  <data key="d2">257</data>
+  <data key="d3">0.0038910505836575876</data>
+  <data key="d4">0.34982130874239287</data>
+  <data key="d5">0.009549288447961952</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Indication: Pancreatic neoplasms">
+  <data key="d2">96</data>
+  <data key="d3">0.010416666666666666</data>
+  <data key="d4">0.8285732180694869</data>
+  <data key="d5">0.004345661128966547</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Indication: Head and neck neoplasms">
+  <data key="d2">33</data>
+  <data key="d3">0.030303030303030304</data>
+  <data key="d4">0.5412198916145077</data>
+  <data key="d5">0.0015198968312453943</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Indication: Other indication">
+  <data key="d2">3509</data>
+  <data key="d3">0.00028498147620404675</data>
+  <data key="d4">0.7954987228558572</data>
+  <data key="d5">0.0658769196110089</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Proxy: Antihypertensive">
+  <data key="d2">3081</data>
+  <data key="d3">0.0003245699448231094</data>
+  <data key="d4">1.1066171392663076</data>
+  <data key="d5">0.07589978567733353</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Proxy: Lipid lowering">
+  <data key="d2">1656</data>
+  <data key="d3">0.0006038647342995169</data>
+  <data key="d4">1.1933122608424913</data>
+  <data key="d5">0.05381340785753745</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Proxy: Antidiabetic">
+  <data key="d2">1057</data>
+  <data key="d3">0.000946073793755913</data>
+  <data key="d4">1.1688683923386785</data>
+  <data key="d5">0.038465737472251536</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Proxy: Thyroid">
+  <data key="d2">1177</data>
+  <data key="d3">0.0008496176720475786</data>
+  <data key="d4">1.1663823712261625</data>
+  <data key="d5">0.041733148955784845</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Proxy: Respiratory">
+  <data key="d2">655</data>
+  <data key="d3">0.0015267175572519084</data>
+  <data key="d4">1.0452865350453628</data>
+  <data key="d5">0.025541041138623512</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="Proxy: Antithrombotic">
+  <data key="d2">1257</data>
+  <data key="d3">0.0007955449482895784</data>
+  <data key="d4">1.133001883325814</data>
+  <data key="d5">0.04344820434827693</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="CV category: arrhythmias">
+  <data key="d2">342</data>
+  <data key="d3">0.0029239766081871343</data>
+  <data key="d4">1.2708915640907184</data>
+  <data key="d5">0.014818666320031197</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="CV category: cardiac failure">
+  <data key="d2">336</data>
+  <data key="d3">0.002976190476190476</data>
+  <data key="d4">0.8842175959496437</data>
+  <data key="d5">0.014012845108015681</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="CV category: ischemic events">
+  <data key="d2">556</data>
+  <data key="d3">0.0017985611510791368</data>
+  <data key="d4">0.8393886305756901</data>
+  <data key="d5">0.021358328211432083</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="CV category: DVT / PE">
+  <data key="d2">274</data>
+  <data key="d3">0.0036496350364963502</data>
+  <data key="d4">0.8088118379372853</data>
+  <data key="d5">0.011557280242955964</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="CV category: myocarditis">
+  <data key="d2">1054</data>
+  <data key="d3">0.0009487666034155598</data>
+  <data key="d4">1.2797861195900058</data>
+  <data key="d5">0.039281454979129396</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="CV category: vasculitis">
+  <data key="d2">121</data>
+  <data key="d3">0.008264462809917356</data>
+  <data key="d4">1.2460053855967417</data>
+  <data key="d5">0.005521332420716404</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="CV category: haemorrhage (central)">
+  <data key="d2">115</data>
+  <data key="d3">0.008695652173913044</data>
+  <data key="d4">0.886181852399976</data>
+  <data key="d5">0.005183916336098089</data>
+</edge>
+<edge source="Regimen: ICI + ICI" target="CV category: Other cardiovascular events">
+  <data key="d2">1146</data>
+  <data key="d3">0.0008726003490401396</data>
+  <data key="d4">0.7884816792316557</data>
+  <data key="d5">0.03602414183327046</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Indication: Lung and pleural neoplasms">
+  <data key="d2">865</data>
+  <data key="d3">0.0011560693641618498</data>
+  <data key="d4">0.13076902472319843</data>
+  <data key="d5">0.012155534632734222</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Indication: Melanoma and skin neoplasms">
+  <data key="d2">1187</data>
+  <data key="d3">0.0008424599831508003</data>
+  <data key="d4">0.33843841741217434</data>
+  <data key="d5">0.02478596784297348</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Indication: Renal neoplasms">
+  <data key="d2">9897</data>
+  <data key="d3">0.0001010407194099222</data>
+  <data key="d4">3.9410827202334646</data>
+  <data key="d5">0.3109917043740573</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Indication: Gastric and colorectal neoplasms">
+  <data key="d2">559</data>
+  <data key="d3">0.0017889087656529517</data>
+  <data key="d4">0.39664936191312467</data>
+  <data key="d5">0.016927083333333332</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Indication: Uterine and cervical neoplasms">
+  <data key="d2">6666</data>
+  <data key="d3">0.00015001500150015003</data>
+  <data key="d4">4.774487471983765</data>
+  <data key="d5">0.24854586129753914</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Indication: Breast and nipple neoplasms">
+  <data key="d2">54</data>
+  <data key="d3">0.018518518518518517</data>
+  <data key="d4">0.05445866129988108</data>
+  <data key="d5">0.0017737485218762318</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Indication: Hepatic neoplasms">
+  <data key="d2">850</data>
+  <data key="d3">0.001176470588235294</data>
+  <data key="d4">1.0539656872440326</data>
+  <data key="d5">0.030055514302888865</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Indication: Bladder and urinary tract neoplasms">
+  <data key="d2">160</data>
+  <data key="d3">0.00625</data>
+  <data key="d4">0.19973494438135334</data>
+  <data key="d5">0.005530399917044002</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Indication: Pancreatic neoplasms">
+  <data key="d2">64</data>
+  <data key="d3">0.015625</data>
+  <data key="d4">0.5065946113440885</data>
+  <data key="d5">0.0026617867243387125</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Indication: Head and neck neoplasms">
+  <data key="d2">20</data>
+  <data key="d3">0.05</data>
+  <data key="d4">0.3008227930142786</data>
+  <data key="d5">0.000845809016324114</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Indication: Other indication">
+  <data key="d2">2846</data>
+  <data key="d3">0.00035137034434293746</data>
+  <data key="d4">0.5917141401411147</data>
+  <data key="d5">0.05095792300805729</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Proxy: Antihypertensive">
+  <data key="d2">5467</data>
+  <data key="d3">0.00018291567587342235</data>
+  <data key="d4">1.8008423747097435</data>
+  <data key="d5">0.13623903508771928</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Proxy: Lipid lowering">
+  <data key="d2">2268</data>
+  <data key="d3">0.0004409171075837742</data>
+  <data key="d4">1.4988485567211833</data>
+  <data key="d5">0.07069384701701889</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Proxy: Antidiabetic">
+  <data key="d2">1489</data>
+  <data key="d3">0.000671591672263264</data>
+  <data key="d4">1.5101019167120713</data>
+  <data key="d5">0.0514015465341066</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Proxy: Thyroid">
+  <data key="d2">2518</data>
+  <data key="d3">0.0003971405877680699</data>
+  <data key="d4">2.2884485003057295</data>
+  <data key="d5">0.08748219435083208</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Proxy: Respiratory">
+  <data key="d2">638</data>
+  <data key="d3">0.001567398119122257</data>
+  <data key="d4">0.9337608649828268</data>
+  <data key="d5">0.02313018888445782</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="Proxy: Antithrombotic">
+  <data key="d2">1532</data>
+  <data key="d3">0.0006527415143603133</data>
+  <data key="d4">1.2664121042022416</data>
+  <data key="d5">0.05010301860875822</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="CV category: arrhythmias">
+  <data key="d2">249</data>
+  <data key="d3">0.004016064257028112</data>
+  <data key="d4">0.848599304363929</data>
+  <data key="d5">0.009923086119634958</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="CV category: cardiac failure">
+  <data key="d2">554</data>
+  <data key="d3">0.0018050541516245488</data>
+  <data key="d4">1.337059006846176</data>
+  <data key="d5">0.021572368677232195</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="CV category: ischemic events">
+  <data key="d2">923</data>
+  <data key="d3">0.0010834236186348862</data>
+  <data key="d4">1.2779413576539178</data>
+  <data key="d5">0.03345900094250707</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="CV category: DVT / PE">
+  <data key="d2">471</data>
+  <data key="d3">0.0021231422505307855</data>
+  <data key="d4">1.2750839430952177</data>
+  <data key="d5">0.018519974834853726</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="CV category: myocarditis">
+  <data key="d2">866</data>
+  <data key="d3">0.0011547344110854503</data>
+  <data key="d4">0.9643520546323081</data>
+  <data key="d5">0.029922946684634254</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="CV category: vasculitis">
+  <data key="d2">52</data>
+  <data key="d3">0.019230769230769232</data>
+  <data key="d4">0.49108743933763177</data>
+  <data key="d5">0.0021752771386739176</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="CV category: haemorrhage (central)">
+  <data key="d2">229</data>
+  <data key="d3">0.004366812227074236</data>
+  <data key="d4">1.6183834461116013</data>
+  <data key="d5">0.009545246133966904</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="CV category: haemorrhage (peripheral)">
+  <data key="d2">16</data>
+  <data key="d3">0.0625</data>
+  <data key="d4">1.688045615657266</data>
+  <data key="d5">0.0006887941796891817</data>
+</edge>
+<edge source="Regimen: ICI + TKI" target="CV category: Other cardiovascular events">
+  <data key="d2">4037</data>
+  <data key="d3">0.00024770869457517957</data>
+  <data key="d4">2.547338572969641</data>
+  <data key="d5">0.13089293820115427</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Indication: Lung and pleural neoplasms">
+  <data key="d2">14171</data>
+  <data key="d3">7.056665020111496e-05</data>
+  <data key="d4">1.5796134374440503</data>
+  <data key="d5">0.21435162075902647</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Indication: Melanoma and skin neoplasms">
+  <data key="d2">346</data>
+  <data key="d3">0.002890173410404624</data>
+  <data key="d4">0.07273887495529223</data>
+  <data key="d5">0.006071560180392019</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Indication: Renal neoplasms">
+  <data key="d2">24</data>
+  <data key="d3">0.041666666666666664</data>
+  <data key="d4">0.007046683506252459</data>
+  <data key="d5">0.0004804516245270554</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Indication: Gastric and colorectal neoplasms">
+  <data key="d2">3343</data>
+  <data key="d3">0.0002991325157044571</data>
+  <data key="d4">1.749012336993022</data>
+  <data key="d5">0.08684019118869493</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Indication: Uterine and cervical neoplasms">
+  <data key="d2">1173</data>
+  <data key="d3">0.0008525149190110827</data>
+  <data key="d4">0.6194710356902897</data>
+  <data key="d5">0.028913702580788285</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Indication: Breast and nipple neoplasms">
+  <data key="d2">5127</data>
+  <data key="d3">0.0001950458357714063</data>
+  <data key="d4">3.8123965084765703</data>
+  <data key="d5">0.15246676777589438</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Indication: Hepatic neoplasms">
+  <data key="d2">1113</data>
+  <data key="d3">0.0008984725965858042</data>
+  <data key="d4">1.0175699073598357</data>
+  <data key="d5">0.030683133925125436</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Indication: Bladder and urinary tract neoplasms">
+  <data key="d2">641</data>
+  <data key="d3">0.0015600624024961</data>
+  <data key="d4">0.5900022176355092</data>
+  <data key="d5">0.01746308505421457</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Indication: Lymphomas">
+  <data key="d2">218</data>
+  <data key="d3">0.0045871559633027525</data>
+  <data key="d4">1.1942462576675412</data>
+  <data key="d5">0.006768714875648151</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Indication: Pancreatic neoplasms">
+  <data key="d2">416</data>
+  <data key="d3">0.002403846153846154</data>
+  <data key="d4">2.427926116456528</data>
+  <data key="d5">0.013021159383998998</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Indication: Head and neck neoplasms">
+  <data key="d2">161</data>
+  <data key="d3">0.006211180124223602</data>
+  <data key="d4">1.785534161695541</data>
+  <data key="d5">0.005069109914675231</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Indication: Other indication">
+  <data key="d2">4698</data>
+  <data key="d3">0.00021285653469561516</data>
+  <data key="d4">0.7201974984962993</data>
+  <data key="d5">0.07546503035949498</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Proxy: Antihypertensive">
+  <data key="d2">4045</data>
+  <data key="d3">0.00024721878862793575</data>
+  <data key="d4">0.9824414954684164</data>
+  <data key="d5">0.08121511464482191</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Proxy: Lipid lowering">
+  <data key="d2">2164</data>
+  <data key="d3">0.0004621072088724584</data>
+  <data key="d4">1.054468242178439</data>
+  <data key="d5">0.05350872854952772</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Proxy: Antidiabetic">
+  <data key="d2">1445</data>
+  <data key="d3">0.0006920415224913495</data>
+  <data key="d4">1.0805402584200452</data>
+  <data key="d5">0.03877321026081357</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Proxy: Thyroid">
+  <data key="d2">1077</data>
+  <data key="d3">0.0009285051067780873</data>
+  <data key="d4">0.7217099039840936</data>
+  <data key="d5">0.02798856548856549</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Proxy: Respiratory">
+  <data key="d2">1276</data>
+  <data key="d3">0.0007836990595611285</data>
+  <data key="d4">1.376978654575229</data>
+  <data key="d5">0.03624897019971023</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="Proxy: Antithrombotic">
+  <data key="d2">1992</data>
+  <data key="d3">0.000502008032128514</data>
+  <data key="d4">1.2141355228875668</data>
+  <data key="d5">0.051911500273629896</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="CV category: arrhythmias">
+  <data key="d2">454</data>
+  <data key="d3">0.0022026431718061676</data>
+  <data key="d4">1.1408294436886437</data>
+  <data key="d5">0.013697803524016413</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="CV category: cardiac failure">
+  <data key="d2">542</data>
+  <data key="d3">0.0018450184501845018</data>
+  <data key="d4">0.9644986850540753</data>
+  <data key="d5">0.01596512415682347</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="CV category: ischemic events">
+  <data key="d2">933</data>
+  <data key="d3">0.0010718113612004287</data>
+  <data key="d4">0.9524724270590544</data>
+  <data key="d5">0.026038178164768923</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="CV category: DVT / PE">
+  <data key="d2">657</data>
+  <data key="d3">0.0015220700152207</data>
+  <data key="d4">1.3114290008808571</data>
+  <data key="d5">0.019610769506298132</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="CV category: myocarditis">
+  <data key="d2">1186</data>
+  <data key="d3">0.0008431703204047217</data>
+  <data key="d4">0.9737869526289977</data>
+  <data key="d5">0.03216096754074355</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="CV category: vasculitis">
+  <data key="d2">123</data>
+  <data key="d3">0.008130081300813009</data>
+  <data key="d4">0.8564896874337088</data>
+  <data key="d5">0.003832969772514802</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="CV category: haemorrhage (central)">
+  <data key="d2">113</data>
+  <data key="d3">0.008849557522123894</data>
+  <data key="d4">0.5888245825632482</data>
+  <data key="d5">0.003491641689583784</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="CV category: haemorrhage (peripheral)">
+  <data key="d2">11</data>
+  <data key="d3">0.09090909090909091</data>
+  <data key="d4">0.8556938782003208</data>
+  <data key="d5">0.00034931724356938713</data>
+</edge>
+<edge source="Regimen: ICI + CHEMO" target="CV category: Other cardiovascular events">
+  <data key="d2">1637</data>
+  <data key="d3">0.0006108735491753207</data>
+  <data key="d4">0.761619659968424</data>
+  <data key="d5">0.03944768422574582</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="Proxy: Antihypertensive">
+  <data key="d2">6547</data>
+  <data key="d3">0.0001527417137620284</data>
+  <data key="d4">1.023093328762765</data>
+  <data key="d5">0.1011525863667264</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="Proxy: Lipid lowering">
+  <data key="d2">3573</data>
+  <data key="d3">0.000279876854184159</data>
+  <data key="d4">1.1201959663950056</data>
+  <data key="d5">0.0632915876924167</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="Proxy: Antidiabetic">
+  <data key="d2">2250</data>
+  <data key="d3">0.00044444444444444447</data>
+  <data key="d4">1.0825310541489235</data>
+  <data key="d5">0.04175714047102055</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="Proxy: Thyroid">
+  <data key="d2">1655</data>
+  <data key="d3">0.0006042296072507553</data>
+  <data key="d4">0.7135586912022929</data>
+  <data key="d5">0.029915765879758506</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="Proxy: Respiratory">
+  <data key="d2">2811</data>
+  <data key="d3">0.0003557452863749555</data>
+  <data key="d4">1.9517407041154116</data>
+  <data key="d5">0.05502486003993266</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="Proxy: Antithrombotic">
+  <data key="d2">3122</data>
+  <data key="d3">0.00032030749519538755</data>
+  <data key="d4">1.224321484842798</data>
+  <data key="d5">0.05711358688692534</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="CV category: arrhythmias">
+  <data key="d2">743</data>
+  <data key="d3">0.0013458950201884253</data>
+  <data key="d4">1.2012638905358475</data>
+  <data key="d5">0.01477871705619095</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="CV category: cardiac failure">
+  <data key="d2">874</data>
+  <data key="d3">0.0011441647597254005</data>
+  <data key="d4">1.0006876184658082</data>
+  <data key="d5">0.017124831004957188</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="CV category: ischemic events">
+  <data key="d2">1752</data>
+  <data key="d3">0.0005707762557077625</data>
+  <data key="d4">1.1507728592942075</data>
+  <data key="d5">0.03341407129098087</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="CV category: DVT / PE">
+  <data key="d2">845</data>
+  <data key="d3">0.001183431952662722</data>
+  <data key="d4">1.0852276816852442</data>
+  <data key="d5">0.016655497299641265</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="CV category: myocarditis">
+  <data key="d2">1937</data>
+  <data key="d3">0.0005162622612287042</data>
+  <data key="d4">1.0232779675001498</data>
+  <data key="d5">0.03617450416464348</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="CV category: vasculitis">
+  <data key="d2">253</data>
+  <data key="d3">0.003952569169960474</data>
+  <data key="d4">1.1335019934566937</data>
+  <data key="d5">0.005123531794248684</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="CV category: haemorrhage (central)">
+  <data key="d2">213</data>
+  <data key="d3">0.004694835680751174</data>
+  <data key="d4">0.7141210471173011</data>
+  <data key="d5">0.004287180725801582</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="CV category: haemorrhage (peripheral)">
+  <data key="d2">17</data>
+  <data key="d3">0.058823529411764705</data>
+  <data key="d4">0.8508625353480116</data>
+  <data key="d5">0.0003476198265990512</data>
+</edge>
+<edge source="Indication: Lung and pleural neoplasms" target="CV category: Other cardiovascular events">
+  <data key="d2">2725</data>
+  <data key="d3">0.0003669724770642202</data>
+  <data key="d4">0.8157192544410821</data>
+  <data key="d5">0.04712087151997233</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="Proxy: Antihypertensive">
+  <data key="d2">3585</data>
+  <data key="d3">0.0002789400278940028</data>
+  <data key="d4">1.0565796241112198</data>
+  <data key="d5">0.08013501128819546</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="Proxy: Lipid lowering">
+  <data key="d2">1997</data>
+  <data key="d3">0.000500751126690035</data>
+  <data key="d4">1.1808077978309917</data>
+  <data key="d5">0.05692702394526796</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="Proxy: Antidiabetic">
+  <data key="d2">1136</data>
+  <data key="d3">0.0008802816901408451</data>
+  <data key="d4">1.0308045721359347</data>
+  <data key="d5">0.03544682975536695</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="Proxy: Thyroid">
+  <data key="d2">1466</data>
+  <data key="d3">0.0006821282401091405</data>
+  <data key="d4">1.1920811803698725</data>
+  <data key="d5">0.04502180455745962</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="Proxy: Respiratory">
+  <data key="d2">449</data>
+  <data key="d3">0.0022271714922048997</data>
+  <data key="d4">0.5879599905408884</data>
+  <data key="d5">0.014721794157185481</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="Proxy: Antithrombotic">
+  <data key="d2">1246</data>
+  <data key="d3">0.0008025682182985554</data>
+  <data key="d4">0.9215539683707685</data>
+  <data key="d5">0.03709437332539446</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="CV category: arrhythmias">
+  <data key="d2">365</data>
+  <data key="d3">0.0027397260273972603</data>
+  <data key="d4">1.11296788430867</data>
+  <data key="d5">0.013174992780825873</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="CV category: cardiac failure">
+  <data key="d2">367</data>
+  <data key="d3">0.0027247956403269754</data>
+  <data key="d4">0.792489135772189</data>
+  <data key="d5">0.012834411610421403</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="CV category: ischemic events">
+  <data key="d2">661</data>
+  <data key="d3">0.0015128593040847202</data>
+  <data key="d4">0.818836376052947</data>
+  <data key="d5">0.021618969746524937</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="CV category: DVT / PE">
+  <data key="d2">346</data>
+  <data key="d3">0.002890173410404624</data>
+  <data key="d4">0.8380702268034421</data>
+  <data key="d5">0.012233064630179607</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="CV category: myocarditis">
+  <data key="d2">1059</data>
+  <data key="d3">0.0009442870632672333</data>
+  <data key="d4">1.0551157890383713</data>
+  <data key="d5">0.03364575059571088</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="CV category: vasculitis">
+  <data key="d2">193</data>
+  <data key="d3">0.0051813471502590676</data>
+  <data key="d4">1.6307944897953945</data>
+  <data key="d5">0.007285493186365181</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="CV category: haemorrhage (central)">
+  <data key="d2">195</data>
+  <data key="d3">0.005128205128205128</data>
+  <data key="d4">1.2330111398909176</data>
+  <data key="d5">0.007289174641148325</data>
+</edge>
+<edge source="Indication: Melanoma and skin neoplasms" target="CV category: Other cardiovascular events">
+  <data key="d2">1441</data>
+  <data key="d3">0.0006939625260235947</data>
+  <data key="d4">0.8135389434902986</data>
+  <data key="d5">0.03984515415456934</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="Proxy: Antihypertensive">
+  <data key="d2">3855</data>
+  <data key="d3">0.00025940337224383917</data>
+  <data key="d4">1.5867938081581847</data>
+  <data key="d5">0.10387755651963029</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="Proxy: Lipid lowering">
+  <data key="d2">1790</data>
+  <data key="d3">0.0005586592178770949</data>
+  <data key="d4">1.478213697316136</data>
+  <data key="d5">0.06408649887222083</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="Proxy: Antidiabetic">
+  <data key="d2">1170</data>
+  <data key="d3">0.0008547008547008547</data>
+  <data key="d4">1.482746508877338</data>
+  <data key="d5">0.047449103739151594</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="Proxy: Thyroid">
+  <data key="d2">1604</data>
+  <data key="d3">0.0006234413965087282</data>
+  <data key="d4">1.8216262208403773</data>
+  <data key="d5">0.0639859581937131</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="Proxy: Respiratory">
+  <data key="d2">419</data>
+  <data key="d3">0.002386634844868735</data>
+  <data key="d4">0.7662994252082822</data>
+  <data key="d5">0.018081387822034264</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="Proxy: Antithrombotic">
+  <data key="d2">1187</data>
+  <data key="d3">0.0008424599831508003</data>
+  <data key="d4">1.2261299302352435</data>
+  <data key="d5">0.04514509565283536</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="CV category: arrhythmias">
+  <data key="d2">258</data>
+  <data key="d3">0.003875968992248062</data>
+  <data key="d4">1.098733883162887</data>
+  <data key="d5">0.012613053043265706</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="CV category: cardiac failure">
+  <data key="d2">423</data>
+  <data key="d3">0.002364066193853428</data>
+  <data key="d4">1.275706193185783</data>
+  <data key="d5">0.019968842940093472</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="CV category: ischemic events">
+  <data key="d2">723</data>
+  <data key="d3">0.0013831258644536654</data>
+  <data key="d4">1.2508839177373938</data>
+  <data key="d5">0.03122166083689597</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="CV category: DVT / PE">
+  <data key="d2">350</data>
+  <data key="d3">0.002857142857142857</data>
+  <data key="d4">1.1840100844598815</data>
+  <data key="d5">0.016727203211623017</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="CV category: myocarditis">
+  <data key="d2">881</data>
+  <data key="d3">0.0011350737797956867</data>
+  <data key="d4">1.2259227764381253</data>
+  <data key="d5">0.03625962052928345</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="CV category: vasculitis">
+  <data key="d2">75</data>
+  <data key="d3">0.013333333333333334</data>
+  <data key="d4">0.8850875530891186</data>
+  <data key="d5">0.0038954968056926194</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="CV category: haemorrhage (central)">
+  <data key="d2">189</data>
+  <data key="d3">0.005291005291005291</data>
+  <data key="d4">1.6690803211670244</data>
+  <data key="d5">0.009741263787238429</data>
+</edge>
+<edge source="Indication: Renal neoplasms" target="CV category: Other cardiovascular events">
+  <data key="d2">2337</data>
+  <data key="d3">0.0004278990158322636</data>
+  <data key="d4">1.8427063069573584</data>
+  <data key="d5">0.08372442947730448</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="Proxy: Antihypertensive">
+  <data key="d2">1214</data>
+  <data key="d3">0.0008237232289950577</data>
+  <data key="d4">0.8904258783986243</data>
+  <data key="d5">0.03840070854684633</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="Proxy: Lipid lowering">
+  <data key="d2">490</data>
+  <data key="d3">0.0020408163265306124</data>
+  <data key="d4">0.7210464502439183</data>
+  <data key="d5">0.023230455601384346</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="Proxy: Antidiabetic">
+  <data key="d2">396</data>
+  <data key="d3">0.0025252525252525255</data>
+  <data key="d4">0.8942505300361563</data>
+  <data key="d5">0.022898114953162945</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="Proxy: Thyroid">
+  <data key="d2">373</data>
+  <data key="d3">0.002680965147453083</data>
+  <data key="d4">0.7548257526585033</data>
+  <data key="d5">0.020538516601508728</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="Proxy: Respiratory">
+  <data key="d2">178</data>
+  <data key="d3">0.0056179775280898875</data>
+  <data key="d4">0.5800794108498508</data>
+  <data key="d5">0.011652264990835296</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="Proxy: Antithrombotic">
+  <data key="d2">548</data>
+  <data key="d3">0.0018248175182481751</data>
+  <data key="d4">1.00867046701862</data>
+  <data key="d5">0.029158241992125147</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="CV category: arrhythmias">
+  <data key="d2">88</data>
+  <data key="d3">0.011363636363636364</data>
+  <data key="d4">0.6677877618544111</data>
+  <data key="d5">0.0070473292223912866</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="CV category: cardiac failure">
+  <data key="d2">242</data>
+  <data key="d3">0.004132231404958678</data>
+  <data key="d4">1.3004948430819931</data>
+  <data key="d5">0.018297293210343263</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="CV category: ischemic events">
+  <data key="d2">292</data>
+  <data key="d3">0.003424657534246575</data>
+  <data key="d4">0.9002114551207617</data>
+  <data key="d5">0.01889967637540453</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="CV category: DVT / PE">
+  <data key="d2">154</data>
+  <data key="d3">0.006493506493506494</data>
+  <data key="d4">0.9283057697552751</data>
+  <data key="d5">0.011862578955476814</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="CV category: myocarditis">
+  <data key="d2">358</data>
+  <data key="d3">0.002793296089385475</data>
+  <data key="d4">0.8876733958938517</data>
+  <data key="d5">0.021460256563961156</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="CV category: vasculitis">
+  <data key="d2">31</data>
+  <data key="d3">0.03225806451612903</data>
+  <data key="d4">0.6518829702117789</data>
+  <data key="d5">0.002778026704901873</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="CV category: haemorrhage (central)">
+  <data key="d2">56</data>
+  <data key="d3">0.017857142857142856</data>
+  <data key="d4">0.8812242331074</data>
+  <data key="d5">0.004913573747477406</data>
+</edge>
+<edge source="Indication: Gastric and colorectal neoplasms" target="CV category: Other cardiovascular events">
+  <data key="d2">486</data>
+  <data key="d3">0.00205761316872428</data>
+  <data key="d4">0.6828363796080936</data>
+  <data key="d5">0.022472949227781373</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="Proxy: Antihypertensive">
+  <data key="d2">1363</data>
+  <data key="d3">0.0007336757153338225</data>
+  <data key="d4">1.009116806306906</data>
+  <data key="d5">0.04345192552920173</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="Proxy: Lipid lowering">
+  <data key="d2">487</data>
+  <data key="d3">0.002053388090349076</data>
+  <data key="d4">0.7233735436428201</data>
+  <data key="d5">0.02319158055145483</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="Proxy: Antidiabetic">
+  <data key="d2">305</data>
+  <data key="d3">0.003278688524590164</data>
+  <data key="d4">0.6952329650319449</data>
+  <data key="d5">0.017642295233688106</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="Proxy: Thyroid">
+  <data key="d2">792</data>
+  <data key="d3">0.0012626262626262627</data>
+  <data key="d4">1.6178175980274596</data>
+  <data key="d5">0.04488523661093794</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="Proxy: Respiratory">
+  <data key="d2">158</data>
+  <data key="d3">0.006329113924050633</data>
+  <data key="d4">0.5197458524624564</data>
+  <data key="d5">0.01039542075136522</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="Proxy: Antithrombotic">
+  <data key="d2">418</data>
+  <data key="d3">0.0023923444976076554</data>
+  <data key="d4">0.7766252836537435</data>
+  <data key="d5">0.022202156477399478</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="CV category: arrhythmias">
+  <data key="d2">81</data>
+  <data key="d3">0.012345679012345678</data>
+  <data key="d4">0.6204507289829899</data>
+  <data key="d5">0.006533838831975478</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="CV category: cardiac failure">
+  <data key="d2">227</data>
+  <data key="d3">0.004405286343612335</data>
+  <data key="d4">1.2313616462652044</data>
+  <data key="d5">0.01727023737066342</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="CV category: ischemic events">
+  <data key="d2">339</data>
+  <data key="d3">0.0029498525073746312</data>
+  <data key="d4">1.0549402884139045</data>
+  <data key="d5">0.022148177185417485</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="CV category: DVT / PE">
+  <data key="d2">178</data>
+  <data key="d3">0.0056179775280898875</data>
+  <data key="d4">1.0830707518178775</data>
+  <data key="d5">0.013840292356737423</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="CV category: myocarditis">
+  <data key="d2">420</data>
+  <data key="d3">0.002380952380952381</data>
+  <data key="d4">1.0512014819218798</data>
+  <data key="d5">0.025419112751921564</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="CV category: vasculitis">
+  <data key="d2">29</data>
+  <data key="d3">0.034482758620689655</data>
+  <data key="d4">0.6155628992055513</data>
+  <data key="d5">0.002621113521330441</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="CV category: haemorrhage (central)">
+  <data key="d2">69</data>
+  <data key="d3">0.014492753623188406</data>
+  <data key="d4">1.0960086756420768</data>
+  <data key="d5">0.006113227606981483</data>
+</edge>
+<edge source="Indication: Uterine and cervical neoplasms" target="CV category: Other cardiovascular events">
+  <data key="d2">1815</data>
+  <data key="d3">0.0005509641873278236</data>
+  <data key="d4">2.5740886986159026</data>
+  <data key="d5">0.08985148514851485</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="Proxy: Antihypertensive">
+  <data key="d2">457</data>
+  <data key="d3">0.002188183807439825</data>
+  <data key="d4">0.47640195622336867</data>
+  <data key="d5">0.015604725807553097</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="Proxy: Lipid lowering">
+  <data key="d2">190</data>
+  <data key="d3">0.005263157894736842</data>
+  <data key="d4">0.39737360240069824</data>
+  <data key="d5">0.010377976840725367</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="Proxy: Antidiabetic">
+  <data key="d2">151</data>
+  <data key="d3">0.006622516556291391</data>
+  <data key="d4">0.4846399565120905</data>
+  <data key="d5">0.01044693510446935</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="Proxy: Thyroid">
+  <data key="d2">286</data>
+  <data key="d3">0.0034965034965034965</data>
+  <data key="d4">0.8225876018192103</data>
+  <data key="d5">0.018861702829255426</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="Proxy: Respiratory">
+  <data key="d2">105</data>
+  <data key="d3">0.009523809523809525</data>
+  <data key="d4">0.4863344084078262</data>
+  <data key="d5">0.008561643835616438</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="Proxy: Antithrombotic">
+  <data key="d2">191</data>
+  <data key="d3">0.005235602094240838</data>
+  <data key="d4">0.49966664976147324</data>
+  <data key="d5">0.011888460102078925</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="CV category: arrhythmias">
+  <data key="d2">70</data>
+  <data key="d3">0.014285714285714285</data>
+  <data key="d4">0.7549741346949365</data>
+  <data key="d5">0.0074309978768577496</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="CV category: cardiac failure">
+  <data key="d2">84</data>
+  <data key="d3">0.011904761904761904</data>
+  <data key="d4">0.6415799803466382</data>
+  <data key="d5">0.00815613166326828</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="CV category: ischemic events">
+  <data key="d2">138</data>
+  <data key="d3">0.007246376811594203</data>
+  <data key="d4">0.6046708315495795</data>
+  <data key="d5">0.011023244668104481</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="CV category: DVT / PE">
+  <data key="d2">111</data>
+  <data key="d3">0.009009009009009009</data>
+  <data key="d4">0.9509803803786968</data>
+  <data key="d5">0.011167002012072434</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="CV category: myocarditis">
+  <data key="d2">400</data>
+  <data key="d3">0.0025</data>
+  <data key="d4">1.4096406599034357</data>
+  <data key="d5">0.02950940612320177</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="CV category: vasculitis">
+  <data key="d2">31</data>
+  <data key="d3">0.03225806451612903</data>
+  <data key="d4">0.926505251121698</data>
+  <data key="d5">0.0038394847659152837</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="CV category: haemorrhage (central)">
+  <data key="d2">20</data>
+  <data key="d3">0.05</data>
+  <data key="d4">0.4473079835636165</data>
+  <data key="d5">0.0023957834211787254</data>
+</edge>
+<edge source="Indication: Breast and nipple neoplasms" target="CV category: Other cardiovascular events">
+  <data key="d2">302</data>
+  <data key="d3">0.0033112582781456954</data>
+  <data key="d4">0.6030670135545186</data>
+  <data key="d5">0.016128170894526034</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="Proxy: Antihypertensive">
+  <data key="d2">959</data>
+  <data key="d3">0.0010427528675703858</data>
+  <data key="d4">1.2291652912317446</data>
+  <data key="d5">0.034978298136192874</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="Proxy: Lipid lowering">
+  <data key="d2">315</data>
+  <data key="d3">0.0031746031746031746</data>
+  <data key="d4">0.8100098710453842</data>
+  <data key="d5">0.018732159847764034</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="Proxy: Antidiabetic">
+  <data key="d2">390</data>
+  <data key="d3">0.002564102564102564</data>
+  <data key="d4">1.5390092205976669</data>
+  <data key="d5">0.03035491905354919</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="Proxy: Thyroid">
+  <data key="d2">248</data>
+  <data key="d3">0.004032258064516129</data>
+  <data key="d4">0.8770051672722783</data>
+  <data key="d5">0.01792684689894463</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="Proxy: Respiratory">
+  <data key="d2">82</data>
+  <data key="d3">0.012195121951219513</data>
+  <data key="d4">0.4669752847343726</data>
+  <data key="d5">0.007509157509157509</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="Proxy: Antithrombotic">
+  <data key="d2">209</data>
+  <data key="d3">0.004784688995215311</data>
+  <data key="d4">0.6722450721754323</data>
+  <data key="d5">0.01423608745998229</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="CV category: arrhythmias">
+  <data key="d2">34</data>
+  <data key="d3">0.029411764705882353</data>
+  <data key="d4">0.45086580160370016</data>
+  <data key="d5">0.004203238966497713</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="CV category: cardiac failure">
+  <data key="d2">184</data>
+  <data key="d3">0.005434782608695652</data>
+  <data key="d4">1.7279202166651304</data>
+  <data key="d5">0.020833333333333332</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="CV category: ischemic events">
+  <data key="d2">225</data>
+  <data key="d3">0.0044444444444444444</data>
+  <data key="d4">1.212151201046142</data>
+  <data key="d5">0.02033438770899232</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="CV category: DVT / PE">
+  <data key="d2">109</data>
+  <data key="d3">0.009174311926605505</data>
+  <data key="d4">1.1481785291551534</data>
+  <data key="d5">0.012711370262390671</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="CV category: myocarditis">
+  <data key="d2">175</data>
+  <data key="d3">0.005714285714285714</data>
+  <data key="d4">0.7582646686881928</data>
+  <data key="d5">0.014098122935631998</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="CV category: vasculitis">
+  <data key="d2">13</data>
+  <data key="d3">0.07692307692307693</data>
+  <data key="d4">0.4777095116961726</data>
+  <data key="d5">0.001933085501858736</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="CV category: haemorrhage (central)">
+  <data key="d2">58</data>
+  <data key="d3">0.017241379310344827</data>
+  <data key="d4">1.5949203248061543</data>
+  <data key="d5">0.008353737577416103</data>
+</edge>
+<edge source="Indication: Hepatic neoplasms" target="CV category: Other cardiovascular events">
+  <data key="d2">259</data>
+  <data key="d3">0.003861003861003861</data>
+  <data key="d4">0.6359057329507296</data>
+  <data key="d5">0.014884202057353026</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="Proxy: Antihypertensive">
+  <data key="d2">985</data>
+  <data key="d3">0.0010152284263959391</data>
+  <data key="d4">1.271026002452413</data>
+  <data key="d5">0.03601330847135388</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="Proxy: Lipid lowering">
+  <data key="d2">553</data>
+  <data key="d3">0.0018083182640144665</data>
+  <data key="d4">1.4316320507991827</data>
+  <data key="d5">0.03343814245978958</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="Proxy: Antidiabetic">
+  <data key="d2">323</data>
+  <data key="d3">0.0030959752321981426</data>
+  <data key="d4">1.2832334176224165</data>
+  <data key="d5">0.0250873786407767</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="Proxy: Thyroid">
+  <data key="d2">214</data>
+  <data key="d3">0.004672897196261682</data>
+  <data key="d4">0.7618873599496238</data>
+  <data key="d5">0.01547584610934336</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="Proxy: Respiratory">
+  <data key="d2">110</data>
+  <data key="d3">0.00909090909090909</data>
+  <data key="d4">0.6306657587249368</data>
+  <data key="d5">0.010136380390711389</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="Proxy: Antithrombotic">
+  <data key="d2">397</data>
+  <data key="d3">0.0025188916876574307</data>
+  <data key="d4">1.285577822368922</data>
+  <data key="d5">0.027468345672178787</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="CV category: arrhythmias">
+  <data key="d2">73</data>
+  <data key="d3">0.0136986301369863</data>
+  <data key="d4">0.9745805997080181</data>
+  <data key="d5">0.009113607990012484</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="CV category: cardiac failure">
+  <data key="d2">98</data>
+  <data key="d3">0.01020408163265306</data>
+  <data key="d4">0.9265278164454873</data>
+  <data key="d5">0.01103852218968236</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="CV category: ischemic events">
+  <data key="d2">219</data>
+  <data key="d3">0.0045662100456621</data>
+  <data key="d4">1.1878043642110658</data>
+  <data key="d5">0.019853141147674735</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="CV category: DVT / PE">
+  <data key="d2">119</data>
+  <data key="d3">0.008403361344537815</data>
+  <data key="d4">1.261991438298446</data>
+  <data key="d5">0.013958944281524928</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="CV category: myocarditis">
+  <data key="d2">220</data>
+  <data key="d3">0.004545454545454545</data>
+  <data key="d4">0.9596922251284774</data>
+  <data key="d5">0.017845554834523037</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="CV category: vasculitis">
+  <data key="d2">32</data>
+  <data key="d3">0.03125</data>
+  <data key="d4">1.1838509810838524</data>
+  <data key="d5">0.004800480048004801</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="CV category: haemorrhage (central)">
+  <data key="d2">27</data>
+  <data key="d3">0.037037037037037035</data>
+  <data key="d4">0.7474829430204684</data>
+  <data key="d5">0.003893856359965388</data>
+</edge>
+<edge source="Indication: Bladder and urinary tract neoplasms" target="CV category: Other cardiovascular events">
+  <data key="d2">246</data>
+  <data key="d3">0.0040650406504065045</data>
+  <data key="d4">0.6080714417428413</data>
+  <data key="d5">0.014159088292851387</data>
+</edge>
+<edge source="Indication: Lymphomas" target="Proxy: Antihypertensive">
+  <data key="d2">47</data>
+  <data key="d3">0.02127659574468085</data>
+  <data key="d4">0.36095897418408757</data>
+  <data key="d5">0.0020113835751273163</data>
+</edge>
+<edge source="Indication: Lymphomas" target="Proxy: Lipid lowering">
+  <data key="d2">23</data>
+  <data key="d3">0.043478260869565216</data>
+  <data key="d4">0.35438546266412796</data>
+  <data key="d5">0.0018936275316976782</data>
+</edge>
+<edge source="Indication: Lymphomas" target="Proxy: Antidiabetic">
+  <data key="d2">16</data>
+  <data key="d3">0.0625</data>
+  <data key="d4">0.3783248792397339</data>
+  <data key="d5">0.001937046004842615</data>
+</edge>
+<edge source="Indication: Lymphomas" target="Proxy: Thyroid">
+  <data key="d2">37</data>
+  <data key="d3">0.02702702702702703</data>
+  <data key="d4">0.7840080106531386</data>
+  <data key="d5">0.004073543983265441</data>
+</edge>
+<edge source="Indication: Lymphomas" target="Proxy: Respiratory">
+  <data key="d2">18</data>
+  <data key="d3">0.05555555555555555</data>
+  <data key="d4">0.614215614734782</data>
+  <data key="d5">0.0029890401859847225</data>
+</edge>
+<edge source="Indication: Lymphomas" target="Proxy: Antithrombotic">
+  <data key="d2">27</data>
+  <data key="d3">0.037037037037037035</data>
+  <data key="d4">0.5203713888434705</data>
+  <data key="d5">0.002726997273002727</data>
+</edge>
+<edge source="Indication: Lymphomas" target="CV category: arrhythmias">
+  <data key="d2">16</data>
+  <data key="d3">0.0625</data>
+  <data key="d4">1.2713252287142327</data>
+  <data key="d5">0.005087440381558029</data>
+</edge>
+<edge source="Indication: Lymphomas" target="CV category: cardiac failure">
+  <data key="d2">22</data>
+  <data key="d3">0.045454545454545456</data>
+  <data key="d4">1.2379321681724333</data>
+  <data key="d5">0.005456349206349206</data>
+</edge>
+<edge source="Indication: Lymphomas" target="CV category: ischemic events">
+  <data key="d2">23</data>
+  <data key="d3">0.043478260869565216</data>
+  <data key="d4">0.7424554828030802</data>
+  <data key="d5">0.003647898493259318</data>
+</edge>
+<edge source="Indication: Lymphomas" target="CV category: DVT / PE">
+  <data key="d2">11</data>
+  <data key="d3">0.09090909090909091</data>
+  <data key="d4">0.6942948010644512</data>
+  <data key="d5">0.0029641606036108865</data>
+</edge>
+<edge source="Indication: Lymphomas" target="CV category: myocarditis">
+  <data key="d2">31</data>
+  <data key="d3">0.03225806451612903</data>
+  <data key="d4">0.804845963598236</data>
+  <data key="d5">0.004081632653061225</data>
+</edge>
+<edge source="Indication: Lymphomas" target="CV category: Other cardiovascular events">
+  <data key="d2">51</data>
+  <data key="d3">0.0196078431372549</data>
+  <data key="d4">0.7502939716219394</data>
+  <data key="d5">0.004032576895706492</data>
+</edge>
+<edge source="Indication: Pancreatic neoplasms" target="Proxy: Antihypertensive">
+  <data key="d2">219</data>
+  <data key="d3">0.0045662100456621</data>
+  <data key="d4">1.7918796664668375</data>
+  <data key="d5">0.009466585977349356</data>
+</edge>
+<edge source="Indication: Pancreatic neoplasms" target="Proxy: Lipid lowering">
+  <data key="d2">98</data>
+  <data key="d3">0.01020408163265306</data>
+  <data key="d4">1.608714138079036</data>
+  <data key="d5">0.008159866777685262</data>
+</edge>
+<edge source="Indication: Pancreatic neoplasms" target="Proxy: Antidiabetic">
+  <data key="d2">162</data>
+  <data key="d3">0.006172839506172839</data>
+  <data key="d4">4.080981957008031</data>
+  <data key="d5">0.02011672668570719</data>
+</edge>
+<edge source="Indication: Pancreatic neoplasms" target="Proxy: Thyroid">
+  <data key="d2">53</data>
+  <data key="d3">0.018867924528301886</data>
+  <data key="d4">1.1964633126858621</data>
+  <data key="d5">0.00588496557850322</data>
+</edge>
+<edge source="Indication: Pancreatic neoplasms" target="Proxy: Respiratory">
+  <data key="d2">29</data>
+  <data key="d3">0.034482758620689655</data>
+  <data key="d4">1.0542681499550333</data>
+  <data key="d5">0.004873949579831933</data>
+</edge>
+<edge source="Indication: Pancreatic neoplasms" target="Proxy: Antithrombotic">
+  <data key="d2">149</data>
+  <data key="d3">0.006711409395973154</data>
+  <data key="d4">3.0594309442281387</data>
+  <data key="d5">0.015332372916237909</data>
+</edge>
+<edge source="Indication: Pancreatic neoplasms" target="CV category: arrhythmias">
+  <data key="d2">14</data>
+  <data key="d3">0.07142857142857142</data>
+  <data key="d4">1.1851394616015047</data>
+  <data key="d5">0.004536616979909268</data>
+</edge>
+<edge source="Indication: Pancreatic neoplasms" target="CV category: cardiac failure">
+  <data key="d2">40</data>
+  <data key="d3">0.025</data>
+  <data key="d4">2.3979432430349776</data>
+  <data key="d5">0.010118897040222615</data>
+</edge>
+<edge source="Indication: Pancreatic neoplasms" target="CV category: ischemic events">
+  <data key="d2">33</data>
+  <data key="d3">0.030303030303030304</data>
+  <data key="d4">1.1349095832474316</data>
+  <data key="d5">0.0052935514918190565</data>
+</edge>
+<edge source="Indication: Pancreatic neoplasms" target="CV category: DVT / PE">
+  <data key="d2">28</data>
+  <data key="d3">0.03571428571428571</data>
+  <data key="d4">1.8828425317378745</data>
+  <data key="d5">0.007707129094412331</data>
+</edge>
+<edge source="Indication: Pancreatic neoplasms" target="CV category: myocarditis">
+  <data key="d2">32</data>
+  <data key="d3">0.03125</data>
+  <data key="d4">0.8851274214339</data>
+  <data key="d5">0.004247975574140449</data>
+</edge>
+<edge source="Indication: Pancreatic neoplasms" target="CV category: Other cardiovascular events">
+  <data key="d2">53</data>
+  <data key="d3">0.018867924528301886</data>
+  <data key="d4">0.8306955638145349</data>
+  <data key="d5">0.0042116973935155755</data>
+</edge>
+<edge source="Indication: Head and neck neoplasms" target="Proxy: Antihypertensive">
+  <data key="d2">34</data>
+  <data key="d3">0.029411764705882353</data>
+  <data key="d4">0.5286202492319376</data>
+  <data key="d5">0.001486208856056301</data>
+</edge>
+<edge source="Indication: Head and neck neoplasms" target="Proxy: Lipid lowering">
+  <data key="d2">20</data>
+  <data key="d3">0.05</data>
+  <data key="d4">0.6238539801437053</data>
+  <data key="d5">0.001717327837884252</data>
+</edge>
+<edge source="Indication: Head and neck neoplasms" target="Proxy: Thyroid">
+  <data key="d2">29</data>
+  <data key="d3">0.034482758620689655</data>
+  <data key="d4">1.244003683331721</data>
+  <data key="d5">0.0033768048439683277</data>
+</edge>
+<edge source="Indication: Head and neck neoplasms" target="Proxy: Antithrombotic">
+  <data key="d2">17</data>
+  <data key="d3">0.058823529411764705</data>
+  <data key="d4">0.6632900149865705</data>
+  <data key="d5">0.0018069727891156463</data>
+</edge>
+<edge source="Indication: Head and neck neoplasms" target="CV category: ischemic events">
+  <data key="d2">16</data>
+  <data key="d3">0.0625</data>
+  <data key="d4">1.0456045336491797</data>
+  <data key="d5">0.002754346703391289</data>
+</edge>
+<edge source="Indication: Head and neck neoplasms" target="CV category: myocarditis">
+  <data key="d2">24</data>
+  <data key="d3">0.041666666666666664</data>
+  <data key="d4">1.2614417783062557</data>
+  <data key="d5">0.0033807578532187633</data>
+</edge>
+<edge source="Indication: Head and neck neoplasms" target="CV category: Other cardiovascular events">
+  <data key="d2">28</data>
+  <data key="d3">0.03571428571428571</data>
+  <data key="d4">0.8339196445102759</data>
+  <data key="d5">0.0023013068135119587</data>
+</edge>
+<edge source="Indication: Other indication" target="Proxy: Antihypertensive">
+  <data key="d2">3155</data>
+  <data key="d3">0.0003169572107765452</data>
+  <data key="d4">0.6780481729833725</data>
+  <data key="d5">0.0575877048881101</data>
+</edge>
+<edge source="Indication: Other indication" target="Proxy: Lipid lowering">
+  <data key="d2">1639</data>
+  <data key="d3">0.0006101281269066504</data>
+  <data key="d4">0.7066888131903193</data>
+  <data key="d5">0.0363761457709124</data>
+</edge>
+<edge source="Indication: Other indication" target="Proxy: Antidiabetic">
+  <data key="d2">975</data>
+  <data key="d3">0.0010256410256410256</data>
+  <data key="d4">0.645135195931963</data>
+  <data key="d5">0.023309744668643013</data>
+</edge>
+<edge source="Indication: Other indication" target="Proxy: Thyroid">
+  <data key="d2">1369</data>
+  <data key="d3">0.0007304601899196494</data>
+  <data key="d4">0.8117521076490283</data>
+  <data key="d5">0.03238090732768816</data>
+</edge>
+<edge source="Indication: Other indication" target="Proxy: Respiratory">
+  <data key="d2">678</data>
+  <data key="d3">0.0014749262536873156</data>
+  <data key="d4">0.6474097602192148</data>
+  <data key="d5">0.0169971671388102</data>
+</edge>
+<edge source="Indication: Other indication" target="Proxy: Antithrombotic">
+  <data key="d2">1423</data>
+  <data key="d3">0.0007027406886858749</data>
+  <data key="d4">0.7674599953979367</data>
+  <data key="d5">0.03306841420338353</data>
+</edge>
+<edge source="Indication: Other indication" target="CV category: arrhythmias">
+  <data key="d2">424</data>
+  <data key="d3">0.0023584905660377358</data>
+  <data key="d4">0.9427656273630136</data>
+  <data key="d5">0.011378273937312151</data>
+</edge>
+<edge source="Indication: Other indication" target="CV category: cardiac failure">
+  <data key="d2">496</data>
+  <data key="d3">0.0020161290322580645</data>
+  <data key="d4">0.7810108095864492</data>
+  <data key="d5">0.013023500065642641</data>
+</edge>
+<edge source="Indication: Other indication" target="CV category: ischemic events">
+  <data key="d2">913</data>
+  <data key="d3">0.001095290251916758</data>
+  <data key="d4">0.824735257238421</data>
+  <data key="d5">0.02285814430924841</data>
+</edge>
+<edge source="Indication: Other indication" target="CV category: DVT / PE">
+  <data key="d2">469</data>
+  <data key="d3">0.0021321961620469083</data>
+  <data key="d4">0.828371734336493</data>
+  <data key="d5">0.012413975648491265</data>
+</edge>
+<edge source="Indication: Other indication" target="CV category: myocarditis">
+  <data key="d2">1095</data>
+  <data key="d3">0.0009132420091324201</data>
+  <data key="d4">0.7955480149037035</data>
+  <data key="d5">0.026669589361391202</data>
+</edge>
+<edge source="Indication: Other indication" target="CV category: vasculitis">
+  <data key="d2">117</data>
+  <data key="d3">0.008547008547008548</data>
+  <data key="d4">0.7209014573058652</data>
+  <data key="d5">0.003233294644337589</data>
+</edge>
+<edge source="Indication: Other indication" target="CV category: haemorrhage (central)">
+  <data key="d2">207</data>
+  <data key="d3">0.004830917874396135</data>
+  <data key="d4">0.9544448738390351</data>
+  <data key="d5">0.005693225886300503</data>
+</edge>
+<edge source="Indication: Other indication" target="CV category: haemorrhage (peripheral)">
+  <data key="d2">24</data>
+  <data key="d3">0.041666666666666664</data>
+  <data key="d4">1.651999823042305</data>
+  <data key="d5">0.0006747828042848708</data>
+</edge>
+<edge source="Indication: Other indication" target="CV category: Other cardiovascular events">
+  <data key="d2">1961</data>
+  <data key="d3">0.0005099439061703213</data>
+  <data key="d4">0.8073095227736145</data>
+  <data key="d5">0.043323612583951926</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="Proxy: Lipid lowering">
+  <data key="d2">8216</data>
+  <data key="d3">0.00012171372930866602</data>
+  <data key="d4">5.612537671103022</data>
+  <data key="d5">0.32373221955159776</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="Proxy: Antidiabetic">
+  <data key="d2">4932</data>
+  <data key="d3">0.00020275750202757503</data>
+  <data key="d4">5.17033595724773</data>
+  <data key="d5">0.19911182882519177</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="Proxy: Thyroid">
+  <data key="d2">4429</data>
+  <data key="d3">0.00022578460149017836</data>
+  <data key="d4">4.1607845918312005</data>
+  <data key="d5">0.1695830302102079</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="Proxy: Respiratory">
+  <data key="d2">2912</data>
+  <data key="d3">0.00034340659340659343</data>
+  <data key="d4">4.405452212526115</data>
+  <data key="d5">0.11859574814694143</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="Proxy: Antithrombotic">
+  <data key="d2">5420</data>
+  <data key="d3">0.00018450184501845018</data>
+  <data key="d4">4.631265817501603</data>
+  <data key="d5">0.20899205675946633</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="CV category: arrhythmias">
+  <data key="d2">574</data>
+  <data key="d3">0.0017421602787456446</data>
+  <data key="d4">2.0220847379412294</data>
+  <data key="d5">0.023903718818973057</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="CV category: cardiac failure">
+  <data key="d2">653</data>
+  <data key="d3">0.0015313935681470138</data>
+  <data key="d4">1.629063919353052</data>
+  <data key="d5">0.026302009908567285</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="CV category: ischemic events">
+  <data key="d2">1035</data>
+  <data key="d3">0.000966183574879227</data>
+  <data key="d4">1.4812682313015957</data>
+  <data key="d5">0.03873647965866986</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="CV category: DVT / PE">
+  <data key="d2">546</data>
+  <data key="d3">0.0018315018315018315</data>
+  <data key="d4">1.527899000944381</data>
+  <data key="d5">0.022193317616453948</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="CV category: myocarditis">
+  <data key="d2">1202</data>
+  <data key="d3">0.0008319467554076539</data>
+  <data key="d4">1.383586514281041</data>
+  <data key="d5">0.043159784560143626</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="CV category: vasculitis">
+  <data key="d2">113</data>
+  <data key="d3">0.008849557522123894</data>
+  <data key="d4">1.1031080671030387</data>
+  <data key="d5">0.004894105418164494</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="CV category: haemorrhage (central)">
+  <data key="d2">174</data>
+  <data key="d3">0.005747126436781609</data>
+  <data key="d4">1.2710988565404266</data>
+  <data key="d5">0.007470696835687605</data>
+</edge>
+<edge source="Proxy: Antihypertensive" target="CV category: Other cardiovascular events">
+  <data key="d2">2476</data>
+  <data key="d3">0.0004038772213247173</data>
+  <data key="d4">1.6149634486833417</data>
+  <data key="d5">0.07823559150657229</data>
+</edge>
+<edge source="Proxy: Lipid lowering" target="Proxy: Antidiabetic">
+  <data key="d2">3229</data>
+  <data key="d3">0.0003096934035305048</data>
+  <data key="d4">6.791282823572205</data>
+  <data key="d5">0.2120436038875755</data>
+</edge>
+<edge source="Proxy: Lipid lowering" target="Proxy: Thyroid">
+  <data key="d2">2293</data>
+  <data key="d3">0.0004361098996947231</data>
+  <data key="d4">4.321770327630645</data>
+  <data key="d5">0.13481890874882407</data>
+</edge>
+<edge source="Proxy: Lipid lowering" target="Proxy: Respiratory">
+  <data key="d2">1673</data>
+  <data key="d3">0.0005977286312014345</data>
+  <data key="d4">5.077888277954674</data>
+  <data key="d5">0.1149986252405829</data>
+</edge>
+<edge source="Proxy: Lipid lowering" target="Proxy: Antithrombotic">
+  <data key="d2">3054</data>
+  <data key="d3">0.0003274394237066143</data>
+  <data key="d4">5.235492372852071</data>
+  <data key="d5">0.17906772207563765</data>
+</edge>
+<edge source="Proxy: Lipid lowering" target="CV category: arrhythmias">
+  <data key="d2">306</data>
+  <data key="d3">0.0032679738562091504</data>
+  <data key="d4">2.1627033941087017</data>
+  <data key="d5">0.023473458115986497</data>
+</edge>
+<edge source="Proxy: Lipid lowering" target="CV category: cardiac failure">
+  <data key="d2">285</data>
+  <data key="d3">0.0035087719298245615</data>
+  <data key="d4">1.4264543580295652</data>
+  <data key="d5">0.02043010752688172</data>
+</edge>
+<edge source="Proxy: Lipid lowering" target="CV category: ischemic events">
+  <data key="d2">579</data>
+  <data key="d3">0.0017271157167530224</data>
+  <data key="d4">1.6624936648019668</data>
+  <data key="d5">0.036346516007532956</data>
+</edge>
+<edge source="Proxy: Lipid lowering" target="CV category: DVT / PE">
+  <data key="d2">277</data>
+  <data key="d3">0.0036101083032490976</data>
+  <data key="d4">1.555141280744225</data>
+  <data key="d5">0.020328783208571847</data>
+</edge>
+<edge source="Proxy: Lipid lowering" target="CV category: myocarditis">
+  <data key="d2">595</data>
+  <data key="d3">0.0016806722689075631</data>
+  <data key="d4">1.3740637894231211</data>
+  <data key="d5">0.034568905414826864</data>
+</edge>
+<edge source="Proxy: Lipid lowering" target="CV category: vasculitis">
+  <data key="d2">51</data>
+  <data key="d3">0.0196078431372549</data>
+  <data key="d4">0.9988444703822585</data>
+  <data key="d5">0.004283554510330925</data>
+</edge>
+<edge source="Proxy: Lipid lowering" target="CV category: haemorrhage (central)">
+  <data key="d2">93</data>
+  <data key="d3">0.010752688172043012</data>
+  <data key="d4">1.3630164734594266</data>
+  <data key="d5">0.007668838129793023</data>
+</edge>
+<edge source="Proxy: Lipid lowering" target="CV category: Other cardiovascular events">
+  <data key="d2">1124</data>
+  <data key="d3">0.0008896797153024911</data>
+  <data key="d4">1.4708434295011477</data>
+  <data key="d5">0.051666283612962535</data>
+</edge>
+<edge source="Proxy: Antidiabetic" target="Proxy: Thyroid">
+  <data key="d2">1309</data>
+  <data key="d3">0.0007639419404125286</data>
+  <data key="d4">3.7861178879773476</data>
+  <data key="d5">0.09284346407546634</data>
+</edge>
+<edge source="Proxy: Antidiabetic" target="Proxy: Respiratory">
+  <data key="d2">945</data>
+  <data key="d3">0.0010582010582010583</data>
+  <data key="d4">4.401653646654024</data>
+  <data key="d5">0.08301853641395063</data>
+</edge>
+<edge source="Proxy: Antidiabetic" target="Proxy: Antithrombotic">
+  <data key="d2">1726</data>
+  <data key="d3">0.0005793742757821553</data>
+  <data key="d4">4.540734897011236</data>
+  <data key="d5">0.11911663216011042</data>
+</edge>
+<edge source="Proxy: Antidiabetic" target="CV category: arrhythmias">
+  <data key="d2">171</data>
+  <data key="d3">0.005847953216374269</data>
+  <data key="d4">1.8546779252392287</data>
+  <data key="d5">0.018430696270748007</data>
+</edge>
+<edge source="Proxy: Antidiabetic" target="CV category: cardiac failure">
+  <data key="d2">199</data>
+  <data key="d3">0.005025125628140704</data>
+  <data key="d4">1.5284912390297143</data>
+  <data key="d5">0.019619441979690427</data>
+</edge>
+<edge source="Proxy: Antidiabetic" target="CV category: ischemic events">
+  <data key="d2">345</data>
+  <data key="d3">0.002898550724637681</data>
+  <data key="d4">1.5201883065907615</data>
+  <data key="d5">0.028115068046613966</data>
+</edge>
+<edge source="Proxy: Antidiabetic" target="CV category: DVT / PE">
+  <data key="d2">158</data>
+  <data key="d3">0.006329113924050633</data>
+  <data key="d4">1.361269220453599</data>
+  <data key="d5">0.01603735282176208</data>
+</edge>
+<edge source="Proxy: Antidiabetic" target="CV category: myocarditis">
+  <data key="d2">378</data>
+  <data key="d3">0.0026455026455026454</data>
+  <data key="d4">1.3396106333544153</data>
+  <data key="d5">0.027925531914893616</data>
+</edge>
+<edge source="Proxy: Antidiabetic" target="CV category: vasculitis">
+  <data key="d2">31</data>
+  <data key="d3">0.03225806451612903</data>
+  <data key="d4">0.9317217734089803</data>
+  <data key="d5">0.0038590812896800697</data>
+</edge>
+<edge source="Proxy: Antidiabetic" target="CV category: haemorrhage (central)">
+  <data key="d2">53</data>
+  <data key="d3">0.018867924528301886</data>
+  <data key="d4">1.192040148810267</data>
+  <data key="d5">0.006405607928450568</data>
+</edge>
+<edge source="Proxy: Antidiabetic" target="CV category: Other cardiovascular events">
+  <data key="d2">649</data>
+  <data key="d3">0.0015408320493066256</data>
+  <data key="d4">1.303291874288853</data>
+  <data key="d5">0.03539292141571686</data>
+</edge>
+<edge source="Proxy: Thyroid" target="Proxy: Respiratory">
+  <data key="d2">903</data>
+  <data key="d3">0.0011074197120708748</data>
+  <data key="d4">3.76916946909013</data>
+  <data key="d5">0.07360013040997636</data>
+</edge>
+<edge source="Proxy: Thyroid" target="Proxy: Antithrombotic">
+  <data key="d2">1559</data>
+  <data key="d3">0.0006414368184733803</data>
+  <data key="d4">3.6754060639179618</data>
+  <data key="d5">0.10057415650603187</data>
+</edge>
+<edge source="Proxy: Thyroid" target="CV category: arrhythmias">
+  <data key="d2">135</data>
+  <data key="d3">0.007407407407407408</data>
+  <data key="d4">1.3121395246828305</data>
+  <data key="d5">0.013290017720023627</data>
+</edge>
+<edge source="Proxy: Thyroid" target="CV category: cardiac failure">
+  <data key="d2">199</data>
+  <data key="d3">0.005025125628140704</data>
+  <data key="d4">1.3697358112988407</data>
+  <data key="d5">0.018112314553563304</data>
+</edge>
+<edge source="Proxy: Thyroid" target="CV category: ischemic events">
+  <data key="d2">363</data>
+  <data key="d3">0.0027548209366391185</data>
+  <data key="d4">1.4333715300108776</data>
+  <data key="d5">0.02771627090173322</data>
+</edge>
+<edge source="Proxy: Thyroid" target="CV category: DVT / PE">
+  <data key="d2">200</data>
+  <data key="d3">0.005</data>
+  <data key="d4">1.5441546377689224</data>
+  <data key="d5">0.018772292096865026</data>
+</edge>
+<edge source="Proxy: Thyroid" target="CV category: myocarditis">
+  <data key="d2">374</data>
+  <data key="d3">0.00267379679144385</data>
+  <data key="d4">1.1877697079205172</data>
+  <data key="d5">0.02600111234705228</data>
+</edge>
+<edge source="Proxy: Thyroid" target="CV category: vasculitis">
+  <data key="d2">26</data>
+  <data key="d3">0.038461538461538464</data>
+  <data key="d4">0.7002800520951031</data>
+  <data key="d5">0.0029272686331907227</data>
+</edge>
+<edge source="Proxy: Thyroid" target="CV category: haemorrhage (central)">
+  <data key="d2">66</data>
+  <data key="d3">0.015151515151515152</data>
+  <data key="d4">1.3302485847895644</data>
+  <data key="d5">0.007248764415156508</data>
+</edge>
+<edge source="Proxy: Thyroid" target="CV category: Other cardiovascular events">
+  <data key="d2">908</data>
+  <data key="d3">0.0011013215859030838</data>
+  <data key="d4">1.634017471575926</data>
+  <data key="d5">0.04798647077475954</data>
+</edge>
+<edge source="Proxy: Respiratory" target="Proxy: Antithrombotic">
+  <data key="d2">1319</data>
+  <data key="d3">0.000758150113722517</data>
+  <data key="d4">5.0076455330458325</data>
+  <data key="d5">0.10417818497748993</data>
+</edge>
+<edge source="Proxy: Respiratory" target="CV category: arrhythmias">
+  <data key="d2">144</data>
+  <data key="d3">0.006944444444444444</data>
+  <data key="d4">2.253919044010608</data>
+  <data key="d5">0.02037063233837884</data>
+</edge>
+<edge source="Proxy: Respiratory" target="CV category: cardiac failure">
+  <data key="d2">125</data>
+  <data key="d3">0.008</data>
+  <data key="d4">1.3855535608350884</data>
+  <data key="d5">0.015662197719584013</data>
+</edge>
+<edge source="Proxy: Respiratory" target="CV category: ischemic events">
+  <data key="d2">200</data>
+  <data key="d3">0.005</data>
+  <data key="d4">1.2717791964470553</data>
+  <data key="d5">0.019646365422396856</data>
+</edge>
+<edge source="Proxy: Respiratory" target="CV category: DVT / PE">
+  <data key="d2">150</data>
+  <data key="d3">0.006666666666666667</data>
+  <data key="d4">1.8650119777809548</data>
+  <data key="d5">0.019674711437565582</data>
+</edge>
+<edge source="Proxy: Respiratory" target="CV category: myocarditis">
+  <data key="d2">228</data>
+  <data key="d3">0.0043859649122807015</data>
+  <data key="d4">1.166071180124758</data>
+  <data key="d5">0.019912663755458516</data>
+</edge>
+<edge source="Proxy: Respiratory" target="CV category: vasculitis">
+  <data key="d2">14</data>
+  <data key="d3">0.07142857142857142</data>
+  <data key="d4">0.6072339084007692</data>
+  <data key="d5">0.002407980736154111</data>
+</edge>
+<edge source="Proxy: Respiratory" target="CV category: haemorrhage (central)">
+  <data key="d2">34</data>
+  <data key="d3">0.029411764705882353</data>
+  <data key="d4">1.1035635787122113</data>
+  <data key="d5">0.005613339937262671</data>
+</edge>
+<edge source="Proxy: Respiratory" target="CV category: Other cardiovascular events">
+  <data key="d2">500</data>
+  <data key="d3">0.002</data>
+  <data key="d4">1.4490067997796892</data>
+  <data key="d5">0.03076923076923077</data>
+</edge>
+<edge source="Proxy: Antithrombotic" target="CV category: arrhythmias">
+  <data key="d2">288</data>
+  <data key="d3">0.003472222222222222</data>
+  <data key="d4">2.546065703173836</data>
+  <data key="d5">0.026634606492185332</data>
+</edge>
+<edge source="Proxy: Antithrombotic" target="CV category: cardiac failure">
+  <data key="d2">265</data>
+  <data key="d3">0.0037735849056603774</data>
+  <data key="d4">1.6590538312183316</data>
+  <data key="d5">0.022593571489470544</data>
+</edge>
+<edge source="Proxy: Antithrombotic" target="CV category: ischemic events">
+  <data key="d2">542</data>
+  <data key="d3">0.0018450184501845018</data>
+  <data key="d4">1.9466250399022487</data>
+  <data key="d5">0.03948710476468017</data>
+</edge>
+<edge source="Proxy: Antithrombotic" target="CV category: DVT / PE">
+  <data key="d2">355</data>
+  <data key="d3">0.0028169014084507044</data>
+  <data key="d4">2.4929870204897826</data>
+  <data key="d5">0.0313964800566021</data>
+</edge>
+<edge source="Proxy: Antithrombotic" target="CV category: myocarditis">
+  <data key="d2">542</data>
+  <data key="d3">0.0018450184501845018</data>
+  <data key="d4">1.5656360016342874</data>
+  <data key="d5">0.036075612353567627</data>
+</edge>
+<edge source="Proxy: Antithrombotic" target="CV category: vasculitis">
+  <data key="d2">55</data>
+  <data key="d3">0.01818181818181818</data>
+  <data key="d4">1.347385802219974</data>
+  <data key="d5">0.005692992443846393</data>
+</edge>
+<edge source="Proxy: Antithrombotic" target="CV category: haemorrhage (central)">
+  <data key="d2">65</data>
+  <data key="d3">0.015384615384615385</data>
+  <data key="d4">1.1916071392229888</data>
+  <data key="d5">0.006556384910227961</data>
+</edge>
+<edge source="Proxy: Antithrombotic" target="CV category: Other cardiovascular events">
+  <data key="d2">887</data>
+  <data key="d3">0.0011273957158962795</data>
+  <data key="d4">1.451861995179658</data>
+  <data key="d5">0.04490911852564427</data>
+</edge>
+<edge source="CV category: arrhythmias" target="CV category: cardiac failure">
+  <data key="d2">149</data>
+  <data key="d3">0.006711409395973154</data>
+  <data key="d4">3.8458107500806813</data>
+  <data key="d5">0.02934226073257188</data>
+</edge>
+<edge source="CV category: arrhythmias" target="CV category: ischemic events">
+  <data key="d2">184</data>
+  <data key="d3">0.005434782608695652</data>
+  <data key="d4">2.7245066909322073</data>
+  <data key="d5">0.025146918135848025</data>
+</edge>
+<edge source="CV category: arrhythmias" target="CV category: DVT / PE">
+  <data key="d2">94</data>
+  <data key="d3">0.010638297872340425</data>
+  <data key="d4">2.7214888212551105</data>
+  <data key="d5">0.019579254322016248</data>
+</edge>
+<edge source="CV category: arrhythmias" target="CV category: myocarditis">
+  <data key="d2">509</data>
+  <data key="d3">0.0019646365422396855</data>
+  <data key="d4">6.061726422714219</data>
+  <data key="d5">0.061399276236429434</data>
+</edge>
+<edge source="CV category: arrhythmias" target="CV category: haemorrhage (central)">
+  <data key="d2">15</data>
+  <data key="d3">0.06666666666666667</data>
+  <data key="d4">1.1336997105340436</data>
+  <data key="d5">0.0046918986549890525</data>
+</edge>
+<edge source="CV category: arrhythmias" target="CV category: Other cardiovascular events">
+  <data key="d2">341</data>
+  <data key="d3">0.002932551319648094</data>
+  <data key="d4">2.3011404838816008</data>
+  <data key="d5">0.025203252032520326</data>
+</edge>
+<edge source="CV category: cardiac failure" target="CV category: ischemic events">
+  <data key="d2">155</data>
+  <data key="d3">0.0064516129032258064</data>
+  <data key="d4">1.625321344635842</data>
+  <data key="d5">0.01881296273819638</data>
+</edge>
+<edge source="CV category: cardiac failure" target="CV category: DVT / PE">
+  <data key="d2">145</data>
+  <data key="d3">0.006896551724137931</data>
+  <data key="d4">2.9729266095490003</data>
+  <data key="d5">0.025695552011341487</data>
+</edge>
+<edge source="CV category: cardiac failure" target="CV category: myocarditis">
+  <data key="d2">411</data>
+  <data key="d3">0.0024330900243309003</data>
+  <data key="d4">3.4662338276685825</data>
+  <data key="d5">0.044284021118413966</data>
+</edge>
+<edge source="CV category: cardiac failure" target="CV category: vasculitis">
+  <data key="d2">10</data>
+  <data key="d3">0.1</data>
+  <data key="d4">0.7152433010714943</data>
+  <data key="d5">0.0026096033402922755</data>
+</edge>
+<edge source="CV category: cardiac failure" target="CV category: haemorrhage (central)">
+  <data key="d2">33</data>
+  <data key="d3">0.030303030303030304</data>
+  <data key="d4">1.7662745098039216</data>
+  <data key="d5">0.008104125736738703</data>
+</edge>
+<edge source="CV category: cardiac failure" target="CV category: Other cardiovascular events">
+  <data key="d2">760</data>
+  <data key="d3">0.0013157894736842105</data>
+  <data key="d4">3.6319497495968083</data>
+  <data key="d5">0.054270208511853754</data>
+</edge>
+<edge source="CV category: ischemic events" target="CV category: DVT / PE">
+  <data key="d2">275</data>
+  <data key="d3">0.0036363636363636364</data>
+  <data key="d4">3.2345755167700814</data>
+  <data key="d5">0.03531526903814049</data>
+</edge>
+<edge source="CV category: ischemic events" target="CV category: myocarditis">
+  <data key="d2">439</data>
+  <data key="d3">0.002277904328018223</data>
+  <data key="d4">2.123972893014429</data>
+  <data key="d5">0.0380844972672855</data>
+</edge>
+<edge source="CV category: ischemic events" target="CV category: vasculitis">
+  <data key="d2">60</data>
+  <data key="d3">0.016666666666666666</data>
+  <data key="d4">2.461917324273085</data>
+  <data key="d5">0.009907529722589167</data>
+</edge>
+<edge source="CV category: ischemic events" target="CV category: haemorrhage (central)">
+  <data key="d2">104</data>
+  <data key="d3">0.009615384615384616</data>
+  <data key="d4">3.193346286259672</data>
+  <data key="d5">0.016573705179282867</data>
+</edge>
+<edge source="CV category: ischemic events" target="CV category: Other cardiovascular events">
+  <data key="d2">502</data>
+  <data key="d3">0.00199203187250996</data>
+  <data key="d4">1.376253293013698</data>
+  <data key="d5">0.030358006773101114</data>
+</edge>
+<edge source="CV category: DVT / PE" target="CV category: myocarditis">
+  <data key="d2">169</data>
+  <data key="d3">0.005917159763313609</data>
+  <data key="d4">1.5987472098312987</data>
+  <data key="d5">0.018387553041018388</data>
+</edge>
+<edge source="CV category: DVT / PE" target="CV category: vasculitis">
+  <data key="d2">13</data>
+  <data key="d3">0.07692307692307693</data>
+  <data key="d4">1.0429757520756613</data>
+  <data key="d5">0.0037174721189591076</data>
+</edge>
+<edge source="CV category: DVT / PE" target="CV category: haemorrhage (central)">
+  <data key="d2">33</data>
+  <data key="d3">0.030303030303030304</data>
+  <data key="d4">1.9812316715542522</data>
+  <data key="d5">0.008823529411764706</data>
+</edge>
+<edge source="CV category: DVT / PE" target="CV category: Other cardiovascular events">
+  <data key="d2">336</data>
+  <data key="d3">0.002976190476190476</data>
+  <data key="d4">1.8011197014129565</data>
+  <data key="d5">0.02383654937570942</data>
+</edge>
+<edge source="CV category: myocarditis" target="CV category: vasculitis">
+  <data key="d2">23</data>
+  <data key="d3">0.043478260869565216</data>
+  <data key="d4">0.7590293053288867</data>
+  <data key="d5">0.003111892842646462</data>
+</edge>
+<edge source="CV category: myocarditis" target="CV category: haemorrhage (central)">
+  <data key="d2">24</data>
+  <data key="d3">0.041666666666666664</data>
+  <data key="d4">0.5926965676060971</data>
+  <data key="d5">0.0031360250882007056</data>
+</edge>
+<edge source="CV category: myocarditis" target="CV category: Other cardiovascular events">
+  <data key="d2">842</data>
+  <data key="d3">0.0011876484560570072</data>
+  <data key="d4">1.8565867184685036</data>
+  <data key="d5">0.048130787698639536</data>
+</edge>
+<edge source="CV category: vasculitis" target="CV category: Other cardiovascular events">
+  <data key="d2">47</data>
+  <data key="d3">0.02127659574468085</data>
+  <data key="d4">0.878898595011127</data>
+  <data key="d5">0.003778438781252512</data>
+</edge>
+<edge source="CV category: haemorrhage (central)" target="CV category: Other cardiovascular events">
+  <data key="d2">140</data>
+  <data key="d3">0.007142857142857143</data>
+  <data key="d4">1.959112657677251</data>
+  <data key="d5">0.011103180268062495</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,64 @@
+{
+  "run_time": "2026-12-14T21:01:34",
+  "python": "3.13.18",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "statsmodels": "0.15.0",
+    "sklearn": "1.6.1",
+    "networkx": "3.7"
+  },
+  "config": {
+    "DATA_MODE": "upload",
+    "SEED": 1234,
+    "PRIMARY_REGIMENS": [
+      "ICI monotherapy",
+      "ICI + ICI",
+      "ICI + TKI",
+      "ICI + CHEMO"
+    ],
+    "REF_REGIMEN": "ICI monotherapy",
+    "REGIMEN_COL": "regimen",
+    "MIN_IND_N": 150,
+    "MIN_EVENTS_MODEL": 20,
+    "MIN_EPV": 10,
+    "INTERACTION_TOP_K": 5,
+    "INTERACTION_MIN_CELL": 30,
+    "TTO_MIN_N_GROUP": 5,
+    "CLUSTER_SAMPLE_N": 6000,
+    "NET_MIN_NODE_N": 20,
+    "NET_MIN_EDGE_COUNT": 10
+  },
+  "input_md5": {
+    "DEMO.csv": "ab529b42020c486f696d1f61e40cf1a0",
+    "DRUG.csv": "ce698505d341ea0bc32337377697a186",
+    "REAC.csv": "fe0b9058b5c413e388775bb9b963551f",
+    "INDI.csv": "3a91a349340addcf09a98e5919427921",
+    "THER.csv": "2494f098b7c4376845085b2409aa4f50",
+    "OUTC.csv": "84eb389207eab6c7bc4f829b39796481",
+    "ATC.csv": "de1baddcae4ebabe9d8b0f59461310e0",
+    "faers_background_counts.csv": "e6a1177f569d7e93969d29467fd5bf0d"
+  },
+  "n_cohort": 201420,
+  "n_analysis": 171152,
+  "indication_levels_in_models": [
+    "Lung and pleural neoplasms",
+    "Melanoma and skin neoplasms",
+    "Renal neoplasms",
+    "Gastric and colorectal neoplasms",
+    "Uterine and cervical neoplasms",
+    "Breast and nipple neoplasms",
+    "Hepatic neoplasms",
+    "Bladder and urinary tract neoplasms",
+    "Lymphomas",
+    "Pancreatic neoplasms",
+    "Head and neck neoplasms"
+  ],
+  "cluster_k": 8,
+  "notes": {
+    "QC": [
+      "DEMO lacks 'age' but has 'age_in_days'. Created 'age' in years with 'age_cod'='YR'."
+    ]
+  }
+}

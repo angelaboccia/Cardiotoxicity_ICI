@@ -1,0 +1,61 @@
+regimen_model,pt,n_reports
+ICI monotherapy,pleural effusion,1131
+ICI monotherapy,myocarditis,1051
+ICI monotherapy,hyponatraemia,727
+ICI monotherapy,pulmonary embolism,699
+ICI monotherapy,cardiac failure,615
+ICI monotherapy,atrial fibrillation,552
+ICI monotherapy,oedema peripheral,514
+ICI monotherapy,pericardial effusion,484
+ICI monotherapy,peripheral swelling,474
+ICI monotherapy,hypertension,460
+ICI monotherapy,immune-mediated myocarditis,453
+ICI monotherapy,cerebrovascular accident,439
+ICI monotherapy,ascites,421
+ICI monotherapy,myocardial infarction,420
+ICI monotherapy,hypokalaemia,400
+ICI + ICI,myocarditis,390
+ICI + ICI,hyponatraemia,291
+ICI + ICI,pleural effusion,271
+ICI + ICI,immune-mediated myocarditis,202
+ICI + ICI,atrial fibrillation,184
+ICI + ICI,pulmonary embolism,146
+ICI + ICI,cardiac failure,141
+ICI + ICI,hypokalaemia,130
+ICI + ICI,ascites,105
+ICI + ICI,oedema peripheral,104
+ICI + ICI,pericardial effusion,104
+ICI + ICI,hypertension,96
+ICI + ICI,myocardial infarction,81
+ICI + ICI,cerebrovascular accident,73
+ICI + ICI,peripheral swelling,63
+ICI + TKI,hypertension,2103
+ICI + TKI,blood pressure increased,977
+ICI + TKI,cardiac failure,285
+ICI + TKI,pulmonary embolism,273
+ICI + TKI,hyponatraemia,269
+ICI + TKI,pleural effusion,206
+ICI + TKI,myocarditis,192
+ICI + TKI,ascites,189
+ICI + TKI,peripheral swelling,158
+ICI + TKI,atrial fibrillation,154
+ICI + TKI,cerebrovascular accident,146
+ICI + TKI,oedema peripheral,138
+ICI + TKI,deep vein thrombosis,110
+ICI + TKI,myocardial infarction,109
+ICI + TKI,hypokalaemia,105
+ICI + CHEMO,hypokalaemia,364
+ICI + CHEMO,hyponatraemia,343
+ICI + CHEMO,pleural effusion,341
+ICI + CHEMO,pulmonary embolism,296
+ICI + CHEMO,myocarditis,284
+ICI + CHEMO,atrial fibrillation,256
+ICI + CHEMO,cardiac failure,236
+ICI + CHEMO,oedema peripheral,225
+ICI + CHEMO,immune-mediated myocarditis,168
+ICI + CHEMO,ascites,167
+ICI + CHEMO,pericardial effusion,144
+ICI + CHEMO,hypomagnesaemia,140
+ICI + CHEMO,deep vein thrombosis,128
+ICI + CHEMO,cerebral infarction,125
+ICI + CHEMO,hypertension,110

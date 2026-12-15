@@ -1,0 +1,31 @@
+outcome,outcome_label,model,scenario,n_complete_case,n_total,pct_retained,events,n_parameters,events_per_parameter,method,flags,dropped_zero_variance_terms,status
+cv_any,Any cardiovascular event,M1_unadjusted,primary,171152,171152,100.0,28628,3,9542.666666666666,ML,,,ok
+cv_any,Any cardiovascular event,M2_demog_indication,primary,128387,171152,75.01343834720015,22718,17,1336.3529411764705,ML,,,ok
+cv_any,Any cardiovascular event,M3_extended_proxies,primary,128387,171152,75.01343834720015,22718,23,987.7391304347826,ML,,,ok
+cv_arrhythmias,arrhythmias,M1_unadjusted,primary,171152,171152,100.0,2167,3,722.3333333333334,ML,,,ok
+cv_arrhythmias,arrhythmias,M2_demog_indication,primary,128387,171152,75.01343834720015,1808,17,106.3529411764706,ML,,,ok
+cv_arrhythmias,arrhythmias,M3_extended_proxies,primary,128387,171152,75.01343834720015,1808,23,78.6086956521739,ML,,,ok
+cv_cardiac_failure,cardiac failure,M1_unadjusted,primary,171152,171152,100.0,3060,3,1020.0,ML,,,ok
+cv_cardiac_failure,cardiac failure,M2_demog_indication,primary,128387,171152,75.01343834720015,2452,17,144.23529411764707,ML,,,ok
+cv_cardiac_failure,cardiac failure,M3_extended_proxies,primary,128387,171152,75.01343834720015,2452,23,106.6086956521739,ML,,,ok
+cv_ischemic_events,ischemic events,M1_unadjusted,primary,171152,171152,100.0,5334,3,1778.0,ML,,,ok
+cv_ischemic_events,ischemic events,M2_demog_indication,primary,128387,171152,75.01343834720015,4141,17,243.58823529411765,ML,,,ok
+cv_ischemic_events,ischemic events,M3_extended_proxies,primary,128387,171152,75.01343834720015,4141,23,180.04347826086956,ML,,,ok
+cv_dvt_pe,DVT / PE,M1_unadjusted,primary,171152,171152,100.0,2728,3,909.3333333333334,ML,,,ok
+cv_dvt_pe,DVT / PE,M2_demog_indication,primary,128387,171152,75.01343834720015,2244,17,132.0,ML,,,ok
+cv_dvt_pe,DVT / PE,M3_extended_proxies,primary,128387,171152,75.01343834720015,2244,23,97.56521739130434,ML,,,ok
+cv_myocarditis,myocarditis,M1_unadjusted,primary,171152,171152,100.0,6632,3,2210.6666666666665,ML,,,ok
+cv_myocarditis,myocarditis,M2_demog_indication,primary,128387,171152,75.01343834720015,5489,17,322.88235294117646,ML,,,ok
+cv_myocarditis,myocarditis,M3_extended_proxies,primary,128387,171152,75.01343834720015,5489,23,238.65217391304347,ML,,,ok
+cv_vasculitis,vasculitis,M1_unadjusted,primary,171152,171152,100.0,782,3,260.6666666666667,ML,,,ok
+cv_vasculitis,vasculitis,M2_demog_indication,primary,128387,171152,75.01343834720015,635,17,37.35294117647059,Firth,ML_unstable_or_separation,,ok
+cv_vasculitis,vasculitis,M3_extended_proxies,primary,128387,171152,75.01343834720015,635,23,27.608695652173914,Firth,ML_unstable_or_separation,,ok
+cv_haemorrhage_central,haemorrhage (central),M1_unadjusted,primary,171152,171152,100.0,1045,3,348.3333333333333,ML,,,ok
+cv_haemorrhage_central,haemorrhage (central),M2_demog_indication,primary,128387,171152,75.01343834720015,789,17,46.411764705882355,ML,,,ok
+cv_haemorrhage_central,haemorrhage (central),M3_extended_proxies,primary,128387,171152,75.01343834720015,789,23,34.30434782608695,ML,,,ok
+cv_haemorrhage_peripheral,haemorrhage (peripheral),M1_unadjusted,primary,171152,171152,100.0,70,3,23.333333333333332,ML,,,ok
+cv_haemorrhage_peripheral,haemorrhage (peripheral),M2_demog_indication,primary,128387,171152,75.01343834720015,56,17,3.2941176470588234,Firth,ML_unstable_or_separation;EPV<10,,ok
+cv_haemorrhage_peripheral,haemorrhage (peripheral),M3_extended_proxies,primary,128387,171152,75.01343834720015,56,23,2.4347826086956523,Firth,ML_unstable_or_separation;EPV<10,,ok
+cv_other_cardiovascular_events,Other cardiovascular events,M1_unadjusted,primary,171152,171152,100.0,11704,3,3901.3333333333335,ML,,,ok
+cv_other_cardiovascular_events,Other cardiovascular events,M2_demog_indication,primary,128387,171152,75.01343834720015,9154,17,538.4705882352941,ML,,,ok
+cv_other_cardiovascular_events,Other cardiovascular events,M3_extended_proxies,primary,128387,171152,75.01343834720015,9154,23,398.0,ML,,,ok

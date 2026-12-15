@@ -1,0 +1,607 @@
+pt,group
+ventricular asystole,arrhythmias
+atrial escape rhythm,arrhythmias
+atrioventricular node dysfunction,arrhythmias
+electrocardiogram pr prolongation,arrhythmias
+electrocardiogram qrs complex prolonged,arrhythmias
+paroxysmal atrioventricular block,arrhythmias
+sinus node dysfunction,arrhythmias
+wandering pacemaker,arrhythmias
+cardiac fibrillation,arrhythmias
+cardiohepatic syndrome,cardiac failure
+chronic left ventricular failure,cardiac failure
+chronic right ventricular failure,cardiac failure
+cor pulmonale chronic,cardiac failure
+radiation associated cardiac failure,cardiac failure
+right ventricular ejection fraction decreased,cardiac failure
+amyloid related imaging abnormalities,cardiac failure
+amyloid related imaging abnormality-microhaemorrhages and haemosiderin deposits,cardiac failure
+amyloid related imaging abnormality-oedema/effusion,cardiac failure
+capillary leak syndrome,cardiac failure
+cerebral reperfusion injury,ischemic events
+cerebral ventricular rupture,ischemic events
+hemianaesthesia,ischemic events
+hemiasomatognosia,ischemic events
+hemiataxia,ischemic events
+hemidysaesthesia,ischemic events
+hemihyperaesthesia,ischemic events
+hemihypoaesthesia,ischemic events
+precerebral artery dissection,ischemic events
+vertebral artery dissection,ischemic events
+cerebellar stroke,ischemic events
+extraischaemic cerebral haematoma,ischemic events
+carotid angioplasty,ischemic events
+carotid artery disease,ischemic events
+carotid artery insufficiency,ischemic events
+carotid artery restenosis,ischemic events
+carotid revascularisation,ischemic events
+cerebellar artery thrombosis,ischemic events
+cerebral artery restenosis,ischemic events
+cerebral microembolism,ischemic events
+cerebral revascularisation,ischemic events
+embolic cerebellar infarction,ischemic events
+internal capsule infarction,ischemic events
+migrainous infarction,ischemic events
+post procedural stroke,ischemic events
+precerebral artery embolism,ischemic events
+precerebral artery occlusion,ischemic events
+pseudo-occlusion of internal carotid artery,ischemic events
+spinal artery embolism,ischemic events
+spinal cord ischaemia,ischemic events
+vertebrobasilar insufficiency,ischemic events
+arterectomy,ischemic events
+arterectomy with graft replacement,ischemic events
+arterial graft,ischemic events
+arterial revascularisation,ischemic events
+arteriotomy,ischemic events
+atherectomy,ischemic events
+coronary artery reocclusion,ischemic events
+coronary endarterectomy,ischemic events
+intraoperative cerebral artery occlusion,ischemic events
+ophthalmic artery occlusion,ischemic events
+ophthalmic artery thrombosis,ischemic events
+penile artery occlusion,ischemic events
+peripheral arterial reocclusion,ischemic events
+peripheral artery angioplasty,ischemic events
+peripheral artery surgery,ischemic events
+peripheral endarterectomy,ischemic events
+postinfarction angina,ischemic events
+pulmonary artery therapeutic procedure,ischemic events
+renal artery angioplasty,ischemic events
+thrombosed varicose vein,DVT / PE
+vena cava filter removal,DVT / PE
+venous angioplasty,DVT / PE
+venous recanalisation,DVT / PE
+administration site thrombosis,DVT / PE
+arteriovenous fistula occlusion,DVT / PE
+arteriovenous graft thrombosis,DVT / PE
+artificial blood vessel occlusion,ischemic events
+atrial thrombosis,ischemic events
+coronary bypass thrombosis,ischemic events
+device related thrombosis,DVT / PE
+eye infarction,ischemic events
+gastric infarction,ischemic events
+graft thrombosis,ischemic events
+implant site thrombosis,DVT / PE
+incision site vessel occlusion,DVT / PE
+injection site thrombosis,DVT / PE
+instillation site thrombosis,DVT / PE
+intracardiac thrombus,ischemic events
+medical device site thrombosis,DVT / PE
+microembolism,ischemic events
+muscle infarction,ischemic events
+optic nerve infarction,ischemic events
+pancreatic infarction,ischemic events
+pituitary infarction,ischemic events
+prosthetic vessel implantation,ischemic events
+revascularisation procedure,ischemic events
+spontaneous heparin-induced thrombocytopenia syndrome,DVT / PE
+stoma site thrombosis,DVT / PE
+surgical vascular shunt,ischemic events
+testicular infarction,ischemic events
+thrombosis with thrombocytopenia syndrome,DVT / PE
+thyroid infarction,ischemic events
+tumour thrombosis,DVT / PE
+vaccination site thrombosis,DVT / PE
+vascular access site thrombosis,DVT / PE
+vascular device occlusion,ischemic events
+vascular graft,ischemic events
+vascular graft thrombosis,ischemic events
+vessel puncture site occlusion,DVT / PE
+vessel puncture site thrombosis,DVT / PE
+visual midline shift syndrome,DVT / PE
+thrombophlebitis septic,DVT / PE
+anginal equivalent,ischemic events
+coronary bypass stenosis,ischemic events
+coronary no-reflow phenomenon,ischemic events
+coronary vascular graft stenosis,ischemic events
+diabetic coronary microangiopathy,ischemic events
+ischaemic mitral regurgitation,ischemic events
+microvascular coronary artery disease,ischemic events
+subclavian coronary steal syndrome,ischemic events
+myopericarditis,myocarditis
+arteritis,vasculitis
+diabetic arteritis,ischemic events
+radiation vasculitis,ischemic events
+cardiac ventriculogram right abnormal,cardiac failure
+portopulmonary hypertension,cardiac failure
+pulmonary arterial hypertension,cardiac failure
+pulmonary arterial pressure abnormal,cardiac failure
+pulmonary arterial pressure increased,cardiac failure
+pulmonary artery dilatation,cardiac failure
+pulmonary hypertension,cardiac failure
+pulmonary hypertensive crisis,DVT / PE
+pulmonary vein stenosis,DVT / PE
+right ventricular systolic pressure increased,cardiac failure
+cardiac failure congestive,cardiac failure
+oedema peripheral,cardiac failure
+pulmonary oedema,cardiac failure
+cardiac failure acute,cardiac failure
+ascites,cardiac failure
+congestive hepatopathy,cardiac failure
+acute pulmonary oedema,cardiac failure
+blood pressure diastolic increased,cardiac failure
+blood pressure inadequately controlled,cardiac failure
+central venous pressure increased,cardiac failure
+blood pressure systolic increased,cardiac failure
+cardiac failure chronic,cardiac failure
+cor pulmonale,cardiac failure
+cor pulmonale acute,cardiac failure
+cardiorenal syndrome,cardiac failure
+hepatojugular reflux,cardiac failure
+right atrial pressure increased,cardiac failure
+ventricular dyssynchrony,cardiac failure
+cardiac failure high output,cardiac failure
+cardiac asthma,cardiac failure
+oedema due to cardiac disease,cardiac failure
+pulmonary arterial wedge pressure increased,cardiac failure
+oedema blister,cardiac failure
+atrial fibrillation,arrhythmias
+atrial flutter,arrhythmias
+supraventricular tachycardia,arrhythmias
+arrhythmia,arrhythmias
+sinus tachycardia,arrhythmias
+ventricular tachycardia,arrhythmias
+heart rate irregular,arrhythmias
+ventricular fibrillation,arrhythmias
+atrial tachycardia,arrhythmias
+cardiac flutter,arrhythmias
+torsade de pointes,arrhythmias
+arrhythmia supraventricular,arrhythmias
+bradyarrhythmia,arrhythmias
+pulseless electrical activity,arrhythmias
+ventricular tachyarrhythmia,arrhythmias
+tachyarrhythmia,arrhythmias
+rhythm idioventricular,arrhythmias
+ventricular flutter,arrhythmias
+paroxysmal arrhythmia,arrhythmias
+supraventricular extrasystoles,arrhythmias
+long qt syndrome,arrhythmias
+supraventricular tachyarrhythmia,arrhythmias
+accelerated idioventricular rhythm,arrhythmias
+chronotropic incompetence,arrhythmias
+heart alternation,arrhythmias
+junctional ectopic tachycardia,arrhythmias
+arteriosclerosis coronary artery,ischemic events
+coronary artery stenosis,ischemic events
+cerebral ischaemia,ischemic events
+embolism,ischemic events
+myocardial infarction,ischemic events
+hepatic infarction,ischemic events
+ischaemic cardiomyopathy,ischemic events
+cerebral infarction,ischemic events
+hepatic artery occlusion,ischemic events
+paraparesis,ischemic events
+paraplegia,ischemic events
+cerebrovascular accident,ischemic events
+stress cardiomyopathy,ischemic events
+transient ischaemic attack,ischemic events
+carotid artery stenosis,ischemic events
+hemiparesis,ischemic events
+cerebral vasoconstriction,ischemic events
+quadriplegia,ischemic events
+angina pectoris,ischemic events
+cerebrovascular disorder,ischemic events
+cerebrovascular insufficiency,ischemic events
+thrombotic microangiopathy,ischemic events
+thrombosis,ischemic events
+coronary artery occlusion,ischemic events
+monoplegia,ischemic events
+acute coronary syndrome,ischemic events
+acute myocardial infarction,ischemic events
+cerebral artery stenosis,ischemic events
+aortic thrombosis,ischemic events
+arteriospasm coronary,ischemic events
+arterial thrombosis,ischemic events
+cerebellar infarction,ischemic events
+splenic infarction,ischemic events
+ischaemic stroke,ischemic events
+infarction,ischemic events
+carotid artery occlusion,ischemic events
+peripheral embolism,ischemic events
+coronary artery disease,ischemic events
+coronary artery restenosis,ischemic events
+blindness transient,ischemic events
+coronary artery thrombosis,ischemic events
+peripheral arterial occlusive disease,ischemic events
+carotid artery thrombosis,ischemic events
+angina unstable,ischemic events
+embolism arterial,ischemic events
+aortic embolus,ischemic events
+ecg signs of myocardial ischaemia,ischemic events
+hemiplegia,ischemic events
+cerebral venous thrombosis,ischemic events
+diplegia,ischemic events
+coronary artery bypass,ischemic events
+myocardial ischaemia,ischemic events
+myocardial stunning,ischemic events
+coronary artery insufficiency,ischemic events
+hypoxic-ischaemic encephalopathy,ischemic events
+embolic cerebral infarction,ischemic events
+renal infarct,ischemic events
+arterial occlusive disease,ischemic events
+arteriovenous fistula thrombosis,ischemic events
+paresis,ischemic events
+cerebral thrombosis,ischemic events
+iliac artery occlusion,ischemic events
+renal artery thrombosis,ischemic events
+coronary artery dissection,ischemic events
+lacunar infarction,ischemic events
+cerebral small vessel ischaemic disease,ischemic events
+prinzmetal angina,ischemic events
+cerebral artery occlusion,ischemic events
+embolic stroke,ischemic events
+cerebral artery embolism,ischemic events
+ischaemic cerebral infarction,ischemic events
+coronary artery embolism,ischemic events
+femoral artery embolism,ischemic events
+iliac artery embolism,ischemic events
+coronary ostial stenosis,ischemic events
+hepatic artery thrombosis,ischemic events
+monoparesis,ischemic events
+arterial therapeutic procedure,ischemic events
+retinal vascular thrombosis,ischemic events
+brain stem infarction,ischemic events
+retinal artery occlusion,ischemic events
+intestinal infarction,ischemic events
+mesenteric artery thrombosis,ischemic events
+renal artery occlusion,ischemic events
+mesenteric artery embolism,ischemic events
+amaurosis,ischemic events
+brain hypoxia,ischemic events
+cerebral septic infarct,ischemic events
+vasodilation procedure,ischemic events
+peripheral artery thrombosis,ischemic events
+subclavian artery embolism,ischemic events
+subclavian artery thrombosis,ischemic events
+mesenteric arteriosclerosis,ischemic events
+post procedural myocardial infarction,ischemic events
+amaurosis fugax,ischemic events
+spinal cord infarction,ischemic events
+carotid artery dissection,ischemic events
+quadriparesis,ischemic events
+carotid arteriosclerosis,ischemic events
+haemorrhoids thrombosed,ischemic events
+myocardial reperfusion injury,ischemic events
+cerebellar ischaemia,ischemic events
+retinal artery embolism,ischemic events
+vertebral artery thrombosis,ischemic events
+angioplasty,ischemic events
+carotid endarterectomy,ischemic events
+retinal artery thrombosis,ischemic events
+peripheral artery occlusion,ischemic events
+basal ganglia infarction,ischemic events
+retinal infarction,ischemic events
+subclavian artery occlusion,ischemic events
+thrombotic stroke,ischemic events
+reversible ischaemic neurological deficit,ischemic events
+thrombotic cerebral infarction,ischemic events
+truncus coeliacus thrombosis,ischemic events
+mesenteric arterial occlusion,ischemic events
+silent myocardial infarction,ischemic events
+subendocardial ischaemia,ischemic events
+thalamic infarction,ischemic events
+coronary arterial stent insertion,ischemic events
+cerebral hypoperfusion,ischemic events
+kounis syndrome,ischemic events
+reversible cerebral vasoconstriction syndrome,ischemic events
+renal embolism,ischemic events
+arterial stent insertion,ischemic events
+peripheral artery bypass,ischemic events
+coronary angioplasty,ischemic events
+shunt occlusion,ischemic events
+splenic embolism,ischemic events
+cerebral artery thrombosis,ischemic events
+basilar artery stenosis,ischemic events
+coronary vascular graft occlusion,ischemic events
+thrombolysis,ischemic events
+vascular stent occlusion,ischemic events
+vascular stent stenosis,ischemic events
+papillary muscle infarction,ischemic events
+vascular graft occlusion,ischemic events
+vascular stent thrombosis,ischemic events
+brain stem ischaemia,ischemic events
+lacunar stroke,ischemic events
+mesenteric vascular insufficiency,ischemic events
+cerebrovascular stenosis,ischemic events
+brain stem stroke,ischemic events
+vertebral artery occlusion,ischemic events
+atherosclerotic plaque rupture,ischemic events
+splenic artery thrombosis,ischemic events
+carotid artery stent insertion,ischemic events
+basilar artery thrombosis,ischemic events
+mesenteric artery stenosis,ischemic events
+hemiparaesthesia,ischemic events
+basilar artery occlusion,ischemic events
+arterial bypass operation,ischemic events
+coeliac artery occlusion,ischemic events
+vascular stent insertion,ischemic events
+cerebral vascular occlusion,ischemic events
+cerebellar embolism,ischemic events
+periprocedural myocardial infarction,ischemic events
+wellens' syndrome,ischemic events
+cerebellar artery occlusion,ischemic events
+cerebral artery stent insertion,ischemic events
+endarterectomy,ischemic events
+vertebrobasilar stroke,ischemic events
+thromboembolectomy,ischemic events
+cardiac perfusion defect,ischemic events
+carotid artery bypass,ischemic events
+peripheral artery stent insertion,ischemic events
+acute aortic syndrome,ischemic events
+carotid arterial embolus,ischemic events
+basal ganglia stroke,ischemic events
+myocardial hypoperfusion,ischemic events
+vertebral artery stenosis,ischemic events
+aortic bypass,ischemic events
+coronary artery compression,ischemic events
+brachiocephalic artery occlusion,ischemic events
+spinal artery thrombosis,ischemic events
+peripheral revascularisation,ischemic events
+coronary artery surgery,ischemic events
+cerebral microinfarction,ischemic events
+arterial angioplasty,ischemic events
+coronary revascularisation,ischemic events
+myocardial hypoxia,ischemic events
+percutaneous coronary intervention,ischemic events
+weber's syndrome,ischemic events
+pulmonary embolism,DVT / PE
+deep vein thrombosis,DVT / PE
+axillary vein thrombosis,DVT / PE
+subclavian vein thrombosis,DVT / PE
+thrombosis in device,DVT / PE
+portal vein thrombosis,DVT / PE
+thrombectomy,DVT / PE
+pulmonary infarction,DVT / PE
+venous thrombosis limb,DVT / PE
+retinal vein thrombosis,DVT / PE
+pelvic venous thrombosis,DVT / PE
+pulmonary artery thrombosis,DVT / PE
+device occlusion,DVT / PE
+pulmonary thrombosis,DVT / PE
+embolism venous,DVT / PE
+vena cava thrombosis,DVT / PE
+injection site vasculitis,DVT / PE
+venoocclusive disease,DVT / PE
+jugular vein thrombosis,DVT / PE
+pulmonary veno-occlusive disease,DVT / PE
+venous occlusion,DVT / PE
+venoocclusive liver disease,DVT / PE
+venous thrombosis,DVT / PE
+cardiac ventricular thrombosis,DVT / PE
+splenic vein thrombosis,DVT / PE
+superficial vein thrombosis,DVT / PE
+thrombophlebitis,DVT / PE
+postoperative thrombosis,DVT / PE
+pulmonary venous thrombosis,DVT / PE
+thrombophlebitis migrans,DVT / PE
+renal vein thrombosis,DVT / PE
+cerebral venous sinus thrombosis,DVT / PE
+superior vena cava syndrome,DVT / PE
+infusion site thrombosis,DVT / PE
+mesenteric vein thrombosis,DVT / PE
+superior sagittal sinus thrombosis,DVT / PE
+cavernous sinus thrombosis,DVT / PE
+budd-chiari syndrome,DVT / PE
+pulmonary microemboli,DVT / PE
+shunt thrombosis,DVT / PE
+hepatic vein occlusion,DVT / PE
+inferior vena cava syndrome,DVT / PE
+transverse sinus thrombosis,DVT / PE
+hepatic vein thrombosis,DVT / PE
+inferior vena caval occlusion,DVT / PE
+intracardiac mass,DVT / PE
+mesenteric venous occlusion,DVT / PE
+vascular resistance pulmonary increased,DVT / PE
+portal vein occlusion,DVT / PE
+renal vein embolism,DVT / PE
+renal vascular thrombosis,DVT / PE
+thrombosis mesenteric vessel,DVT / PE
+iliac vein occlusion,DVT / PE
+mesenteric vascular occlusion,DVT / PE
+ovarian vein thrombosis,DVT / PE
+superior vena cava occlusion,DVT / PE
+vena cava embolism,DVT / PE
+pulmonary endarterectomy,DVT / PE
+paradoxical embolism,DVT / PE
+ophthalmic vein thrombosis,DVT / PE
+embolic pneumonia,DVT / PE
+deep vein thrombosis postoperative,DVT / PE
+vena cava filter insertion,DVT / PE
+penile vein thrombosis,DVT / PE
+splenic thrombosis,DVT / PE
+visceral venous thrombosis,DVT / PE
+jugular vein occlusion,DVT / PE
+brachiocephalic vein thrombosis,DVT / PE
+hepatic vascular thrombosis,DVT / PE
+pulmonary artery occlusion,DVT / PE
+pulmonary vein occlusion,DVT / PE
+obstructive shock,DVT / PE
+pulmonary tumour thrombotic microangiopathy,DVT / PE
+adrenal thrombosis,DVT / PE
+portosplenomesenteric venous thrombosis,DVT / PE
+brain stem thrombosis,DVT / PE
+paraneoplastic thrombosis,DVT / PE
+hepatic vein embolism,DVT / PE
+peripheral vein occlusion,DVT / PE
+portal vein embolism,DVT / PE
+subclavian vein occlusion,DVT / PE
+portal vein cavernous transformation,DVT / PE
+aneurysm thrombosis,DVT / PE
+ultrasound doppler abnormal,DVT / PE
+peripheral vein thrombus extension,DVT / PE
+prosthetic cardiac valve thrombosis,DVT / PE
+brachiocephalic vein occlusion,DVT / PE
+sigmoid sinus thrombosis,DVT / PE
+jugular vein embolism,DVT / PE
+splenic vein occlusion,DVT / PE
+right ventricular dysfunction,myocarditis
+pericardial effusion,myocarditis
+oedema,myocarditis
+left ventricular failure,myocarditis
+cardiac failure,myocarditis
+ejection fraction decreased,myocarditis
+cardiopulmonary failure,myocarditis
+atrioventricular block,myocarditis
+atrioventricular block second degree,myocarditis
+myocarditis,myocarditis
+cardiogenic shock,myocarditis
+ventricular arrhythmia,myocarditis
+electrocardiogram qt prolonged,myocarditis
+extrasystoles,myocarditis
+pericarditis,myocarditis
+right ventricular failure,myocarditis
+troponin increased,myocarditis
+sudden cardiac death,myocarditis
+atrioventricular block complete,myocarditis
+bundle branch block right,myocarditis
+myocardial oedema,myocarditis
+troponin t increased,myocarditis
+troponin i increased,myocarditis
+bundle branch block left,myocarditis
+ventricular extrasystoles,myocarditis
+blood creatine phosphokinase mb increased,myocarditis
+atrioventricular block first degree,myocarditis
+low cardiac output syndrome,myocarditis
+bundle branch block,myocarditis
+pericarditis constrictive,myocarditis
+sinoatrial block,myocarditis
+carditis,myocarditis
+myocardial necrosis,myocarditis
+ventricular failure,myocarditis
+sinus arrest,myocarditis
+electrocardiogram qt interval abnormal,myocarditis
+blood creatine phosphokinase mb abnormal,myocarditis
+electrocardiogram repolarisation abnormality,myocarditis
+acute left ventricular failure,myocarditis
+pleuropericarditis,myocarditis
+eosinophilic myocarditis,myocarditis
+pericarditis adhesive,myocarditis
+defect conduction intraventricular,myocarditis
+bundle branch block bilateral,myocarditis
+autoimmune myocarditis,myocarditis
+bifascicular block,myocarditis
+right ventricular enlargement,myocarditis
+atrioventricular conduction time shortened,myocarditis
+atrial conduction time prolongation,myocarditis
+right ventricular dilatation,myocarditis
+atrioventricular dissociation,myocarditis
+trifascicular block,myocarditis
+acute cardiac event,myocarditis
+autoimmune pericarditis,myocarditis
+immune-mediated myocarditis,myocarditis
+hypersensitivity myocarditis,myocarditis
+arrhythmic storm,myocarditis
+chronic myocarditis,myocarditis
+acute right ventricular failure,myocarditis
+giant cell myocarditis,myocarditis
+fascicular block,myocarditis
+vasculitis,vasculitis
+central nervous system vasculitis,vasculitis
+antiphospholipid syndrome,vasculitis
+thromboangiitis obliterans,vasculitis
+cerebral arteritis,vasculitis
+polyarteritis nodosa,vasculitis
+polymyalgia rheumatica,vasculitis
+rheumatoid vasculitis,vasculitis
+vasculitic rash,vasculitis
+vasculitis necrotising,vasculitis
+cutaneous vasculitis,vasculitis
+giant cell arteritis,vasculitis
+retinal vasculitis,vasculitis
+aortitis,vasculitis
+vasculitis gastrointestinal,vasculitis
+langerhans' cell histiocytosis,vasculitis
+pseudovasculitis,vasculitis
+anti-neutrophil cytoplasmic antibody positive vasculitis,vasculitis
+takayasu's arteritis,vasculitis
+granulomatosis with polyangiitis,vasculitis
+capillaritis,vasculitis
+hypersensitivity vasculitis,vasculitis
+nodular vasculitis,vasculitis
+erythema induratum,vasculitis
+pulmonary vasculitis,vasculitis
+eosinophilic granulomatosis with polyangiitis,vasculitis
+lupus vasculitis,vasculitis
+behcet's syndrome,vasculitis
+kawasaki's disease,vasculitis
+viral vasculitis,vasculitis
+urticarial vasculitis,vasculitis
+segmented hyalinising vasculitis,vasculitis
+henoch-schonlein purpura nephritis,vasculitis
+infusion site vasculitis,vasculitis
+type 2 lepra reaction,vasculitis
+ocular vasculitis,vasculitis
+application site vasculitis,vasculitis
+renal vasculitis,vasculitis
+microscopic polyangiitis,vasculitis
+arteritis coronary,vasculitis
+diffuse vasculitis,vasculitis
+cogan's syndrome,vasculitis
+renal arteritis,vasculitis
+retinal occlusive vasculitis,vasculitis
+magic syndrome,vasculitis
+basal ganglia haemorrhage,haemorrhage (central)
+basilar artery perforation,haemorrhage (central)
+brain stem haemorrhage,haemorrhage (central)
+brain stem microhaemorrhage,haemorrhage (central)
+central nervous system haemorrhage,haemorrhage (central)
+cerebellar haemorrhage,haemorrhage (central)
+cerebellar microhaemorrhage,haemorrhage (central)
+cerebral aneurysm perforation,haemorrhage (central)
+cerebral arteriovenous malformation haemorrhagic,haemorrhage (central)
+cerebral artery perforation,haemorrhage (central)
+cerebral haemorrhage,haemorrhage (central)
+cerebral microhaemorrhage,haemorrhage (central)
+epidural haemorrhage,haemorrhage (central)
+haemorrhage,haemorrhage (central)
+haemorrhage intracranial,haemorrhage (central)
+haemorrhagic arteriovenous malformation,haemorrhage (central)
+haemorrhagic cerebellar infarction,haemorrhage (central)
+haemorrhagic cerebral infarction,haemorrhage (central)
+haemorrhagic infarction,haemorrhage (central)
+haemorrhagic stroke,haemorrhage (central)
+haemorrhagic transformation stroke,haemorrhage (central)
+putamen haemorrhage,haemorrhage (central)
+ruptured cerebral aneurysm,haemorrhage (central)
+thalamus haemorrhage,haemorrhage (central)
+aneurysm ruptured,haemorrhage (peripheral)
+aortic aneurysm rupture,haemorrhage (peripheral)
+aortic dissection rupture,haemorrhage (peripheral)
+aortic intramural haematoma,haemorrhage (peripheral)
+aortic perforation,haemorrhage (peripheral)
+aortic rupture,haemorrhage (peripheral)
+arterial haemorrhage,haemorrhage (peripheral)
+arterial perforation,haemorrhage (peripheral)
+arterial rupture,haemorrhage (peripheral)
+atrial rupture,haemorrhage (peripheral)
+carotid aneurysm rupture,haemorrhage (peripheral)
+carotid artery perforation,haemorrhage (peripheral)
+femoral artery perforation,haemorrhage (peripheral)
+haemorrhage coronary artery,haemorrhage (peripheral)
+iliac artery perforation,haemorrhage (peripheral)
+iliac artery rupture,haemorrhage (peripheral)
+vascular pseudoaneurysm ruptured,haemorrhage (peripheral)
+vascular rupture,haemorrhage (peripheral)
+ventricle rupture,haemorrhage (peripheral)
+vertebral artery perforation,haemorrhage (peripheral)

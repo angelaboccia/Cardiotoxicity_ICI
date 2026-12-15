@@ -1,0 +1,32 @@
+node,layer,n_reports,degree,weighted_degree,betweenness
+Regimen: ICI monotherapy,Regimen,95292,27,140001,0.8827586206896552
+Indication: Lung and pleural neoplasms,Indication,48851,19,78168,0.22988505747126436
+Proxy: Antihypertensive,Proxy,22420,29,77522,0.13793103448275862
+Regimen: ICI + CHEMO,Regimen,31431,27,49086,0.13103448275862067
+Regimen: ICI + TKI,Regimen,23175,26,44477,0.06896551724137931
+Indication: Melanoma and skin neoplasms,Indication,25902,18,40408,0.059770114942528735
+Indication: Renal neoplasms,Indication,18546,18,33807,0.004597701149425287
+Indication: Gastric and colorectal neoplasms,Indication,10408,18,15314,0.0
+Indication: Uterine and cervical neoplasms,Indication,10311,18,16992,0.0
+Indication: Breast and nipple neoplasms,Indication,7323,18,9859,0.0
+Indication: Hepatic neoplasms,Indication,5956,18,9216,0.0
+Indication: Bladder and urinary tract neoplasms,Indication,5916,18,9532,0.0
+Indication: Lymphomas,Indication,994,14,1302,0.0
+Indication: Pancreatic neoplasms,Indication,933,16,1843,0.0
+Regimen: ICI + ICI,Regimen,21254,25,34074,0.0
+Indication: Head and neck neoplasms,Indication,491,11,659,0.0
+Indication: Other indication,Indication,35521,19,50466,0.0
+Proxy: Lipid lowering,Proxy,11175,29,44125,0.0
+Proxy: Antidiabetic,Proxy,7282,28,28681,0.0
+Proxy: Thyroid,Proxy,8126,29,29016,0.0
+Proxy: Respiratory,Proxy,5046,28,19230,0.0
+Proxy: Antithrombotic,Proxy,8934,29,33945,0.0
+CV category: arrhythmias,CV category,2167,27,7243,0.0
+CV category: cardiac failure,CV category,3060,28,9506,0.0
+CV category: ischemic events,CV category,5334,29,15451,0.0
+CV category: DVT / PE,CV category,2728,28,8199,0.0
+CV category: myocarditis,CV category,6632,29,19000,0.0
+CV category: vasculitis,CV category,782,24,1999,0.0
+CV category: haemorrhage (central),CV category,1045,25,2913,0.0
+CV category: haemorrhage (peripheral),CV category,70,5,106,0.0
+CV category: Other cardiovascular events,CV category,11704,29,32920,0.0

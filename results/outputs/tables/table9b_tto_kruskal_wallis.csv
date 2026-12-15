@@ -1,0 +1,13 @@
+population,comparison,groups_compared,n,H,df,p_value
+primary,across regimens (any CV event),4,13638,12.877010369227722,3,0.00491026923923411
+primary,across CV categories (overlapping reports),9,16007,259.834825104552,8,1.4141712779640208e-51
+primary,across CV categories (single-category reports only),9,11662,261.60780564182414,8,5.9469696835171996e-52
+primary,across regimens within category: arrhythmias,4,1218,6.422107894495272,3,0.0927855145133039
+primary,across regimens within category: cardiac failure,4,1457,4.443331029932644,3,0.21740107122599958
+primary,across regimens within category: ischemic events,4,2639,46.88353991043134,3,3.679616080434998e-10
+primary,across regimens within category: DVT / PE,4,1515,10.741893307074639,3,0.013206654729347924
+primary,across regimens within category: myocarditis,4,3152,19.198787402236587,3,0.00024870510519829745
+primary,across regimens within category: vasculitis,4,276,9.692866793226644,3,0.02136567152296843
+primary,across regimens within category: haemorrhage (central),4,477,1.3267051402893215,3,0.7228016558970646
+primary,across regimens within category: haemorrhage (peripheral),3,32,0.7619807636868726,2,0.683184460563403
+primary,across regimens within category: Other cardiovascular events,4,5237,84.14377615850645,3,3.962183209161804e-18

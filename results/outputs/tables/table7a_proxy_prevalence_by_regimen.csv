@@ -1,0 +1,13 @@
+proxy,definition,ICI monotherapy,ICI + ICI,ICI + TKI,ICI + CHEMO,Overall,p_value,test
+Antihypertensive,concomitant/interacting (primary),9827 (10.3%),3081 (14.5%),5467 (23.6%),4045 (12.9%),22420 (13.1%),0.0,Chi-square
+Lipid lowering,concomitant/interacting (primary),5087 (5.3%),1656 (7.8%),2268 (9.8%),2164 (6.9%),11175 (6.5%),1.9476386632776047e-148,Chi-square
+Antidiabetic,concomitant/interacting (primary),3291 (3.5%),1057 (5.0%),1489 (6.4%),1445 (4.6%),7282 (4.3%),4.247206629526157e-98,Chi-square
+Thyroid,concomitant/interacting (primary),3354 (3.5%),1177 (5.5%),2518 (10.9%),1077 (3.4%),8126 (4.7%),0.0,Chi-square
+Respiratory,concomitant/interacting (primary),2477 (2.6%),655 (3.1%),638 (2.8%),1276 (4.1%),5046 (2.9%),6.414822212864619e-39,Chi-square
+Antithrombotic,concomitant/interacting (primary),4153 (4.4%),1257 (5.9%),1532 (6.6%),1992 (6.3%),8934 (5.2%),5.046265454000706e-72,Chi-square
+Antihypertensive,any role,10252 (10.8%),3152 (14.8%),5643 (24.3%),4262 (13.6%),23309 (13.6%),0.0,Chi-square
+Lipid lowering,any role,5362 (5.6%),1674 (7.9%),2339 (10.1%),2253 (7.2%),11628 (6.8%),1.8929166610368922e-140,Chi-square
+Antidiabetic,any role,3487 (3.7%),1095 (5.2%),1513 (6.5%),1511 (4.8%),7606 (4.4%),1.3708189734538456e-88,Chi-square
+Thyroid,any role,3454 (3.6%),1214 (5.7%),2568 (11.1%),1125 (3.6%),8361 (4.9%),0.0,Chi-square
+Respiratory,any role,2551 (2.7%),656 (3.1%),640 (2.8%),1350 (4.3%),5197 (3.0%),8.675455603459399e-47,Chi-square
+Antithrombotic,any role,4555 (4.8%),1319 (6.2%),1691 (7.3%),2159 (6.9%),9724 (5.7%),9.304915351011427e-76,Chi-square

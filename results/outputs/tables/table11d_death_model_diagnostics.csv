@@ -1,0 +1,7 @@
+outcome,outcome_label,model,scenario,n_complete_case,n_total,pct_retained,events,n_parameters,events_per_parameter,method,flags,dropped_zero_variance_terms,status
+death,Death (reported outcome),D1_unadjusted,all_ici_reports,171152,171152,100.0,37902,3,12634.0,ML,,,ok
+death,Death (reported outcome),D2_demog_indication,all_ici_reports,128387,171152,75.01343834720015,29879,17,1757.5882352941176,ML,,,ok
+death,Death (reported outcome),D3_full,all_ici_reports,128387,171152,75.01343834720015,29879,32,933.71875,ML,,,ok
+death,Death (reported outcome),D1_unadjusted,cv_positive_reports,28628,28628,100.0,6298,3,2099.3333333333335,ML,,,ok
+death,Death (reported outcome),D2_demog_indication,cv_positive_reports,22718,28628,79.35587536677379,5274,17,310.2352941176471,ML,,,ok
+death,Death (reported outcome),D3_full,cv_positive_reports,22718,28628,79.35587536677379,5274,32,164.8125,ML,,,ok
